@@ -1,0 +1,82 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ai-news-hub/schemas/news.schema.json",
+  "title": "AI News feed",
+  "type": "object",
+  "required": ["schema_version", "generated_at", "items"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "type": "string", "pattern": "^1\\.[0-9]+$" },
+    "generated_at": { "$ref": "#/$defs/datetime" },
+    "items": {
+      "type": "array",
+      "maxItems": 200,
+      "items": { "$ref": "#/$defs/newsItem" }
+    }
+  },
+  "$defs": {
+    "datetime": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$"
+    },
+    "localizedText": {
+      "type": "object",
+      "required": ["vi", "en"],
+      "additionalProperties": false,
+      "properties": {
+        "vi": { "type": "string" },
+        "en": { "type": "string" }
+      }
+    },
+    "localizedTextRequired": {
+      "allOf": [
+        { "$ref": "#/$defs/localizedText" },
+        { "properties": { "vi": { "minLength": 1 } } }
+      ]
+    },
+    "newsItem": {
+      "type": "object",
+      "required": [
+        "id", "url", "source", "published_at", "fetched_at", "category",
+        "tags", "title", "summary", "access", "summary_status"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-f0-9]{12}$" },
+        "url": { "type": "string", "pattern": "^https://" },
+        "source": {
+          "type": "object",
+          "required": ["id", "name"],
+          "additionalProperties": false,
+          "properties": {
+            "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+            "name": { "type": "string", "minLength": 1 }
+          }
+        },
+        "published_at": { "$ref": "#/$defs/datetime" },
+        "fetched_at": { "$ref": "#/$defs/datetime" },
+        "category": {
+          "enum": ["model_release", "product", "research", "open_source", "policy", "tutorial", "other"]
+        },
+        "tags": {
+          "type": "array",
+          "maxItems": 5,
+          "items": { "type": "string", "pattern": "^[a-z0-9-]+$" }
+        },
+        "title": { "$ref": "#/$defs/localizedTextRequired" },
+        "summary": {
+          "type": "object",
+          "required": ["what_new", "what_changed", "who_can_use"],
+          "additionalProperties": false,
+          "properties": {
+            "what_new": { "$ref": "#/$defs/localizedText" },
+            "what_changed": { "$ref": "#/$defs/localizedText" },
+            "who_can_use": { "$ref": "#/$defs/localizedText" }
+          }
+        },
+        "access": { "enum": ["free", "partial", "paid", "none", "unknown"] },
+        "summary_status": { "enum": ["ok", "fallback"] }
+      }
+    }
+  }
+}

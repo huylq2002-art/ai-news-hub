@@ -1,0 +1,143 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-06T23:00:00Z",
+  "items": [
+    {
+      "id": "cd4de9e9e756",
+      "url": "https://openai.com/news/",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-12-05T17:00:00Z",
+      "fetched_at": "2026-12-06T23:00:00Z",
+      "category": "model_release",
+      "tags": [
+        "llm",
+        "coding"
+      ],
+      "title": {
+        "vi": "[MẪU] OpenAI ra mắt mô hình mới cho lập trình",
+        "en": "[SAMPLE] OpenAI launches a new coding model"
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Mô hình mới viết và sửa code nhanh hơn, hiểu được cả dự án lớn.",
+          "en": "A new model that writes and fixes code faster and understands large projects."
+        },
+        "what_changed": {
+          "vi": "So với bản trước: ít lỗi hơn, đọc được nhiều file cùng lúc.",
+          "en": "Fewer mistakes than the previous version and can read many files at once."
+        },
+        "who_can_use": {
+          "vi": "Sinh viên dùng thử miễn phí có giới hạn. Muốn dùng nhiều phải trả phí.",
+          "en": "Students can try it for free with limits; heavy use requires a paid plan."
+        }
+      },
+      "access": "partial",
+      "summary_status": "ok"
+    },
+    {
+      "id": "0d95d58de1fe",
+      "url": "https://huggingface.co/blog",
+      "source": {
+        "id": "huggingface",
+        "name": "Hugging Face"
+      },
+      "published_at": "2026-12-04T09:30:00Z",
+      "fetched_at": "2026-12-06T23:00:00Z",
+      "category": "open_source",
+      "tags": [
+        "open-model"
+      ],
+      "title": {
+        "vi": "[MẪU] Mô hình mã nguồn mở nhỏ chạy được trên laptop",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Một mô hình nhỏ, tải về miễn phí, chạy được trên máy cá nhân.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Trước đây mô hình cỡ này cần máy chủ mạnh.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Có, miễn phí hoàn toàn nhưng cần biết cài đặt cơ bản.",
+          "en": ""
+        }
+      },
+      "access": "free",
+      "summary_status": "ok"
+    },
+    {
+      "id": "57596c57bd4b",
+      "url": "https://deepmind.google/discover/blog/",
+      "source": {
+        "id": "deepmind",
+        "name": "Google DeepMind"
+      },
+      "published_at": "2026-12-03T14:00:00Z",
+      "fetched_at": "2026-12-06T23:00:00Z",
+      "category": "research",
+      "tags": [
+        "science"
+      ],
+      "title": {
+        "vi": "[MẪU] Nghiên cứu AI mới trong lĩnh vực khoa học",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Công bố nghiên cứu, chưa phải sản phẩm.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Kết quả tốt hơn các phương pháp cũ trên bài kiểm tra chuẩn.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Chưa dùng được. Chủ yếu dành cho nhà nghiên cứu.",
+          "en": ""
+        }
+      },
+      "access": "none",
+      "summary_status": "ok"
+    },
+    {
+      "id": "cfba69041703",
+      "url": "https://www.anthropic.com/news",
+      "source": {
+        "id": "anthropic",
+        "name": "Anthropic"
+      },
+      "published_at": "2026-12-02T16:00:00Z",
+      "fetched_at": "2026-12-06T23:00:00Z",
+      "category": "product",
+      "tags": [
+        "assistant"
+      ],
+      "title": {
+        "vi": "[MẪU] Tin chưa kịp tóm tắt (ví dụ trạng thái fallback)",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Đây là đoạn trích gốc của bài viết, hiển thị khi AI tóm tắt bị lỗi...",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "fallback"
+    }
+  ]
+}

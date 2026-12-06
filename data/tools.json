@@ -1,0 +1,200 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-12-06",
+  "categories": [
+    {
+      "id": "ui",
+      "name": {
+        "vi": "Làm giao diện (UI)",
+        "en": "UI design"
+      },
+      "icon": "🎨"
+    },
+    {
+      "id": "docs",
+      "name": {
+        "vi": "Đọc tài liệu",
+        "en": "Documents"
+      },
+      "icon": "📄"
+    },
+    {
+      "id": "slides",
+      "name": {
+        "vi": "Làm slide",
+        "en": "Slides"
+      },
+      "icon": "📊"
+    },
+    {
+      "id": "code",
+      "name": {
+        "vi": "Lập trình",
+        "en": "Coding"
+      },
+      "icon": "💻"
+    },
+    {
+      "id": "study",
+      "name": {
+        "vi": "Học tập",
+        "en": "Studying"
+      },
+      "icon": "🎓"
+    },
+    {
+      "id": "chat",
+      "name": {
+        "vi": "Trợ lý chung",
+        "en": "Assistant"
+      },
+      "icon": "💬"
+    }
+  ],
+  "tools": [
+    {
+      "id": "claude",
+      "name": "Claude",
+      "vendor": "Anthropic",
+      "url": "https://claude.ai",
+      "categories": [
+        "chat",
+        "code",
+        "docs"
+      ],
+      "description": {
+        "vi": "Trợ lý AI viết, phân tích tài liệu dài và lập trình.",
+        "en": ""
+      },
+      "pricing": {
+        "model": "freemium",
+        "free_tier": {
+          "vi": "Dùng miễn phí, giới hạn số tin nhắn mỗi ngày.",
+          "en": ""
+        },
+        "paid_from_usd": 20
+      },
+      "ease_of_use": 5,
+      "vietnamese_support": "good",
+      "platforms": [
+        "web",
+        "ios",
+        "android",
+        "desktop"
+      ],
+      "last_verified": "2026-12-06"
+    },
+    {
+      "id": "notebooklm",
+      "name": "NotebookLM",
+      "vendor": "Google",
+      "url": "https://notebooklm.google.com",
+      "categories": [
+        "docs",
+        "study"
+      ],
+      "description": {
+        "vi": "Tải tài liệu lên rồi hỏi đáp, tóm tắt, tạo podcast ôn bài.",
+        "en": ""
+      },
+      "pricing": {
+        "model": "freemium",
+        "free_tier": {
+          "vi": "Miễn phí với tài khoản Google, có giới hạn số sổ tay và nguồn.",
+          "en": ""
+        },
+        "paid_from_usd": null
+      },
+      "ease_of_use": 5,
+      "vietnamese_support": "good",
+      "platforms": [
+        "web",
+        "ios",
+        "android"
+      ],
+      "last_verified": "2026-12-06"
+    },
+    {
+      "id": "gamma",
+      "name": "Gamma",
+      "vendor": "Gamma",
+      "url": "https://gamma.app",
+      "categories": [
+        "slides"
+      ],
+      "description": {
+        "vi": "Tạo slide thuyết trình từ một đoạn mô tả.",
+        "en": ""
+      },
+      "pricing": {
+        "model": "freemium",
+        "free_tier": {
+          "vi": "Có số tín dụng miễn phí ban đầu, đủ làm vài bài.",
+          "en": ""
+        },
+        "paid_from_usd": null
+      },
+      "ease_of_use": 5,
+      "vietnamese_support": "basic",
+      "platforms": [
+        "web"
+      ],
+      "last_verified": "2026-12-06"
+    },
+    {
+      "id": "github-copilot",
+      "name": "GitHub Copilot",
+      "vendor": "GitHub",
+      "url": "https://github.com/features/copilot",
+      "categories": [
+        "code"
+      ],
+      "description": {
+        "vi": "Gợi ý và viết code ngay trong VS Code.",
+        "en": ""
+      },
+      "pricing": {
+        "model": "freemium",
+        "free_tier": {
+          "vi": "Có gói Free giới hạn lượt dùng. Sinh viên có thể xin gói Pro miễn phí.",
+          "en": ""
+        },
+        "paid_from_usd": 10
+      },
+      "ease_of_use": 3,
+      "vietnamese_support": "basic",
+      "platforms": [
+        "desktop"
+      ],
+      "last_verified": "2026-12-06"
+    },
+    {
+      "id": "v0",
+      "name": "v0",
+      "vendor": "Vercel",
+      "url": "https://v0.app",
+      "categories": [
+        "ui",
+        "code"
+      ],
+      "description": {
+        "vi": "Mô tả giao diện bằng lời, AI tạo ra code web.",
+        "en": ""
+      },
+      "pricing": {
+        "model": "freemium",
+        "free_tier": {
+          "vi": "Có tín dụng miễn phí hằng tháng.",
+          "en": ""
+        },
+        "paid_from_usd": null
+      },
+      "ease_of_use": 4,
+      "vietnamese_support": "basic",
+      "platforms": [
+        "web"
+      ],
+      "last_verified": "2026-12-06"
+    }
+  ]
+}
