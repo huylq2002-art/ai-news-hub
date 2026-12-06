@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Example AI News</title>
+    <link>https://example.com/news</link>
+    <description>Feed for offline tests</description>
+    <item>
+      <title>Known article</title>
+      <link>https://example.com/news/known</link>
+      <pubDate>Mon, 07 Dec 2026 01:00:00 GMT</pubDate>
+      <description>This article is already in the feed.</description>
+    </item>
+    <item>
+      <title>Second newest article</title>
+      <link>https://example.com/news/second</link>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 GMT</pubDate>
+      <description><![CDATA[<p>Feed excerpt &amp; details.</p>]]></description>
+      <content:encoded><![CDATA[<p>Full feed content.</p><p>Another paragraph.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Newest article</title>
+      <link>https://example.com/news/newest</link>
+      <pubDate>Sun, 06 Dec 2026 14:40:00 -0500</pubDate>
+      <description>Newest news from the publisher.</description>
+    </item>
+    <item>
+      <title>Repeated article</title>
+      <link>https://example.com/news/second</link>
+      <pubDate>Sun, 06 Dec 2026 08:00:00 GMT</pubDate>
+      <description>Duplicate entry.</description>
+    </item>
+    <item>
+      <title>Third newest article</title>
+      <link>https://example.com/news/third</link>
+      <pubDate>Sat, 05 Dec 2026 08:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Old article</title>
+      <link>https://example.com/news/old</link>
+      <pubDate>Thu, 06 Aug 2026 10:00:00 GMT</pubDate>
+    </item>
+  </channel>
+</rss>
