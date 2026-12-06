@@ -1,0 +1,158 @@
+import hashlib
+import json
+from datetime import UTC, datetime, timedelta
+from pathlib import Path
+from unittest.mock import Mock
+
+import pytest
+import requests
+
+import fetch_news
+from validate_data import DataError, validate_news
+
+
+NOW = datetime(2026, 12, 7, 12, tzinfo=UTC)
+SOURCE = {
+    "id": "example", "name": "Example AI", "feed_url": "https://example.com/feed.xml",
+    "type": "rss", "enabled": True,
+}
+
+
+@pytest.fixture
+def mock_feed(monkeypatch):
+    response = requests.Response()
+    response.status_code = 200
+    response.url = SOURCE["feed_url"]
+    response._content = (Path(__file__).parent / "fixtures" / "news.xml").read_bytes()
+    response._content_consumed = True
+    request = Mock(return_value=response)
+    monkeypatch.setattr(fetch_news.requests, "get", request)
+    return request
+
+
+def test_only_newest_unique_articles_are_summarized(mock_feed, monkeypatch, existing_news):
+    summarize = Mock(return_value={
+        "title_vi": "Tin mới", "what_new": "Có bản mới.", "what_changed": "Nhanh hơn.",
+        "who_can_use": "Đã phát hành.", "category": "product", "access": "free", "tags": [],
+        "summary_status": "ok",
+    })
+    monkeypatch.setattr(fetch_news, "Summarizer", lambda: Mock(summarize=summarize))
+
+    data = fetch_news.generate_news(existing_news, [SOURCE], limit=2, no_llm=False, now=NOW)
+
+    new_items = [item for item in data["items"] if item["source"]["id"] == SOURCE["id"]]
+    assert [item["url"] for item in new_items] == [
+        "https://example.com/news/newest", "https://example.com/news/second",
+    ]
+    assert new_items[0]["published_at"] == "2026-12-06T19:40:00Z"
+    assert new_items[0]["id"] == hashlib.sha1(new_items[0]["url"].encode()).hexdigest()[:12]
+    assert new_items[0]["summary_status"] == "ok"
+    assert new_items[0]["title"] == {"vi": "Tin mới", "en": ""}
+    assert new_items[1]["source"] == {"id": SOURCE["id"], "name": SOURCE["name"]}
+    assert summarize.call_count == 2
+    summarize.assert_called_with(
+        "Second newest article", SOURCE["name"], "Full feed content. Another paragraph.",
+        "Feed excerpt & details.",
+    )
+    mock_feed.assert_called_once_with(
+        SOURCE["feed_url"], timeout=20, headers={"User-Agent": "ai-news-hub-bot/1.0"},
+    )
+    validate_news(data, Path("generated.json"))
+
+
+def test_duplicate_feed_entries_are_removed_before_summarizing(mock_feed, existing_news):
+    data = fetch_news.generate_news(existing_news, [SOURCE, SOURCE], limit=10, no_llm=True, now=NOW)
+    items = [item for item in data["items"] if item["source"]["id"] == SOURCE["id"]]
+    assert len(items) == 3
+    assert len({item["url"] for item in items}) == 3
+    assert all(item["summary_status"] == "fallback" for item in items)
+
+
+def test_merge_trims_age_and_capacity():
+    now = fetch_news.utc_string(NOW)
+    cutoff = fetch_news.utc_string(NOW - timedelta(days=60))
+    old = {"id": "old", "published_at": fetch_news.utc_string(NOW - timedelta(days=61))}
+    edge = {"id": "edge", "published_at": cutoff}
+    assert fetch_news.merge_items([old], [edge], cutoff, now) == [edge]
+
+    items = [
+        {"id": str(offset), "published_at": fetch_news.utc_string(NOW - timedelta(hours=offset))}
+        for offset in range(201)
+    ]
+    assert fetch_news.merge_items(items[1:] + [old], items[:1], cutoff, now) == items[:200]
+
+
+def test_skips_articles_that_would_be_trimmed(mock_feed, monkeypatch, existing_news):
+    item = existing_news["items"][0]
+    existing_news["items"] = [
+        {
+            **item,
+            "id": f"{index:012x}",
+            "published_at": "2026-12-06T18:00:00Z",
+        }
+        for index in range(200)
+    ]
+    summarize = Mock(return_value=fetch_news.fallback_summary("Newest article", "Excerpt"))
+    monkeypatch.setattr(fetch_news, "Summarizer", lambda: Mock(summarize=summarize))
+
+    data = fetch_news.generate_news(existing_news, [SOURCE], limit=15, no_llm=False, now=NOW)
+
+    assert len(data["items"]) == 200
+    assert data["items"][0]["url"] == "https://example.com/news/newest"
+    summarize.assert_called_once()
+
+
+def test_source_failure_continues_and_all_fail_returns_one(mock_feed, monkeypatch, caplog):
+    response = mock_feed.return_value
+    bad_source = {**SOURCE, "id": "unavailable", "feed_url": "https://example.com/unavailable"}
+    mock_feed.side_effect = [requests.Timeout("timed out"), response]
+    assert fetch_news.collect_articles([bad_source, SOURCE], "2026-12-06T00:00:00Z", fetch_news.utc_string(NOW))
+    assert "Could not read unavailable" in caplog.text
+
+    mock_feed.side_effect = requests.Timeout("timed out")
+    real_read_json = fetch_news.read_json
+    monkeypatch.setattr(
+        fetch_news, "read_json",
+        lambda path: [bad_source] if path == fetch_news.SOURCES_PATH else real_read_json(path),
+    )
+    assert fetch_news.main(["--no-llm", "--dry-run"]) == 1
+
+
+def test_dry_run_skips_llm_and_honors_environment_limit(mock_feed, monkeypatch, tmp_path, capsys, existing_news):
+    class FixedDatetime(datetime):
+        @classmethod
+        def now(cls, tz=None):
+            return NOW
+
+    path = tmp_path / "news.json"
+    fetch_news.write_news(path, json.dumps(existing_news))
+    contents_before = path.read_bytes()
+    source_path = tmp_path / "sources.json"
+    source_path.write_text(json.dumps([SOURCE]), encoding="utf-8")
+    monkeypatch.setattr(fetch_news, "NEWS_PATH", path)
+    monkeypatch.setattr(fetch_news, "SOURCES_PATH", source_path)
+    monkeypatch.setattr(fetch_news, "datetime", FixedDatetime)
+    monkeypatch.setattr(fetch_news, "Summarizer", Mock(side_effect=AssertionError("LLM used")))
+    monkeypatch.setenv("MAX_NEW_ITEMS", "1")
+
+    assert fetch_news.main(["--no-llm", "--dry-run", "--limit", "3"]) == 0
+    output = capsys.readouterr().out
+    data = json.loads(output)
+    assert output.endswith("\n")
+    assert len(data["items"]) == len(existing_news["items"]) + 1
+    assert next(item for item in data["items"] if item["source"]["id"] == SOURCE["id"])["summary_status"] == "fallback"
+    assert path.read_bytes() == contents_before
+    validate_news(data, path)
+
+    assert fetch_news.main(["--no-llm", "--limit", "1"]) == 0
+    assert path.read_bytes().decode("utf-8") == output
+
+
+def test_invalid_output_keeps_existing_file(tmp_path, existing_news):
+    path = tmp_path / "news.json"
+    original = json.dumps(existing_news)
+    fetch_news.write_news(path, original)
+    with pytest.raises(DataError, match="generated_at"):
+        fetch_news.write_news(path, '{"items": [], "schema_version": "1.0"}')
+    assert path.read_text(encoding="utf-8") == original
+    assert list(tmp_path.iterdir()) == [path]
