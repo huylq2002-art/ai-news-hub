@@ -41,7 +41,7 @@ TASKS:
    - Write safely: write to a temp file, validate against the schema, then replace the real file. UTF-8, ensure_ascii=False, indent=2, trailing newline.
    - CLI flags: --dry-run (print, don't write), --no-llm (skip the LLM, produce fallback items), --limit N.
 3. summarize.py:
-   - Use the "openai" Python SDK with base_url, api_key, model read from env vars LLM_BASE_URL, LLM_API_KEY, LLM_MODEL. Default provider: Gemini via its OpenAI-compatible endpoint. Fallback: GitHub Models. Check the official docs for the correct base_url of each and document them in the PR description.
+   - Use the "openai" Python SDK with base_url, api_key, model read from env vars LLM_BASE_URL, LLM_API_KEY, LLM_MODEL. Default provider: Gemini via its OpenAI-compatible endpoint (https://generativelanguage.googleapis.com/v1beta/openai/). GitHub Models was retired on 2026-07-30, so do NOT use it. Optional second provider: if LLM_FALLBACK_BASE_URL, LLM_FALLBACK_API_KEY and LLM_FALLBACK_MODEL are all set, try it after the primary fails; if unset, skip it silently. Document both in the PR description.
    - Load the prompt from scripts/prompts/summarize_vi.txt and substitute {title}, {source}, {content} using str.replace. Do NOT use str.format (the file contains literal braces). Truncate content to ~6000 chars.
    - Validate the returned JSON: all keys present; category and access must be allowed values (otherwise use "other" / "unknown"); normalize tags to lowercase-hyphenated, max 3. If the JSON can't be parsed, retry once.
    - On 429 or 5xx: retry with backoff (2 s, 4 s, 8 s; max 3 tries). Sleep ~4 s between calls to stay within free-tier limits.
@@ -51,9 +51,9 @@ TASKS:
 4. validate_data.py: use jsonschema (Draft 2020-12) to validate data/news.json and data/tools.json against schemas/. Extra checks: every tool category exists, ids are unique, news is sorted correctly. On error exit 1 with a readable message (file, path, reason).
 5. .github/workflows/update-news.yml:
    - Triggers: cron "0 23 * * *" (06:00 Vietnam time) and workflow_dispatch.
-   - permissions: contents: write (add models: read if using GitHub Models). Use concurrency so runs don't overlap. timeout-minutes: 15.
+   - permissions: contents: write. Use concurrency so runs don't overlap. timeout-minutes: 15.
    - Steps: checkout, setup-python 3.12 with pip cache, install requirements, run fetch_news.py, run validate_data.py, commit data/news.json only if changed (author github-actions[bot], message "chore(data): update news YYYY-MM-DD"), push.
-   - Key from secrets.LLM_API_KEY; model and endpoint from vars.LLM_MODEL, vars.LLM_BASE_URL.
+   - Key from secrets.LLM_API_KEY; model and endpoint from vars.LLM_MODEL, vars.LLM_BASE_URL. Optional: secrets.LLM_FALLBACK_API_KEY, vars.LLM_FALLBACK_MODEL, vars.LLM_FALLBACK_BASE_URL.
 6. .github/workflows/ci.yml: on push and pull_request, run validate_data.py and pytest.
 7. scripts/tests/: pytest with sample RSS fixtures and a mocked LLM, NO real network calls. Cover: dedupe, trimming beyond 200 items or older than 60 days, fallback when the LLM fails, normalization of invalid category/access, output matches the schema, validate_data rejects a broken file.
 

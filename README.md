@@ -68,7 +68,7 @@ Prompt để giao việc: [docs/prompts/codex.md](docs/prompts/codex.md) và [do
    - Name: `LLM_API_KEY` · Secret: dán key
 3. **Thêm Variables** (cùng trang, tab *Variables*):
    - `LLM_MODEL`: tên model Flash/Flash-Lite đang có trong AI Studio
-   - `LLM_BASE_URL`: endpoint tương thích OpenAI của Gemini (Codex sẽ ghi giá trị đúng trong PR)
+   - `LLM_BASE_URL`: `https://generativelanguage.googleapis.com/v1beta/openai/`
 4. **Bật GitHub Pages:** **Settings** → **Pages** → *Source: Deploy from a branch* → Branch `main`, thư mục `/ (root)` → **Save**.
    Vài phút sau web có ở `https://<tên-github-của-bạn>.github.io/ai-news-hub/`.
 5. **Chạy thử workflow:** tab **Actions** → *Update news* → **Run workflow**.

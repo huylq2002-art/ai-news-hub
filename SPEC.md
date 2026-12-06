@@ -5,7 +5,7 @@
 > **Agents communicate in English** (replies, commit messages, PR descriptions, code comments).
 > **User-facing content is Vietnamese** (UI text, news summaries).
 
-Version: 1.0 · Updated: 2026-12-06
+Version: 1.1 · Updated: 2026-12-07
 
 ## 1. Goal
 
@@ -28,7 +28,7 @@ Audience: the project owner first (daily use), then general users and students i
 | Frontend | Plain HTML + CSS + JavaScript (ES modules). No framework, no npm, no build step, no CDN libraries |
 | Data | `data/news.json`, `data/tools.json` |
 | Backend | Python 3.12: `feedparser`, `requests`, `openai` (SDK), `jsonschema`, `pytest` |
-| LLM | Any OpenAI-compatible endpoint. Primary: Gemini API (free tier). Fallback: GitHub Models |
+| LLM | Any OpenAI-compatible endpoint. Primary: Gemini API free tier (`https://generativelanguage.googleapis.com/v1beta/openai/`). No second provider required (GitHub Models was retired on 2026-07-30); if the LLM fails, items are saved with `summary_status = "fallback"` and retried later only if a second provider is configured via optional `LLM_FALLBACK_*` variables |
 | Automation | GitHub Actions, cron `0 23 * * *` (06:00 Vietnam time) + manual trigger |
 | Hosting | GitHub Pages, branch `main`, root folder (public repo) |
 
@@ -122,7 +122,7 @@ Rules:
 
 ## 8. Security
 
-- The API key lives only in GitHub Secrets (`LLM_API_KEY`). Model and endpoint live in GitHub Variables (`LLM_MODEL`, `LLM_BASE_URL`). Never commit `.env`, never print the key to logs.
+- The API key lives only in GitHub Secrets (`LLM_API_KEY`). Model and endpoint live in GitHub Variables (`LLM_MODEL`, `LLM_BASE_URL`). Optional second provider: `LLM_FALLBACK_API_KEY` (Secret), `LLM_FALLBACK_MODEL`, `LLM_FALLBACK_BASE_URL` (Variables); if unset, it is skipped. Never commit `.env`, never print the key to logs.
 - Frontend: JSON data is rendered only via `textContent` / `createElement`, **never `innerHTML`**. External links use `target="_blank" rel="noopener noreferrer"` and accept only `https://` URLs.
 
 ## 9. Project-wide definition of done
