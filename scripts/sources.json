@@ -1,0 +1,37 @@
+[
+  {
+    "id": "openai",
+    "name": "OpenAI",
+    "feed_url": "https://openai.com/news/rss.xml",
+    "type": "rss",
+    "enabled": true
+  },
+  {
+    "id": "deepmind",
+    "name": "Google DeepMind",
+    "feed_url": "https://deepmind.google/blog/rss.xml",
+    "type": "rss",
+    "enabled": true
+  },
+  {
+    "id": "google-ai",
+    "name": "Google AI",
+    "feed_url": "https://blog.google/technology/ai/rss/",
+    "type": "rss",
+    "enabled": true
+  },
+  {
+    "id": "huggingface",
+    "name": "Hugging Face",
+    "feed_url": "https://huggingface.co/blog/feed.xml",
+    "type": "rss",
+    "enabled": true
+  },
+  {
+    "id": "anthropic",
+    "name": "Anthropic",
+    "feed_url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml",
+    "type": "rss",
+    "enabled": true
+  }
+]
