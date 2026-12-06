@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AI News Hub — Beginner-friendly AI news summaries and tools catalog.">
+  <title>Tin tức AI — AI News Hub</title>
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="modulepreload" href="assets/js/i18n.js">
+  <link rel="modulepreload" href="assets/js/common.js">
+  <link rel="preload" href="data/news.json" as="fetch" crossorigin>
+</head>
+<body data-title-key="newsPageTitle">
+  <a class="skip-link" href="#main-content" data-i18n="skipToContent">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img class="brand-icon" src="assets/img/favicon.svg" alt="" width="28" height="28">
+        <span data-i18n="siteName">AI News Hub</span>
+      </a>
+
+      <div class="nav-group">
+        <nav class="site-nav" data-i18n-aria="navLabel" aria-label="Main navigation">
+          <a class="nav-link" href="index.html" aria-current="page" data-i18n="navNews">News</a>
+          <a class="nav-link" href="tools.html" data-i18n="navTools">AI Tools</a>
+        </nav>
+        <button id="lang-switch" class="lang-switch" type="button" hidden>EN</button>
+      </div>
+    </div>
+  </header>
+
+  <noscript>
+    <div class="noscript-banner">
+      Trang web cần bật JavaScript để tải dữ liệu tin tức AI.
+    </div>
+  </noscript>
+
+  <main id="main-content" class="container">
+    <section class="page-hero">
+      <h1 class="page-title" data-i18n="newsHeading">AI News</h1>
+      <p class="page-subtitle" data-i18n="newsSubtitle"></p>
+      <p id="news-updated" class="updated-line" aria-live="polite"></p>
+    </section>
+
+    <section class="filters-panel" aria-label="News filters">
+      <div class="filters-grid filters-grid-news">
+        <div class="field field-search">
+          <label class="field-label" for="news-search" data-i18n="newsSearchLabel">Search</label>
+          <input
+            id="news-search"
+            class="input"
+            type="search"
+            autocomplete="off"
+            data-i18n-placeholder="newsSearchPlaceholder"
+          >
+        </div>
+
+        <div class="field">
+          <label class="field-label" for="filter-source" data-i18n="filterSourceLabel">Source</label>
+          <select id="filter-source" class="select"></select>
+        </div>
+
+        <div class="field">
+          <label class="field-label" for="filter-category" data-i18n="filterCategoryLabel">Category</label>
+          <select id="filter-category" class="select"></select>
+        </div>
+
+        <div class="field">
+          <label class="field-label" for="filter-access" data-i18n="filterAccessLabel">Access</label>
+          <select id="filter-access" class="select"></select>
+        </div>
+      </div>
+
+      <div class="filters-footer">
+        <p id="news-count" class="result-count" aria-live="polite"></p>
+        <button id="news-clear" class="btn btn-secondary btn-sm" type="button" data-i18n="clearFilters">Clear</button>
+      </div>
+    </section>
+
+    <section id="news-container" aria-live="polite"></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p data-i18n="footerNote"></p>
+    </div>
+  </footer>
+
+  <script type="module" src="assets/js/news.js"></script>
+</body>
+</html>
