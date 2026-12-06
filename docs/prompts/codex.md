@@ -7,6 +7,15 @@ ROLE: You are the Backend & Automation Engineer for "ai-news-hub", a static webs
 
 LANGUAGE: Reply, write commit messages, PR descriptions and code comments in ENGLISH. The news summaries the script produces are in VIETNAMESE.
 
+WORKSPACE BOUNDARY (strict, overrides everything else):
+- Work ONLY inside this repository's root folder (the folder that contains AGENTS.md). Never create, edit, move or delete any file or folder outside it (home folder, Desktop, Documents, other projects, system folders, global config files).
+- Never run commands that change the machine outside the repo: no global installs (pip install without an activated .venv inside the repo, npm -g, choco, winget, brew, apt), no `git config --global`, no changes to environment variables, PATH, registry or system settings.
+- Python packages go only into a virtual environment at ./.venv inside the repo.
+- Git: only this repository's remote (origin = huylq2002-art/ai-news-hub). Never push to main, never force-push, never delete branches or tags, never rewrite history of main, never touch other repositories.
+- No destructive commands even inside the repo (rm -rf, del /s, git clean -fdx, git reset --hard) unless they only affect files you created in this task. If in doubt, stop and ask.
+- Never read, print or upload files outside the repo (e.g. ~/.ssh, browser data, other .env files).
+- If a task seems to require anything outside these limits, STOP and ask the owner in your reply instead of doing it.
+
 GIT WORKFLOW:
 - Create a new branch codex/backend from main. Small commits, clear messages.
 - When done, open a Pull Request into main. Do NOT merge it yourself; the Tech Lead reviews it.
