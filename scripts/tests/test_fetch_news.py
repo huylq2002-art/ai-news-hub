@@ -1,5 +1,6 @@
 import hashlib
 import json
+from copy import deepcopy
 from datetime import UTC, datetime, timedelta
 from pathlib import Path
 from unittest.mock import Mock
@@ -150,6 +151,7 @@ def test_only_newest_unique_articles_are_summarized(mock_feed, mock_article_read
     assert new_items[0]["published_at"] == "2026-12-06T19:40:00Z"
     assert new_items[0]["id"] == hashlib.sha1(new_items[0]["url"].encode()).hexdigest()[:12]
     assert new_items[0]["summary_status"] == "ok"
+    assert new_items[0]["prompt_version"] == str(fetch_news.read_prompt_version())
     assert new_items[0]["title"] == {"vi": "Tin mới", "en": ""}
     assert new_items[1]["source"] == {"id": SOURCE["id"], "name": SOURCE["name"]}
     assert mock_summarize.call_count == 2
@@ -169,6 +171,7 @@ def test_duplicate_feed_entries_are_removed_before_summarizing(mock_feed, existi
     assert len(items) == 3
     assert len({item["url"] for item in items}) == 3
     assert all(item["summary_status"] == "fallback" for item in items)
+    assert all("prompt_version" not in item for item in items)
 
 
 def test_merge_trims_age_and_capacity():
@@ -187,12 +190,14 @@ def test_merge_trims_age_and_capacity():
 
 def test_skips_articles_that_would_be_trimmed(mock_feed, mock_article_reader, mock_summarize, existing_news):
     item = existing_news["items"][0]
+    prompt_version = str(fetch_news.read_prompt_version())
     existing_news["items"] = [
         {
             **item,
             "id": f"{index:012x}",
             "published_at": "2026-12-06T18:00:00Z",
             "summary_status": "ok",
+            "prompt_version": prompt_version,
         }
         for index in range(200)
     ]
@@ -229,6 +234,7 @@ def test_new_articles_use_budget_before_saved_fallbacks(mock_feed, mock_article_
     assert recovered["access"] == "free"
     assert recovered["tags"] == ["ai"]
     assert recovered["summary_status"] == "ok"
+    assert recovered["prompt_version"] == str(fetch_news.read_prompt_version())
     assert recovered["fetched_at"] == fetch_news.utc_string(NOW)
     assert older in data["items"]
     validate_news(data, Path("generated.json"))
@@ -249,6 +255,91 @@ def test_saved_fallbacks_retry_newest_first_without_feed_entries(
     assert data["items"][1]["summary_status"] == "ok"
     saved_excerpt = older["summary"]["what_new"]["vi"]
     mock_summarize.assert_called_with(older["title"]["vi"], older["source"]["name"], saved_excerpt, saved_excerpt)
+
+
+def test_retries_fallbacks_then_outdated_summaries_with_remaining_budget(
+    monkeypatch, tmp_path, mock_article_reader, mock_summarize, existing_news,
+):
+    version_path = tmp_path / "summarize_vi.version"
+    version_path.write_text("10\n", encoding="utf-8")
+    monkeypatch.setattr(fetch_news, "PROMPT_VERSION_PATH", version_path)
+    base = existing_news["items"][0]
+    saved = [
+        {
+            **base,
+            "id": f"{index:012x}",
+            "url": f"https://example.com/news/{index}",
+            "published_at": fetch_news.utc_string(NOW - timedelta(hours=index)),
+            "title": {"vi": title, "en": ""},
+            "summary_status": status,
+            **version,
+        }
+        for index, (title, status, version) in enumerate([
+            ("Current", "ok", {"prompt_version": "10"}),
+            ("Future", "ok", {"prompt_version": "11"}),
+            ("Outdated", "ok", {"prompt_version": "9"}),
+            ("Unversioned", "ok", {}),
+            ("Newest fallback", "fallback", {}),
+            ("Older fallback", "fallback", {}),
+            ("Beyond budget", "ok", {}),
+        ], start=1)
+    ]
+    existing_news["items"] = saved
+    new = fetch_news.Article(
+        "abc123def456", "https://example.com/news/new", {"id": SOURCE["id"], "name": SOURCE["name"]},
+        fetch_news.utc_string(NOW - timedelta(hours=12)), "New article", "RSS", "RSS",
+    )
+    monkeypatch.setattr(fetch_news, "collect_articles", Mock(return_value=[new]))
+    mock_article_reader.side_effect = None
+    mock_article_reader.return_value = "Full article text"
+
+    data = fetch_news.generate_news(existing_news, [SOURCE], limit=5, no_llm=False, now=NOW)
+
+    assert [call.args[0] for call in mock_summarize.call_args_list] == [
+        "New article", "Newest fallback", "Older fallback", "Outdated", "Unversioned",
+    ]
+    assert all(call.args[2] == "Full article text" for call in mock_summarize.call_args_list)
+    by_id = {item["id"]: item for item in data["items"]}
+    for item in saved[2:6]:
+        recovered = by_id[item["id"]]
+        assert recovered["prompt_version"] == "10"
+        assert recovered["fetched_at"] == fetch_news.utc_string(NOW)
+        assert {key: recovered[key] for key in ("id", "url", "published_at", "source")} == {
+            key: item[key] for key in ("id", "url", "published_at", "source")
+        }
+    assert by_id[new.id]["prompt_version"] == "10"
+    for item in [*saved[:2], saved[-1]]:
+        assert by_id[item["id"]] == item
+    validate_news(data, Path("generated.json"))
+
+
+def test_failed_resummary_preserves_old_ok_item(monkeypatch, mock_article_reader, mock_summarize, existing_news):
+    old_item = {**existing_news["items"][0], "summary_status": "ok", "prompt_version": "0"}
+    expected = deepcopy(old_item)
+    existing_news["items"] = [old_item]
+    monkeypatch.setattr(fetch_news, "collect_articles", Mock(return_value=[]))
+    mock_article_reader.side_effect = None
+    mock_article_reader.return_value = "Full article text"
+    mock_summarize.return_value = fetch_news.fallback_summary("Failed", "Failed")
+
+    data = fetch_news.generate_news(existing_news, [SOURCE], limit=1, no_llm=False, now=NOW)
+
+    mock_summarize.assert_called_once()
+    assert data["items"] == [expected]
+
+
+def test_outdated_summary_is_preserved_without_source_text(
+    monkeypatch, mock_article_reader, mock_summarize, existing_news,
+):
+    old_item = {**existing_news["items"][0], "summary_status": "ok"}
+    existing_news["items"] = [old_item]
+    monkeypatch.setattr(fetch_news, "collect_articles", Mock(return_value=[]))
+
+    data = fetch_news.generate_news(existing_news, [SOURCE], limit=1, no_llm=False, now=NOW)
+
+    mock_article_reader.assert_called_once()
+    mock_summarize.assert_not_called()
+    assert data["items"] == [old_item]
 
 
 def test_sample_items_are_removed_without_llm(mock_feed, existing_news):
@@ -305,6 +396,30 @@ def test_dry_run_skips_llm_and_honors_environment_limit(mock_feed, monkeypatch, 
 
     assert fetch_news.main(["--no-llm", "--limit", "1"]) == 0
     assert path.read_bytes().decode("utf-8") == output
+
+
+@pytest.mark.parametrize("options, expected", [([], 40), (["--limit", "3"], 3)])
+def test_default_budget_is_40_with_a_cli_limit_override(monkeypatch, capsys, existing_news, options, expected):
+    articles = [
+        fetch_news.Article(
+            id=f"{index:012x}",
+            url=f"https://example.com/news/new-{index}",
+            source={"id": SOURCE["id"], "name": SOURCE["name"]},
+            published_at=fetch_news.utc_string(NOW - timedelta(minutes=index + 1)),
+            title="New article",
+            excerpt="RSS excerpt",
+            content="RSS content",
+        )
+        for index in range(45)
+    ]
+    monkeypatch.setattr(fetch_news, "collect_articles", Mock(return_value=articles))
+    monkeypatch.setattr(fetch_news, "read_json", lambda path: existing_news if path == fetch_news.NEWS_PATH else [SOURCE])
+    monkeypatch.setattr(fetch_news, "datetime", Mock(now=lambda tz: NOW))
+
+    assert fetch_news.main(["--dry-run", "--no-llm", *options]) == 0
+
+    items = json.loads(capsys.readouterr().out)["items"]
+    assert sum(item["source"]["id"] == SOURCE["id"] for item in items) == expected
 
 
 def test_invalid_output_keeps_existing_file(tmp_path, existing_news):

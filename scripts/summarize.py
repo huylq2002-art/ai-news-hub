@@ -17,6 +17,10 @@ DEFAULT_MODEL = "gemini-3.1-flash-lite"
 SUMMARY_POINTS = ("what_new", "what_changed", "who_can_use")
 CATEGORIES = ("model_release", "product", "research", "open_source", "policy", "tutorial", "other")
 ACCESS_VALUES = ("free", "partial", "paid", "none", "unknown")
+VIETNAMESE_LETTERS = re.compile(
+    "[àáảãạăằắẳẵặâầấẩẫậđèéẻẽẹêềếểễệìíỉĩịòóỏõọôồốổỗộơờớởỡợùúủũụưừứửữựỳýỷỹỵ]",
+    re.IGNORECASE,
+)
 LOG = logging.getLogger(__name__)
 
 
@@ -57,12 +61,15 @@ def parse_summary(content):
         value = data.get(field)
         if not isinstance(value, str) or not value.strip():
             raise ValueError(f"Missing or invalid {field}")
-        value = " ".join(value.split())
+        value = unicodedata.normalize("NFC", " ".join(value.split()))
         if field == "title_vi":
-            summary[field] = value[:90]
+            value = value[:90]
         else:
             sentences = re.split(r"(?<=[.!?])\s+", value, maxsplit=2)
-            summary[field] = " ".join(sentences[:2])[:219]
+            value = " ".join(sentences[:2])[:219]
+        if len(value) > 40 and not VIETNAMESE_LETTERS.search(value):
+            raise ValueError(f"{field} lacks Vietnamese diacritics")
+        summary[field] = value
 
     if "category" not in data or "access" not in data or not isinstance(data.get("tags"), list):
         raise ValueError("Missing category, access, or tags")
@@ -113,7 +120,7 @@ class Summarizer:
 
     def call_provider(self, name, client, model, prompt):
         backoff = iter((2, 4, 8))
-        retried_json = False
+        retried_response = False
         # Allow one initial call and up to three retries per provider.
         for attempt in range(4):
             delay = self.next_call_at - time.monotonic()
@@ -143,7 +150,7 @@ class Summarizer:
                 return parse_summary(content)
             except (ValueError, TypeError):
                 LOG.warning("%s LLM returned an invalid summary", name)
-                if retried_json:
+                if retried_response:
                     break
-                retried_json = True
+                retried_response = True
         return None
