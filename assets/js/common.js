@@ -7,6 +7,50 @@ import { ENABLE_ENGLISH, applyStaticTranslations, getLang, setLang, ui } from ".
 
 const VIETNAM_TZ = "Asia/Ho_Chi_Minh";
 
+// Cache Intl.DateTimeFormat instances so rendering dozens of cards stays fast on mobile.
+const dayKeyFormatter = new Intl.DateTimeFormat("en-CA", {
+  timeZone: VIETNAM_TZ,
+  year: "numeric",
+  month: "2-digit",
+  day: "2-digit"
+});
+
+const fullDateFormatters = new Map();
+const calendarDateFormatters = new Map();
+
+function getFullDateFormatter(locale) {
+  if (!fullDateFormatters.has(locale)) {
+    fullDateFormatters.set(
+      locale,
+      new Intl.DateTimeFormat(locale, {
+        timeZone: VIETNAM_TZ,
+        hour: "2-digit",
+        minute: "2-digit",
+        day: "2-digit",
+        month: "2-digit",
+        year: "numeric",
+        hour12: false
+      })
+    );
+  }
+  return fullDateFormatters.get(locale);
+}
+
+function getCalendarDateFormatter(locale) {
+  if (!calendarDateFormatters.has(locale)) {
+    calendarDateFormatters.set(
+      locale,
+      new Intl.DateTimeFormat(locale, {
+        timeZone: VIETNAM_TZ,
+        day: "2-digit",
+        month: "2-digit",
+        year: "numeric"
+      })
+    );
+  }
+  return calendarDateFormatters.get(locale);
+}
+
 /**
  * Security check: only allow external links starting with https://.
  */
@@ -101,15 +145,7 @@ export function createExternalLink(url, text, className, ariaLabel) {
  * Returns YYYY-MM-DD in Vietnam time (Asia/Ho_Chi_Minh) for calendar-day comparison.
  */
 function getVietnamDayKey(date) {
-  const parts = new Intl.DateTimeFormat("en-CA", {
-    timeZone: VIETNAM_TZ,
-    year: "numeric",
-    month: "2-digit",
-    day: "2-digit"
-  }).formatToParts(date);
-
-  const map = Object.fromEntries(parts.map((p) => [p.type, p.value]));
-  return `${map.year}-${map.month}-${map.day}`;
+  return dayKeyFormatter.format(date);
 }
 
 /**
@@ -121,15 +157,7 @@ export function formatFullDateTime(isoString) {
     return "";
   }
   const locale = getLang() === "en" ? "en-GB" : "vi-VN";
-  return new Intl.DateTimeFormat(locale, {
-    timeZone: VIETNAM_TZ,
-    hour: "2-digit",
-    minute: "2-digit",
-    day: "2-digit",
-    month: "2-digit",
-    year: "numeric",
-    hour12: false
-  }).format(date);
+  return getFullDateFormatter(locale).format(date);
 }
 
 /**
@@ -146,12 +174,7 @@ export function formatCalendarDate(dateString) {
   // Use midday UTC so timezone conversion never shifts the calendar day.
   const date = new Date(Date.UTC(parts[0], parts[1] - 1, parts[2], 12, 0, 0));
   const locale = getLang() === "en" ? "en-GB" : "vi-VN";
-  return new Intl.DateTimeFormat(locale, {
-    timeZone: VIETNAM_TZ,
-    day: "2-digit",
-    month: "2-digit",
-    year: "numeric"
-  }).format(date);
+  return getCalendarDateFormatter(locale).format(date);
 }
 
 /**

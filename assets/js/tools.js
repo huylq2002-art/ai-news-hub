@@ -16,6 +16,8 @@ import {
 } from "./common.js";
 
 const DATA_URL = "data/tools.json";
+const DESKTOP_MQ = window.matchMedia("(min-width: 768px)");
+const nameCollator = new Intl.Collator("vi", { sensitivity: "base" });
 const PRICING_MODELS = ["free", "freemium", "paid", "open_source"];
 const EASE_LEVELS = [5, 4, 3, 2, 1];
 const VI_LEVELS = ["good", "basic", "none"];
@@ -46,7 +48,9 @@ const dom = {
   sort: document.getElementById("tools-sort"),
   clear: document.getElementById("tools-clear"),
   count: document.getElementById("tools-count"),
-  container: document.getElementById("tools-container")
+  comparison: document.getElementById("tools-comparison"),
+  container: document.getElementById("tools-container"),
+  disclaimer: document.getElementById("tools-disclaimer")
 };
 
 function readStateFromUrl() {
@@ -299,6 +303,214 @@ function createPricingBadge(model) {
   });
 }
 
+/**
+ * Extracts non-empty localized strings from an optional array of LocalizedText.
+ */
+function getLocalizedList(items) {
+  if (!Array.isArray(items)) {
+    return [];
+  }
+  return items.map((item) => t(item)).filter(Boolean);
+}
+
+function buildBulletList(items, listClass) {
+  if (items.length === 0) {
+    return el("span", { text: ui("emptyValue") });
+  }
+  const ul = el("ul", { className: `compare-list ${listClass}` });
+  for (const text of items) {
+    ul.appendChild(el("li", { text }));
+  }
+  return ul;
+}
+
+/**
+ * Collapsible "Điểm mạnh / Hạn chế" block for the "Tất cả" view.
+ * Returns null if the tool has no strengths/limitations/best_for (old data).
+ */
+function buildProsConsDetails(tool) {
+  const bestFor = t(tool.best_for);
+  const strengths = getLocalizedList(tool.strengths);
+  const limitations = getLocalizedList(tool.limitations);
+
+  if (!bestFor && strengths.length === 0 && limitations.length === 0) {
+    return null;
+  }
+
+  const body = el("div", { className: "pros-cons-body" });
+
+  if (bestFor) {
+    body.appendChild(
+      el(
+        "div",
+        {},
+        el("p", { className: "pros-cons-group-title", text: ui("rowBestFor") }),
+        el("span", { text: bestFor })
+      )
+    );
+  }
+  if (strengths.length > 0) {
+    body.appendChild(
+      el(
+        "div",
+        {},
+        el("p", { className: "pros-cons-group-title", text: ui("rowStrengths") }),
+        buildBulletList(strengths, "compare-list-pro")
+      )
+    );
+  }
+  if (limitations.length > 0) {
+    body.appendChild(
+      el(
+        "div",
+        {},
+        el("p", { className: "pros-cons-group-title", text: ui("rowLimitations") }),
+        buildBulletList(limitations, "compare-list-con")
+      )
+    );
+  }
+
+  return el(
+    "details",
+    { className: "pros-cons-details" },
+    el("summary", { text: ui("prosConsSummary") }),
+    body
+  );
+}
+
+/**
+ * Renders the "So sánh nhanh" panel when a single category chip is selected.
+ */
+function renderComparisonPanel(tools) {
+  const cat = state.cat ? state.categoryMap.get(state.cat) : null;
+  if (!cat || state.loading || state.error) {
+    dom.comparison.hidden = true;
+    dom.comparison.replaceChildren();
+    return;
+  }
+
+  const catName = t(cat.name);
+  const catDesc = t(cat.description);
+  const catRec = t(cat.recommendation);
+
+  const panel = el("div", { className: "comparison-panel" });
+
+  panel.appendChild(
+    el("h2", {
+      className: "comparison-title",
+      text: ui("comparisonHeading", { category: `${cat.icon} ${catName}` })
+    })
+  );
+
+  if (catDesc) {
+    panel.appendChild(el("p", { className: "comparison-desc", text: catDesc }));
+  }
+
+  if (catRec) {
+    panel.appendChild(
+      el(
+        "div",
+        { className: "recommendation-box" },
+        el("span", { className: "recommendation-label", text: ui("recommendationLabel") }),
+        el("p", { className: "recommendation-text", text: catRec })
+      )
+    );
+  }
+
+  if (tools.length > 0) {
+    const scroller = el("div", {
+      className: "comparison-scroller",
+      attrs: {
+        role: "region",
+        tabindex: "0",
+        "aria-label": ui("comparisonAriaLabel", { category: catName })
+      }
+    });
+
+    for (const tool of tools) {
+      const bestFor = t(tool.best_for) || ui("emptyValue");
+      const strengths = getLocalizedList(tool.strengths);
+      const limitations = getLocalizedList(tool.limitations);
+      const toolLink = createExternalLink(
+        tool.url,
+        `${ui("openTool")} ↗`,
+        "btn btn-primary btn-sm",
+        ui("openToolAria", { name: tool.name })
+      );
+
+      const col = el(
+        "article",
+        { className: "compare-col" },
+        el(
+          "div",
+          { className: "compare-col-head" },
+          el(
+            "div",
+            {},
+            el("h3", { className: "compare-col-name", text: tool.name }),
+            el("span", { className: "tool-vendor", text: tool.vendor })
+          ),
+          createPricingBadge(tool.pricing.model)
+        ),
+        el(
+          "dl",
+          { className: "compare-rows" },
+          el(
+            "div",
+            { className: "compare-row" },
+            el("dt", { text: ui("rowBestFor") }),
+            el("dd", { text: bestFor })
+          ),
+          el(
+            "div",
+            { className: "compare-row" },
+            el("dt", { text: ui("colFreeTier") }),
+            el("dd", { text: t(tool.pricing.free_tier) || ui("emptyValue") })
+          ),
+          el(
+            "div",
+            { className: "compare-row" },
+            el("dt", { text: ui("colPaidFrom") }),
+            el("dd", { text: formatPaidFrom(tool.pricing.paid_from_usd) })
+          ),
+          el(
+            "div",
+            { className: "compare-row" },
+            el("dt", { text: ui("colEase") }),
+            el("dd", {}, createEaseMeter(tool.ease_of_use))
+          ),
+          el(
+            "div",
+            { className: "compare-row" },
+            el("dt", { text: ui("colVietnamese") }),
+            el("dd", {}, createViBadge(tool.vietnamese_support))
+          ),
+          el(
+            "div",
+            { className: "compare-row" },
+            el("dt", { text: ui("rowStrengths") }),
+            el("dd", {}, buildBulletList(strengths, "compare-list-pro"))
+          ),
+          el(
+            "div",
+            { className: "compare-row" },
+            el("dt", { text: ui("rowLimitations") }),
+            el("dd", {}, buildBulletList(limitations, "compare-list-con"))
+          )
+        ),
+        toolLink ? el("div", { className: "compare-col-footer" }, toolLink) : null
+      );
+
+      scroller.appendChild(col);
+    }
+
+    panel.appendChild(scroller);
+  }
+
+  dom.comparison.hidden = false;
+  dom.comparison.replaceChildren(panel);
+}
+
 function buildDesktopTable(tools) {
   const headers = [
     ui("colTool"),
@@ -324,6 +536,8 @@ function buildDesktopTable(tools) {
       ui("openToolAria", { name: tool.name })
     );
 
+    const showProsCons = state.cat === "";
+
     const row = el(
       "tr",
       {},
@@ -332,7 +546,8 @@ function buildDesktopTable(tools) {
         {},
         el("span", { className: "table-tool-name", text: tool.name }),
         el("span", { className: "table-tool-vendor", text: tool.vendor }),
-        el("p", { className: "table-tool-desc", text: t(tool.description) })
+        el("p", { className: "table-tool-desc", text: t(tool.description) }),
+        showProsCons ? buildProsConsDetails(tool) : null
       ),
       el("td", {}, createCategoryBadges(tool.categories)),
       el(
@@ -366,6 +581,8 @@ function buildMobileCards(tools) {
       "btn btn-primary btn-sm",
       ui("openToolAria", { name: tool.name })
     );
+
+    const showProsCons = state.cat === "";
 
     const card = el(
       "article",
@@ -411,6 +628,7 @@ function buildMobileCards(tools) {
           el("dd", {}, createViBadge(tool.vietnamese_support))
         )
       ),
+      showProsCons ? buildProsConsDetails(tool) : null,
       toolLink
     );
 
@@ -462,12 +680,12 @@ function getFilteredTools() {
   // Sort a shallow copy by ease of use (desc) or name (A -> Z).
   return filtered.sort((a, b) => {
     if (state.sort === "name") {
-      return a.name.localeCompare(b.name, "vi", { sensitivity: "base" });
+      return nameCollator.compare(a.name, b.name);
     }
     if (b.ease_of_use !== a.ease_of_use) {
       return b.ease_of_use - a.ease_of_use;
     }
-    return a.name.localeCompare(b.name, "vi", { sensitivity: "base" });
+    return nameCollator.compare(a.name, b.name);
   });
 }
 
@@ -479,6 +697,31 @@ function updateUpdatedLine() {
   dom.updated.textContent = ui("toolsUpdatedAtLabel", {
     date: formatCalendarDate(state.updatedAt)
   });
+}
+
+function updateDisclaimerLine() {
+  if (state.loading || state.error || state.tools.length === 0) {
+    dom.disclaimer.hidden = true;
+    dom.disclaimer.textContent = "";
+    return;
+  }
+
+  // Pick the most recent last_verified date across loaded tools (fallback: updated_at).
+  const latestVerified = state.tools
+    .map((tool) => tool.last_verified)
+    .filter((d) => typeof d === "string" && d.length > 0)
+    .sort()
+    .pop() || state.updatedAt;
+
+  if (!latestVerified) {
+    dom.disclaimer.hidden = true;
+    return;
+  }
+
+  dom.disclaimer.textContent = ui("toolsDisclaimer", {
+    date: formatCalendarDate(latestVerified)
+  });
+  dom.disclaimer.hidden = false;
 }
 
 function clearFilters() {
@@ -502,20 +745,25 @@ function clearFilters() {
 
 function render() {
   updateUpdatedLine();
+  updateDisclaimerLine();
 
   if (state.loading) {
     dom.count.textContent = "";
+    dom.comparison.hidden = true;
     renderLoadingSkeleton();
     return;
   }
 
   if (state.error) {
     dom.count.textContent = "";
+    dom.comparison.hidden = true;
     renderErrorState(dom.container, "toolsErrorTitle", "toolsErrorDesc", loadTools);
     return;
   }
 
   const filtered = getFilteredTools();
+  renderComparisonPanel(filtered);
+
   const countKey = hasActiveFilters() ? "toolsResultCountFiltered" : "toolsResultCount";
   dom.count.textContent = ui(countKey, {
     shown: filtered.length,
@@ -527,9 +775,9 @@ function render() {
     return;
   }
 
+  // Render only the active responsive view (table >= 768px, cards < 768px) to keep mobile DOM fast.
   dom.container.replaceChildren(
-    buildDesktopTable(filtered),
-    buildMobileCards(filtered)
+    DESKTOP_MQ.matches ? buildDesktopTable(filtered) : buildMobileCards(filtered)
   );
 }
 
@@ -606,6 +854,12 @@ function bindEvents() {
     populateFilters();
     renderCategoryChips();
     render();
+  });
+
+  DESKTOP_MQ.addEventListener("change", () => {
+    if (!state.loading && !state.error) {
+      render();
+    }
   });
 }
 
