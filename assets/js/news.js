@@ -35,6 +35,7 @@ const state = {
   source: "",
   category: "",
   access: "",
+  showFallback: false,
   loading: false,
   error: false
 };
@@ -45,10 +46,36 @@ const dom = {
   source: document.getElementById("filter-source"),
   category: document.getElementById("filter-category"),
   access: document.getElementById("filter-access"),
+  showFallback: document.getElementById("news-show-fallback"),
   clear: document.getElementById("news-clear"),
   count: document.getElementById("news-count"),
   container: document.getElementById("news-container")
 };
+
+function readStateFromUrl() {
+  const params = new URLSearchParams(window.location.search);
+  state.showFallback = params.get("all") === "1";
+  if (dom.showFallback) {
+    dom.showFallback.checked = state.showFallback;
+  }
+}
+
+/**
+ * Syncs the "show unsummarized" toggle to the URL (?all=1).
+ */
+function syncUrlFromState() {
+  const params = new URLSearchParams(window.location.search);
+  if (state.showFallback) {
+    params.set("all", "1");
+  } else {
+    params.delete("all");
+  }
+  const queryString = params.toString();
+  const nextUrl = queryString
+    ? `${window.location.pathname}?${queryString}`
+    : window.location.pathname;
+  window.history.replaceState(null, "", nextUrl);
+}
 
 function populateSelect(selectEl, defaultLabel, options, selectedValue) {
   const fragment = document.createDocumentFragment();
@@ -115,10 +142,18 @@ function hasActiveFilters() {
   return Boolean(state.query.trim() || state.source || state.category || state.access);
 }
 
+function getBaseItems() {
+  if (state.showFallback) {
+    return state.items;
+  }
+  return state.items.filter((item) => item.summary_status !== "fallback");
+}
+
 function getFilteredItems() {
   const normalizedQuery = normalizeText(state.query);
+  const baseItems = getBaseItems();
 
-  return state.items.filter((item) => {
+  return baseItems.filter((item) => {
     if (state.source && item.source?.id !== state.source) {
       return false;
     }
@@ -254,11 +289,12 @@ function render() {
     return;
   }
 
+  const baseItems = getBaseItems();
   const filtered = getFilteredItems();
   const countKey = hasActiveFilters() ? "newsResultCountFiltered" : "newsResultCount";
   dom.count.textContent = ui(countKey, {
     shown: filtered.length,
-    total: state.items.length
+    total: baseItems.length
   });
 
   if (filtered.length === 0) {
@@ -321,6 +357,12 @@ function bindEvents() {
     render();
   });
 
+  dom.showFallback.addEventListener("change", (event) => {
+    state.showFallback = event.target.checked;
+    syncUrlFromState();
+    render();
+  });
+
   dom.clear.addEventListener("click", clearFilters);
 
   window.addEventListener("languagechange", () => {
@@ -331,6 +373,7 @@ function bindEvents() {
 
 function init() {
   initCommonUI();
+  readStateFromUrl();
   populateFilters();
   bindEvents();
   loadNews();

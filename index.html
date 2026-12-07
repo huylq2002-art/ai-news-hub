@@ -75,7 +75,13 @@
 
       <div class="filters-footer">
         <p id="news-count" class="result-count" aria-live="polite"></p>
-        <button id="news-clear" class="btn btn-secondary btn-sm" type="button" data-i18n="clearFilters">Clear</button>
+        <div class="filters-footer-actions">
+          <label class="toggle-control" for="news-show-fallback">
+            <input id="news-show-fallback" type="checkbox">
+            <span data-i18n="showFallbackLabel">Include unsummarized articles</span>
+          </label>
+          <button id="news-clear" class="btn btn-secondary btn-sm" type="button" data-i18n="clearFilters">Clear</button>
+        </div>
       </div>
     </section>
 
