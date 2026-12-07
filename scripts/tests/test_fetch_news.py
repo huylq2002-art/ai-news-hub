@@ -30,14 +30,117 @@ def mock_feed(monkeypatch):
     return request
 
 
-def test_only_newest_unique_articles_are_summarized(mock_feed, monkeypatch, existing_news):
+@pytest.fixture
+def article_page(monkeypatch):
+    article = fetch_news.Article(
+        "0123456789ab", "https://example.com/news/article", SOURCE,
+        fetch_news.utc_string(NOW), "Article title", "RSS summary", "More details from the RSS feed.",
+    )
+    response = requests.Response()
+    response.status_code = 200
+    response.url = article.url
+    response._content = b"<html><body><article>Article body</article></body></html>"
+    response._content_consumed = True
+    request = Mock(return_value=response)
+    monkeypatch.setattr(fetch_news.requests, "get", request)
+    return article, request
+
+
+def test_extracts_main_text_from_article_page(article_page):
+    article, request = article_page
+    body = (
+        "The team released a new evaluation toolkit this morning. It measures how well assistants "
+        "can work with graphs and tables across several example tasks. The public repository includes "
+        "sample datasets with detailed annotations. Students can download the examples to compare model "
+        "responses and reproduce the evaluation locally using a script provided by the research team."
+    )
+    request.return_value._content = f"<html><body><article><p>{body}</p></article></body></html>".encode()
+
+    assert fetch_news.ArticleReader().read(article) == body
+    request.assert_called_once_with(
+        article.url, timeout=20, headers={"User-Agent": "ai-news-hub-bot/1.0"}, stream=True,
+    )
+
+
+@pytest.mark.parametrize("page_text", [None, "x" * 299, "x" * 300])
+def test_uses_longer_rss_field_if_page_text_is_missing_short_or_shorter(article_page, monkeypatch, page_text):
+    article, _ = article_page
+    article.excerpt = "RSS summary with more detail. " * 12
+    monkeypatch.setattr(fetch_news, "extract", Mock(return_value=page_text))
+
+    assert fetch_news.ArticleReader().read(article) == article.excerpt
+
+
+def test_short_page_is_rejected_even_when_it_is_longer_than_rss(article_page, monkeypatch):
+    article, _ = article_page
+    monkeypatch.setattr(fetch_news, "extract", Mock(return_value="x" * 299))
+
+    assert fetch_news.ArticleReader().read(article) == article.content
+
+
+def test_download_and_extraction_failures_use_rss(article_page, monkeypatch):
+    article, request = article_page
+    extract = Mock(side_effect=ValueError("Unreadable article"))
+    monkeypatch.setattr(fetch_news, "extract", extract)
+
+    assert fetch_news.ArticleReader().read(article) == article.content
+    extract.assert_called_once()
+    extract.reset_mock()
+    request.side_effect = requests.Timeout("Article download timed out")
+    assert fetch_news.ArticleReader().read(article) == article.content
+    extract.assert_not_called()
+
+
+def test_article_download_stops_at_size_limit(article_page, monkeypatch):
+    article, request = article_page
+
+    def oversized_page(chunk_size):
+        for _ in range(fetch_news.ARTICLE_MAX_BYTES // chunk_size):
+            yield b"x" * chunk_size
+        yield b"x"
+        pytest.fail("Article download continued past the size limit")
+
+    request.return_value.iter_content = oversized_page
+    extract = Mock()
+    monkeypatch.setattr(fetch_news, "extract", extract)
+
+    assert fetch_news.ArticleReader().read(article) == article.content
+    extract.assert_not_called()
+
+
+def test_article_downloads_are_spaced_one_second_apart(article_page, monkeypatch):
+    article, _ = article_page
+    monkeypatch.setattr(fetch_news.time, "monotonic", Mock(side_effect=[0.0, 0.5, 0.75, 2.0]))
+    sleep = Mock()
+    monkeypatch.setattr(fetch_news.time, "sleep", sleep)
+    monkeypatch.setattr(fetch_news, "extract", Mock(return_value=None))
+    reader = fetch_news.ArticleReader()
+
+    reader.read(article)
+    sleep.assert_not_called()
+    reader.read(article)
+    sleep.assert_called_once_with(0.75)
+
+
+@pytest.fixture
+def mock_article_reader(monkeypatch):
+    read = Mock(side_effect=lambda article: max(article.content, article.excerpt, key=len))
+    monkeypatch.setattr(fetch_news.ArticleReader, "read", read)
+    return read
+
+
+@pytest.fixture
+def mock_summarize(monkeypatch):
     summarize = Mock(return_value={
         "title_vi": "Tin mới", "what_new": "Có bản mới.", "what_changed": "Nhanh hơn.",
-        "who_can_use": "Đã phát hành.", "category": "product", "access": "free", "tags": [],
+        "who_can_use": "Đã phát hành.", "category": "product", "access": "free", "tags": ["ai"],
         "summary_status": "ok",
     })
     monkeypatch.setattr(fetch_news, "Summarizer", lambda: Mock(summarize=summarize))
+    return summarize
 
+
+def test_only_newest_unique_articles_are_summarized(mock_feed, mock_article_reader, mock_summarize, existing_news):
     data = fetch_news.generate_news(existing_news, [SOURCE], limit=2, no_llm=False, now=NOW)
 
     new_items = [item for item in data["items"] if item["source"]["id"] == SOURCE["id"]]
@@ -49,8 +152,8 @@ def test_only_newest_unique_articles_are_summarized(mock_feed, monkeypatch, exis
     assert new_items[0]["summary_status"] == "ok"
     assert new_items[0]["title"] == {"vi": "Tin mới", "en": ""}
     assert new_items[1]["source"] == {"id": SOURCE["id"], "name": SOURCE["name"]}
-    assert summarize.call_count == 2
-    summarize.assert_called_with(
+    assert mock_summarize.call_count == 2
+    mock_summarize.assert_called_with(
         "Second newest article", SOURCE["name"], "Full feed content. Another paragraph.",
         "Feed excerpt & details.",
     )
@@ -82,24 +185,79 @@ def test_merge_trims_age_and_capacity():
     assert fetch_news.merge_items(items[1:] + [old], items[:1], cutoff, now) == items[:200]
 
 
-def test_skips_articles_that_would_be_trimmed(mock_feed, monkeypatch, existing_news):
+def test_skips_articles_that_would_be_trimmed(mock_feed, mock_article_reader, mock_summarize, existing_news):
     item = existing_news["items"][0]
     existing_news["items"] = [
         {
             **item,
             "id": f"{index:012x}",
             "published_at": "2026-12-06T18:00:00Z",
+            "summary_status": "ok",
         }
         for index in range(200)
     ]
-    summarize = Mock(return_value=fetch_news.fallback_summary("Newest article", "Excerpt"))
-    monkeypatch.setattr(fetch_news, "Summarizer", lambda: Mock(summarize=summarize))
-
     data = fetch_news.generate_news(existing_news, [SOURCE], limit=15, no_llm=False, now=NOW)
 
     assert len(data["items"]) == 200
     assert data["items"][0]["url"] == "https://example.com/news/newest"
-    summarize.assert_called_once()
+    mock_summarize.assert_called_once()
+
+
+def test_new_articles_use_budget_before_saved_fallbacks(mock_feed, mock_article_reader, mock_summarize, existing_news):
+    known, older = existing_news["items"]
+
+    data = fetch_news.generate_news(existing_news, [SOURCE], limit=4, no_llm=False, now=NOW)
+
+    assert [call.args[0] for call in mock_summarize.call_args_list] == [
+        "Newest article", "Second newest article", "Third newest article", "Known article",
+    ]
+    mock_summarize.assert_called_with(
+        "Known article", known["source"]["name"], "This article is already in the feed.",
+        "This article is already in the feed.",
+    )
+    recovered = next(item for item in data["items"] if item["id"] == known["id"])
+    assert {key: recovered[key] for key in ("id", "url", "source", "published_at")} == {
+        key: known[key] for key in ("id", "url", "source", "published_at")
+    }
+    assert recovered["title"] == {"vi": "Tin mới", "en": ""}
+    assert recovered["summary"] == {
+        "what_new": {"vi": "Có bản mới.", "en": ""},
+        "what_changed": {"vi": "Nhanh hơn.", "en": ""},
+        "who_can_use": {"vi": "Đã phát hành.", "en": ""},
+    }
+    assert recovered["category"] == "product"
+    assert recovered["access"] == "free"
+    assert recovered["tags"] == ["ai"]
+    assert recovered["summary_status"] == "ok"
+    assert recovered["fetched_at"] == fetch_news.utc_string(NOW)
+    assert older in data["items"]
+    validate_news(data, Path("generated.json"))
+
+
+def test_saved_fallbacks_retry_newest_first_without_feed_entries(
+    monkeypatch, mock_article_reader, mock_summarize, existing_news,
+):
+    known, older = existing_news["items"]
+    monkeypatch.setattr(fetch_news, "collect_articles", Mock(return_value=[]))
+    mock_summarize.side_effect = [fetch_news.fallback_summary("Unused", "Unused"), mock_summarize.return_value]
+
+    data = fetch_news.generate_news(existing_news, [SOURCE], limit=2, no_llm=False, now=NOW)
+
+    assert [call.args[0].url for call in mock_article_reader.call_args_list] == [known["url"], older["url"]]
+    assert data["items"][0] == known
+    assert data["items"][1]["id"] == older["id"]
+    assert data["items"][1]["summary_status"] == "ok"
+    saved_excerpt = older["summary"]["what_new"]["vi"]
+    mock_summarize.assert_called_with(older["title"]["vi"], older["source"]["name"], saved_excerpt, saved_excerpt)
+
+
+def test_sample_items_are_removed_without_llm(mock_feed, existing_news):
+    sample, real = existing_news["items"]
+    sample["title"] = {"vi": "[MẪU] Tin mẫu", "en": ""}
+
+    data = fetch_news.generate_news(existing_news, [SOURCE], limit=0, no_llm=True, now=NOW)
+
+    assert data["items"] == [real]
 
 
 def test_source_failure_continues_and_all_fail_returns_one(mock_feed, monkeypatch, caplog):
@@ -142,6 +300,7 @@ def test_dry_run_skips_llm_and_honors_environment_limit(mock_feed, monkeypatch, 
     assert len(data["items"]) == len(existing_news["items"]) + 1
     assert next(item for item in data["items"] if item["source"]["id"] == SOURCE["id"])["summary_status"] == "fallback"
     assert path.read_bytes() == contents_before
+    mock_feed.assert_called_once_with(SOURCE["feed_url"], timeout=20, headers={"User-Agent": fetch_news.USER_AGENT})
     validate_news(data, path)
 
     assert fetch_news.main(["--no-llm", "--limit", "1"]) == 0
