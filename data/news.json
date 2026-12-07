@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-07T14:11:00Z",
+  "generated_at": "2026-12-07T14:15:09Z",
   "items": [
     {
       "id": "819f28e69b8a",
@@ -3581,6 +3581,1411 @@
       "access": "unknown",
       "summary_status": "ok",
       "prompt_version": "2"
+    },
+    {
+      "id": "e3915f7e4cf0",
+      "url": "https://openai.com/index/the-kings-trust-and-openai",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-11-16T00:00:00Z",
+      "fetched_at": "2026-12-07T14:15:09Z",
+      "category": "policy",
+      "tags": [
+        "openai",
+        "partnership",
+        "ai-skills"
+      ],
+      "title": {
+        "vi": "The King's Trust và OpenAI hợp tác 1 triệu bảng Anh",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "The King's Trust và OpenAI hợp tác 1 triệu bảng Anh để giúp tới 25.000 bạn trẻ tại Anh học kỹ năng AI cho công việc.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Giúp thu hẹp khoảng cách thiếu kinh nghiệm AI, ưu tiên người ngoài độ tuổi đi học hay làm việc để chuẩn bị cho thị trường lao động.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Dành cho các bạn trẻ tại Anh không đi học hoặc làm việc, giúp họ có chứng chỉ AI; bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "3899b6e8ee3c",
+      "url": "https://openai.com/business/customer-stories/holiday-extras-dots",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-11-16T00:00:00Z",
+      "fetched_at": "2026-12-07T14:15:09Z",
+      "category": "product",
+      "tags": [
+        "openai",
+        "chatgpt",
+        "enterprise"
+      ],
+      "title": {
+        "vi": "Ứng dụng AI \"dots\" giúp nhân viên Holiday Extras làm việc tự động",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Bài viết kể về cách nhân viên tại Holiday Extras dùng AI tự làm báo cáo, cảnh báo lỗi và trò chuyện bằng giọng nói.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Giúp nhân viên làm việc hiệu quả hơn khi AI tự động tóm tắt dữ liệu, chuẩn bị báo cáo trước giờ làm và hỗ trợ thiết kế.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Công cụ này dành cho nhân viên của công ty Holiday Extras sử dụng trong môi trường doanh nghiệp; bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "853b24ff0d6e",
+      "url": "https://huggingface.co/blog/openrouter",
+      "source": {
+        "id": "huggingface",
+        "name": "Hugging Face"
+      },
+      "published_at": "2026-11-16T00:00:00Z",
+      "fetched_at": "2026-12-07T14:15:09Z",
+      "category": "product",
+      "tags": [
+        "hugging-face",
+        "openrouter",
+        "open-weight-models"
+      ],
+      "title": {
+        "vi": "Hugging Face hợp tác với OpenRouter để chạy mô hình AI nguồn mở dễ dàng hơn",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Hugging Face chuyển hệ thống Inference Providers sang bộ định tuyến OpenRouter để tự động chọn nhà cung cấp AI tốt nhất dựa trên giá cả, tốc độ và độ tin cậy.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Hệ thống mới tự động chuyển hướng khi nhà cung cấp gặp lỗi và thử lại, giúp giảm lỗi dung lượng 46% và cải thiện tốc độ so với việc chọn cố định một nhà cung cấp trước đây.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Người dùng và sinh viên có thể dùng qua tài khoản Hugging Face với mã thông báo (token) sẵn có. Các gói PRO và Team có nhận được một số khoản tín dụng hàng tháng, bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "partial",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "87d7014c15ee",
+      "url": "https://openai.com/index/step-toward-defining-the-standard-model",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-11-15T22:00:01Z",
+      "fetched_at": "2026-12-07T14:15:09Z",
+      "category": "research",
+      "tags": [
+        "gpt-6-astra",
+        "standard-model",
+        "physics"
+      ],
+      "title": {
+        "vi": "Nghiên cứu mới về Mô hình Chuẩn nhờ GPT‑6 Astra",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Nhà vật lý Nathaniel Craig hợp tác với GPT‑6 Astra đề xuất định nghĩa mới cho Mô hình Chuẩn trên một lưới không-thời gian.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Astra giúp biến chiến lược thành công thức và dẫn dắt việc phát triển chứng minh chi tiết để giải quyết bài toán khó của vật lý.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Dành cho giới nghiên cứu vật lý; bài chưa nói giá, chưa rõ cách dùng đại trà và bài chưa nói rõ.",
+          "en": ""
+        }
+      },
+      "access": "none",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "4b0fc5b701ff",
+      "url": "https://openai.com/index/our-new-blog-for-science",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-11-15T22:00:00Z",
+      "fetched_at": "2026-12-07T14:15:09Z",
+      "category": "research",
+      "tags": [
+        "science-blog",
+        "ai-research",
+        "openai"
+      ],
+      "title": {
+        "vi": "OpenAI ra mắt blog mới về khoa học và AI",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "OpenAI vừa ra mắt blog khoa học mới để các nhà khoa học và nghiên cứu chia sẻ phát hiện mới khi dùng AI.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Blog này giúp mọi người học hỏi cách dùng AI để tính toán khoa học, phân tích dữ liệu và lên kế hoạch thí nghiệm dễ dàng hơn.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Dành cho nhà nghiên cứu và học sinh quan tâm đến khoa học; bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "free",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "5bf4951adbe9",
+      "url": "https://openai.com/index/introducing-chatgpt-wallet",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-11-13T15:00:00Z",
+      "fetched_at": "2026-12-07T14:15:09Z",
+      "category": "product",
+      "tags": [
+        "chatgpt-wallet",
+        "agentic-commerce",
+        "openai"
+      ],
+      "title": {
+        "vi": "OpenAI giới thiệu ChatGPT Wallet giúp trợ lý AI thanh toán an toàn",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "OpenAI ra mắt ChatGPT Wallet, cho phép trợ lý AI thanh toán mua hàng thay người dùng mà không cần lộ thông tin thẻ thực tế.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Giúp người dùng hoàn tất mua sắm ngay trong ChatGPT và phê duyệt từng giao dịch bằng sinh trắc học như Face ID hoặc vân tay.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Tính năng này ban đầu dành cho thuê bao ChatGPT Pro tại Mỹ; bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "partial",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "d1318183fe17",
+      "url": "https://openai.com/business/customer-stories/shield",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-11-13T08:00:00Z",
+      "fetched_at": "2026-12-07T14:15:09Z",
+      "category": "product",
+      "tags": [
+        "openai",
+        "gpt-6-astra",
+        "it-support"
+      ],
+      "title": {
+        "vi": "Shield dùng OpenAI GPT-6 Astra giúp kỹ thuật viên tự động hóa hệ thống cũ",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Shield tích hợp mô hình GPT-6 Astra vào nền tảng Forge để các tác nhân AI tự động điều hướng các cổng thông tin và trang web cũ.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "AI có thể tự đăng nhập và thao tác trên giao diện cũ mà không cần lập trình kết nối (API), nhanh hơn 35-40% so với mô hình trước.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Dành cho các nhà cung cấp dịch vụ công nghệ thông tin sử dụng nền tảng Shield; bài chưa nói giá và cách dùng cho cá nhân.",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "5b0f73df89a6",
+      "url": "https://openai.com/business/customer-stories/amplitude",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-11-12T20:00:00Z",
+      "fetched_at": "2026-12-07T14:15:09Z",
+      "category": "product",
+      "tags": [
+        "amplitude",
+        "openai",
+        "product-agent"
+      ],
+      "title": {
+        "vi": "Amplitude dùng AI của OpenAI để tạo ra trợ lý Wave nâng cấp sản phẩm",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Amplitude ra mắt Wave, trợ lý sản phẩm chủ động dùng các mô hình OpenAI như GPT-6.1 Sol, GPT-6 Luna và GPT-Image-2.5 Flare.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Giúp các nhóm rút ngắn thời gian cải tiến sản phẩm từ khoảng một tháng xuống còn 1 đến 2 ngày, đồng thời tự động hóa việc phân tích và lập kế hoạch.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Khách hàng các ngành đang dùng Wave bản thử nghiệm (beta); bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "partial",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "a88bddb17214",
+      "url": "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite",
+      "source": {
+        "id": "huggingface",
+        "name": "Hugging Face"
+      },
+      "published_at": "2026-11-12T19:07:35Z",
+      "fetched_at": "2026-12-07T14:15:09Z",
+      "category": "model_release",
+      "tags": [
+        "llmon",
+        "granite",
+        "markup-language"
+      ],
+      "title": {
+        "vi": "Giới thiệu LLMON và các mô hình Granite mới hỗ trợ ngôn ngữ này",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Bài viết ra mắt LLMON, ngôn ngữ đánh dấu dành riêng cho mô hình ngôn ngữ (AI hiểu và viết chữ), cùng hai mô hình thử nghiệm granite-4.1-3b-LLMON-preview và granite-4.1-8b-LLMON-preview.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "LLMON giúp phân định rõ ràng giữa lệnh và dữ liệu bằng thẻ đặc biệt thay vì dùng định dạng JSON. Nhờ đó, AI ít bị tấn công đánh cắp dữ liệu và xử lý chính xác hơn mà không cần đoán cấu trúc.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Học sinh và nhà phát triển có thể thử nghiệm qua GitHub, kho công cụ LLMON và ứng dụng Mellea. Bài viết chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "4bad5afe01a1",
+      "url": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
+      "source": {
+        "id": "deepmind",
+        "name": "Google DeepMind"
+      },
+      "published_at": "2026-11-12T18:00:50Z",
+      "fetched_at": "2026-12-07T14:15:09Z",
+      "category": "model_release",
+      "tags": [
+        "gemini",
+        "google",
+        "ai-model"
+      ],
+      "title": {
+        "vi": "Google ra mắt Gemini 4 Hydrogen: Mô hình AI nhanh, tối ưu cho lập trình",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Google giới thiệu mô hình Gemini 4 Hydrogen, tập trung vào tốc độ và hiệu suất cao cho việc lập trình và tác vụ tự động (agentic workflows).",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Mô hình này giúp xử lý công việc hằng ngày nhanh hơn, giảm lỗi và chạy mượt mà trên nhiều cấp độ tư duy từ thấp đến cao.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Dành cho mọi người qua Google AI Studio, Gemini API, ứng dụng Gemini, Google Search và các gói trả phí. Giá là 1,50 USD/triệu token đầu vào và 7,50 USD/triệu token đầu ra.",
+          "en": ""
+        }
+      },
+      "access": "partial",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "459a57b4750a",
+      "url": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
+      "source": {
+        "id": "google-ai",
+        "name": "Google AI"
+      },
+      "published_at": "2026-11-12T18:00:00Z",
+      "fetched_at": "2026-12-07T14:15:09Z",
+      "category": "model_release",
+      "tags": [
+        "google-search",
+        "gemini-4-hydrogen",
+        "ai-model"
+      ],
+      "title": {
+        "vi": "Google Search nâng cấp lớn với mô hình Gemini 4 Hydrogen",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Google ra mắt Gemini 4 Hydrogen, bản nâng cấp mô hình lớn nhất từ trước đến nay cho Google Search.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Giúp tìm kiếm hiểu rõ ý định phức tạp, trả kết quả trực quan hơn với hình ảnh, bảng so sánh và kết nối nhiều trang web hữu ích.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Mọi người dùng trên toàn cầu có thể trải nghiệm ngay trong Google Search; bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "free",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "90d79223706e",
+      "url": "https://openai.com/business/customer-stories/gondola",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-11-12T12:00:00Z",
+      "fetched_at": "2026-12-07T14:15:09Z",
+      "category": "product",
+      "tags": [
+        "codex",
+        "chatgpt",
+        "openai"
+      ],
+      "title": {
+        "vi": "Startup Gondola tăng doanh thu nhờ dùng Codex và ChatGPT",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Nền tảng Gondola dùng Codex để tự tạo nguyên mẫu phần mềm và ChatGPT để tự động hóa việc làm hằng ngày.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Giúp đội ngũ tự làm ra sản phẩm mà không phải chờ kỹ sư, tiết kiệm thời gian và tăng năng suất mà không cần tuyển thêm người.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Dành cho đội ngũ Gondola và các doanh nghiệp trong công việc thực tế, bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "0990939c7d6e",
+      "url": "https://openai.com/business/customer-stories/holidays-extras-codex",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-11-12T09:30:00Z",
+      "fetched_at": "2026-12-07T14:15:09Z",
+      "category": "product",
+      "tags": [
+        "codex",
+        "chatgpt-enterprise",
+        "ai-app-development"
+      ],
+      "title": {
+        "vi": "Holiday Extras dùng Codex để làm lại ứng dụng du lịch",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Công ty Holiday Extras dùng công cụ Codex để viết lại ứng dụng di động, tạo hệ thống tự động hóa và cải tiến nội bộ.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Việc này giúp làm xong ứng dụng trong 2 tuần thay vì 6 tháng, tăng tỷ lệ đặt tour và giảm lỗi, đồng thời cho ra mắt tính năng hàng tuần.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Dành cho nhân viên của công ty Holiday Extras thông qua ChatGPT Enterprise; bài chưa nói giá hay cách dùng cho người ngoài.",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "b06379671ede",
+      "url": "https://openai.com/index/children-first-declaration",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-11-12T00:00:00Z",
+      "fetched_at": "2026-12-07T14:15:09Z",
+      "category": "policy",
+      "tags": [
+        "ai-safety",
+        "children",
+        "openai"
+      ],
+      "title": {
+        "vi": "OpenAI cam kết 2 triệu USD nghiên cứu an toàn AI cho trẻ em",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "OpenAI cam kết tài trợ 2 triệu USD cho mạng lưới nghiên cứu khoa học thuộc Liên minh vì Quyền trẻ em và Bảo vệ trong Kỷ nguyên AI.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Giúp phát triển các công cụ đo lường rủi ro và cơ hội của AI đối với trẻ em, từ đó tạo ra các sản phẩm và chính sách an toàn hơn.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Dành cho các nhóm nghiên cứu khoa học và nhà hoạch định chính sách; bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "none",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "a045ec708b22",
+      "url": "https://openai.com/ads/blog/chatgpt-ads-increases-its-market-presence",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-11-12T00:00:00Z",
+      "fetched_at": "2026-12-07T14:15:09Z",
+      "category": "product",
+      "tags": [
+        "chatgpt-ads",
+        "openai",
+        "advertising"
+      ],
+      "title": {
+        "vi": "ChatGPT Ads mở rộng thị trường sang 44 quốc gia",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "OpenAI hợp tác với Aleph làm đại lý độc quyền bán ChatGPT Ads tại 44 quốc gia thuộc Mỹ Latinh, Châu Âu, Trung Đông, Châu Phi và Châu Á - Thái Bình Dương.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Giúp các thương hiệu và cơ quan quảng cáo tại các thị trường này dễ dàng thanh toán bằng nội tệ, có hóa đơn địa phương và được hỗ trợ trực tiếp.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Dành cho các thương hiệu và nhà quảng cáo tại 44 nước nói trên qua đội ngũ của Aleph hoặc tự phục vụ qua Ads Manager; bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "f28f90d2895a",
+      "url": "https://openai.com/index/gilbert-tobin-sam-nickless",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-11-12T00:00:00Z",
+      "fetched_at": "2026-12-07T14:15:09Z",
+      "category": "product",
+      "tags": [
+        "chatgpt-enterprise",
+        "legal",
+        "ai-transformation"
+      ],
+      "title": {
+        "vi": "Công ty luật Gilbert + Tobin ứng dụng AI vào hoạt động kinh doanh",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Hãng luật Gilbert + Tobin tại Úc đã áp dụng các công cụ ChatGPT Enterprise, ChatGPT Work và Codex vào quy trình làm việc.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Việc dùng AI giúp giải phóng nhân sự khỏi các việc lặp lại để tập trung vào gặp gỡ khách hàng, cố vấn và làm việc chiến lược.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Công cụ này dành cho nhân viên của hãng luật Gilbert + Tobin trong môi trường bảo mật, bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "56dac742ff29",
+      "url": "https://huggingface.co/blog/3d-lora-finetuning",
+      "source": {
+        "id": "huggingface",
+        "name": "Hugging Face"
+      },
+      "published_at": "2026-11-12T00:00:00Z",
+      "fetched_at": "2026-12-07T14:15:09Z",
+      "category": "tutorial",
+      "tags": [
+        "3d-generation",
+        "trellis",
+        "lora"
+      ],
+      "title": {
+        "vi": "Hướng dẫn tinh chỉnh mô hình tạo ảnh 3D TRELLIS.2",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Hugging Face công bố bộ mã nguồn và công cụ (container) để tinh chỉnh mô hình tạo 3D TRELLIS.2.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Giúp mô hình tạo chi tiết chính xác hơn cho các nhiệm vụ cụ thể như thiết kế giày dép, khắc phục lỗi hình học của bản gốc.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Dành cho nhà phát triển và sinh viên sử dụng trên máy tính cá nhân hoặc qua Hugging Face Jobs; bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "free",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "8e4104a923ec",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
+      "source": {
+        "id": "google-ai",
+        "name": "Google AI"
+      },
+      "published_at": "2026-11-11T18:00:00Z",
+      "fetched_at": "2026-12-07T14:15:09Z",
+      "category": "model_release",
+      "tags": [
+        "gemini",
+        "api",
+        "multimodal"
+      ],
+      "title": {
+        "vi": "Google ra mắt Gemini Decisions API và mô hình Gemini Decision 1",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Google giới thiệu Gemini Decisions API cùng mô hình Gemini Decision 1 để đưa ra các quyết định nhanh trên nhiều định dạng như chữ, ảnh, âm thanh, video và PDF.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Thay vì tạo văn bản từng chữ một, mô hình chấm điểm các lựa chọn trong một lần chạy duy nhất, giúp trả về xác suất và độ tin cậy với độ trễ thấp.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Sinh viên và lập trình viên có thể thử nghiệm qua Google AI Studio với mức giá 0,10 USD cho mỗi 1 triệu token đầu vào và miễn phí token đầu ra.",
+          "en": ""
+        }
+      },
+      "access": "partial",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "97adab01dbf7",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/tabletop/",
+      "source": {
+        "id": "google-ai",
+        "name": "Google AI"
+      },
+      "published_at": "2026-11-11T16:00:00Z",
+      "fetched_at": "2026-12-07T14:15:09Z",
+      "category": "product",
+      "tags": [
+        "google-labs",
+        "collaboration",
+        "tabletop"
+      ],
+      "title": {
+        "vi": "Google ra mắt Tabletop: Không gian lập kế hoạch nhóm",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Google giới thiệu Tabletop, một thí nghiệm Google Labs mới giúp các nhóm cộng tác và lên kế hoạch chung theo thời gian thực.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Giúp người dùng dễ dàng thêm liên kết, tệp và ý tưởng để tạo lịch trình, bảng thăm dò hay chia tiền cùng nhau như trên Google Doc.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Dành cho người từ 18 tuổi trở lên tại Mỹ đăng ký qua danh sách chờ tại labs.google/tabletop; bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "5b916f1bea87",
+      "url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
+      "source": {
+        "id": "deepmind",
+        "name": "Google DeepMind"
+      },
+      "published_at": "2026-11-11T15:00:15Z",
+      "fetched_at": "2026-12-07T14:15:09Z",
+      "category": "model_release",
+      "tags": [
+        "alphagenome-2",
+        "dna-model",
+        "genetics"
+      ],
+      "title": {
+        "vi": "Google DeepMind ra mắt AlphaGenome 2 dự đoán tác động của DNA",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Google DeepMind công bố AlphaGenome 2, mô hình DNA thế hệ mới dự đoán cách các biến thể gen ảnh hưởng đến từng loại tế bào người cụ thể.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Mô hình mới này dự đoán chính xác gấp đôi các biến thể thay đổi biểu hiện gen trong tế bào so với phiên bản trước nhờ thiết kế lại cấu trúc.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Mô hình này dành cho nghiên cứu phi thương mại qua AlphaGenome API và bản xem trước thương mại trên Google Cloud; bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "partial",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "7e65614cc89a",
+      "url": "https://blog.google/company-news/outreach-and-initiatives/arts-culture/esther-mahlangu/",
+      "source": {
+        "id": "google-ai",
+        "name": "Google AI"
+      },
+      "published_at": "2026-11-11T09:00:00Z",
+      "fetched_at": "2026-12-07T14:15:09Z",
+      "category": "product",
+      "tags": [
+        "google-arts-culture",
+        "ai",
+        "art"
+      ],
+      "title": {
+        "vi": "Triển lãm trực tuyến đầu tiên về nữ nghệ sĩ Dr. Esther Mahlangu",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Google Arts & Culture ra mắt triển lãm trực tuyến đầu tiên vinh danh cuộc đời và nghệ thuật của nữ họa sĩ Dr. Esther Mahlangu nhân sinh nhật 91 tuổi.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Nhóm nghiên cứu dùng AI (trí tuệ nhân tạo) và công cụ Veo để tái tạo hình ảnh và video về thời thơ ấu chưa từng được ghi lại của bà trước năm 1980.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Mọi người có thể xem triển lãm trực tuyến miễn phí tại trang Google Arts & Culture (đường dẫn goo.gle/esther-mahlangu).",
+          "en": ""
+        }
+      },
+      "access": "free",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "80b38ea7da37",
+      "url": "https://openai.com/index/chatgpt-plus-for-veterans",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-11-11T08:00:00Z",
+      "fetched_at": "2026-12-07T14:15:09Z",
+      "category": "product",
+      "tags": [
+        "chatgpt-plus",
+        "veterans",
+        "openai-academy"
+      ],
+      "title": {
+        "vi": "Cập nhật chương trình ChatGPT Plus miễn phí cho cựu quân nhân",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "OpenAI thông báo hơn 20.000 cựu quân nhân và người sắp xuất ngũ đã nhận một năm dùng ChatGPT Plus miễn phí và tham gia các buổi tập huấn.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Giúp cựu quân nhân dễ dàng chuyển đổi sang nghề nghiệp dân sự bằng cách viết sơ yếu lý lịch, luyện phỏng vấn và khám phá con đường mới.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Dành cho cựu quân nhân, quân nhân tại ngũ và gia đình qua đối tác ID.me, với các buổi đào tạo trực tiếp và trực tuyến; bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "free",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "b22522d14a17",
+      "url": "https://huggingface.co/blog/qvac/botpsy",
+      "source": {
+        "id": "huggingface",
+        "name": "Hugging Face"
+      },
+      "published_at": "2026-11-11T05:01:16Z",
+      "fetched_at": "2026-12-07T14:15:09Z",
+      "category": "model_release",
+      "tags": [
+        "model-release",
+        "on-device",
+        "agent"
+      ],
+      "title": {
+        "vi": "Tether AI giới thiệu BotPsy: Mô hình AI trợ lý ảo chạy trực tiếp trên thiết bị",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Tether AI Research ra mắt BotPsy, mô hình 0,8 tỷ tham số dựa trên Qwen3.5-0.8B, chuyên thực hiện gọi công cụ và tác vụ tự động trên thiết bị.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "BotPsy vượt trội hơn mô hình gốc và đánh bại nhiều mô hình lớn hơn trong các bài kiểm tra gọi công cụ, đồng thời giảm lặp vòng suy luận.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Mô hình mã nguồn mở theo giấy phép Apache 2.0 cho nghiên cứu và giáo dục, có sẵn định dạng safetensors và GGUF trên Hugging Face; bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "free",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "8c999d6885d2",
+      "url": "https://openai.com/index/jiostar-vijay-seshadri",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-11-11T00:00:00Z",
+      "fetched_at": "2026-12-07T14:15:09Z",
+      "category": "product",
+      "tags": [
+        "openai-api",
+        "jiohotstar",
+        "conversational-ai"
+      ],
+      "title": {
+        "vi": "JioStar dùng OpenAI API làm trợ lý tìm kiếm phim và bóng đá",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "JioStar đã dùng OpenAI API để xây dựng trợ lý hội thoại tìm kiếm video và thống kê bóng đá trên JioHotstar cho hơn 500 triệu người dùng.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Giúp người xem tìm nội dung bằng cách nói chuyện tự nhiên bằng hơn 15 ngôn ngữ, thay vì chỉ dựa vào hệ thống gợi ý truyền thống như trước.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Dành cho người dùng nền tảng JioHotstar; bài chưa nói rõ giá cả chi tiết hay cách truy cập công khai.",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "d2296a64c0dc",
+      "url": "https://huggingface.co/blog/token-pooling",
+      "source": {
+        "id": "huggingface",
+        "name": "Hugging Face"
+      },
+      "published_at": "2026-11-11T00:00:00Z",
+      "fetched_at": "2026-12-07T14:15:09Z",
+      "category": "research",
+      "tags": [
+        "token-pooling",
+        "sentence-transformers",
+        "embeddings"
+      ],
+      "title": {
+        "vi": "Huấn luyện nhận biết gộp token cho mô hình nhúng đa vector",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Bài viết giới thiệu phương pháp huấn luyện nhận biết gộp token (token pooling-aware training) để nén vector tài liệu bằng Sentence Transformers.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Phương pháp này giúp mô hình lưu giữ thông tin quan trọng tốt hơn khi nén vector, cải thiện chất lượng tìm kiếm mà không tốn thêm bộ nhớ.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Sinh viên và lập trình viên có thể dùng mã nguồn Python với thư viện Sentence Transformers; bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "free",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "ac5a661efbfd",
+      "url": "https://blog.google/products-and-platforms/platforms/android/gemini-intelligence-november-features-devices/",
+      "source": {
+        "id": "google-ai",
+        "name": "Google AI"
+      },
+      "published_at": "2026-11-10T19:00:00Z",
+      "fetched_at": "2026-12-07T14:15:09Z",
+      "category": "other",
+      "tags": [],
+      "title": {
+        "vi": "Gemini Intelligence: New features, on more devices",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Gemini Intelligence is rolling out to more devices. See how expanded capabilities across these devices help you do more.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "fallback"
+    },
+    {
+      "id": "0b2e1c02de47",
+      "url": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
+      "source": {
+        "id": "deepmind",
+        "name": "Google DeepMind"
+      },
+      "published_at": "2026-11-10T16:03:47Z",
+      "fetched_at": "2026-12-07T14:15:09Z",
+      "category": "other",
+      "tags": [],
+      "title": {
+        "vi": "Gemini 4 Carbon is now available",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "fallback"
+    },
+    {
+      "id": "c5fffc8a0cbd",
+      "url": "https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration/",
+      "source": {
+        "id": "google-ai",
+        "name": "Google AI"
+      },
+      "published_at": "2026-11-10T14:00:00Z",
+      "fetched_at": "2026-12-07T14:15:09Z",
+      "category": "other",
+      "tags": [],
+      "title": {
+        "vi": "We’re bringing Adobe’s creative and productivity tools closer to your everyday Google apps.",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Google and Adobe are integrating creative and productivity tools. Edit PDFs in Drive and use Adobe AI in Gemini. See what’s new in this partnership.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "fallback"
+    },
+    {
+      "id": "155d33cae726",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare/",
+      "source": {
+        "id": "google-ai",
+        "name": "Google AI"
+      },
+      "published_at": "2026-11-10T13:00:00Z",
+      "fetched_at": "2026-12-07T14:15:09Z",
+      "category": "other",
+      "tags": [],
+      "title": {
+        "vi": "Google Cloud launches Gemini for healthcare.",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Google Cloud launches Gemini for healthcare to unify clinical data and automate workflows. Reduce administrative burnout. See how it works.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "fallback"
+    },
+    {
+      "id": "428ac4b42c0b",
+      "url": "https://deepmind.google/blog/introducing-alphaproof-code/",
+      "source": {
+        "id": "deepmind",
+        "name": "Google DeepMind"
+      },
+      "published_at": "2026-11-10T12:02:28Z",
+      "fetched_at": "2026-12-07T14:15:09Z",
+      "category": "other",
+      "tags": [],
+      "title": {
+        "vi": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "AlphaProof Code agents wrote three million lines of proofs in Lean to verify Signal’s core encryption.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "fallback"
+    },
+    {
+      "id": "46ecb159c153",
+      "url": "https://openai.com/index/helping-caregivers-use-ai-in-everyday-life",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-11-10T12:00:00Z",
+      "fetched_at": "2026-12-07T14:15:09Z",
+      "category": "other",
+      "tags": [],
+      "title": {
+        "vi": "Helping caregivers use AI in everyday life",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "OpenAI Academy is bringing free, hands-on ChatGPT workshops to caregivers in five U.S. cities, helping them build practical AI skills for everyday life.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "fallback"
+    },
+    {
+      "id": "51d2fad24045",
+      "url": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
+      "source": {
+        "id": "deepmind",
+        "name": "Google DeepMind"
+      },
+      "published_at": "2026-11-10T11:13:04Z",
+      "fetched_at": "2026-12-07T14:15:09Z",
+      "category": "other",
+      "tags": [],
+      "title": {
+        "vi": "Opening the datasets behind our AI weather models",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Foundational precipitation and geostationary satellite datasets to observe the planet clearly.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "fallback"
+    },
+    {
+      "id": "5ca4dc7b6d88",
+      "url": "https://openai.com/index/introducing-businesses-chatgpt",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-11-10T10:00:00Z",
+      "fetched_at": "2026-12-07T14:15:09Z",
+      "category": "other",
+      "tags": [],
+      "title": {
+        "vi": "Introducing Businesses in ChatGPT",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Manage your business information, get insights about how your business shows up, and turn interest into action in ChatGPT.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "fallback"
+    },
+    {
+      "id": "01a8528fa117",
+      "url": "https://openai.com/index/closing-ai-guidance-gap-education",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-11-10T09:00:00Z",
+      "fetched_at": "2026-12-07T14:15:09Z",
+      "category": "other",
+      "tags": [],
+      "title": {
+        "vi": "Closing the AI guidance gap in education",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "New ThinkYoung research and lessons from OpenAI’s EMEA education partnerships on supporting teachers, AI literacy, and independent learning.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "fallback"
+    },
+    {
+      "id": "4e3e5904c85a",
+      "url": "https://openai.com/index/singapore-airlines-travel-work",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-11-10T08:00:00Z",
+      "fetched_at": "2026-12-07T14:15:09Z",
+      "category": "other",
+      "tags": [],
+      "title": {
+        "vi": "Singapore Airlines elevates travel & work with OpenAI technology",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Discover how Singapore Airlines uses OpenAI models and API to enhance customer support, travel discovery, and employee productivity, doubling CSAT for its Kris chatbot.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "fallback"
+    },
+    {
+      "id": "3588ceed4155",
+      "url": "https://openai.com/index/ai-effect-on-freelance-work",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-11-10T07:00:00Z",
+      "fetched_at": "2026-12-07T14:15:09Z",
+      "category": "other",
+      "tags": [],
+      "title": {
+        "vi": "Work at the Frontier: AI’s effect on freelance work",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "New research from OpenAI and Upwork finds shifting demand for freelance work, new skill combinations, and larger budgets and more hours for AI-related projects.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "fallback"
+    },
+    {
+      "id": "1ff74ee2cb10",
+      "url": "https://openai.com/index/cogent-security",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-11-10T00:00:00Z",
+      "fetched_at": "2026-12-07T14:15:09Z",
+      "category": "other",
+      "tags": [],
+      "title": {
+        "vi": "Cogent and OpenAI build cyber defense factories for enterprises",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Cogent combines OpenAI models with enterprise context to help automatically remediate vulnerabilities with agents.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "fallback"
+    },
+    {
+      "id": "724fae925148",
+      "url": "https://huggingface.co/blog/hub-gcp-marketplace",
+      "source": {
+        "id": "huggingface",
+        "name": "Hugging Face"
+      },
+      "published_at": "2026-11-10T00:00:00Z",
+      "fetched_at": "2026-12-07T14:15:09Z",
+      "category": "other",
+      "tags": [],
+      "title": {
+        "vi": "Pay for Hugging Face Hub with your Google Cloud Account",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "fallback"
+    },
+    {
+      "id": "3229de0d9192",
+      "url": "https://huggingface.co/blog/decision",
+      "source": {
+        "id": "huggingface",
+        "name": "Hugging Face"
+      },
+      "published_at": "2026-11-10T00:00:00Z",
+      "fetched_at": "2026-12-07T14:15:09Z",
+      "category": "other",
+      "tags": [],
+      "title": {
+        "vi": "Decision Models in Hugging Face",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "fallback"
+    },
+    {
+      "id": "85a32fe1244f",
+      "url": "https://www.anthropic.com/news/roadshow-launch",
+      "source": {
+        "id": "anthropic",
+        "name": "Anthropic"
+      },
+      "published_at": "2026-11-10T00:00:00Z",
+      "fetched_at": "2026-12-07T14:15:09Z",
+      "category": "other",
+      "tags": [],
+      "title": {
+        "vi": "Anthropic launches roadshow for proposed initial public offering",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Today Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "fallback"
     }
   ]
 }
