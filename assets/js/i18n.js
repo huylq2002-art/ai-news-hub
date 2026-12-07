@@ -38,6 +38,7 @@ export const UI_STRINGS = {
     filterAccessLabel: "Mức truy cập",
     filterAllAccess: "Tất cả mức truy cập",
     clearFilters: "Xóa lọc",
+    showFallbackLabel: "Hiện cả tin chưa tóm tắt",
     newsResultCount: "Hiển thị {shown} / {total} tin",
     newsResultCountFiltered: "Tìm thấy {shown} / {total} tin",
     pointWhatNew: "Có gì mới?",
@@ -122,6 +123,17 @@ export const UI_STRINGS = {
     openTool: "Truy cập",
     openToolAria: "Mở trang chính thức của {name} (mở tab mới)",
 
+    // Tools comparison & details
+    comparisonHeading: "So sánh nhanh: {category}",
+    comparisonAriaLabel: "Bảng so sánh nhanh các công cụ trong danh mục {category}",
+    recommendationLabel: "Nên chọn gì?",
+    rowBestFor: "Phù hợp nhất cho",
+    rowStrengths: "Điểm mạnh",
+    rowLimitations: "Hạn chế",
+    prosConsSummary: "Điểm mạnh / Hạn chế",
+    emptyValue: "—",
+    toolsDisclaimer: "Giá và hạn mức miễn phí có thể thay đổi. Kiểm tra lần cuối: {date}.",
+
     // Pricing models
     pricing_free: "Miễn phí",
     pricing_freemium: "Freemium",
@@ -159,6 +171,7 @@ export const UI_STRINGS = {
     filterAccessLabel: "Access",
     filterAllAccess: "All access levels",
     clearFilters: "Clear filters",
+    showFallbackLabel: "Include unsummarized articles",
     newsResultCount: "Showing {shown} of {total} articles",
     newsResultCountFiltered: "Found {shown} of {total} articles",
     pointWhatNew: "What's new?",
@@ -242,6 +255,17 @@ export const UI_STRINGS = {
     easeAriaLabel: "Ease of use {score} out of 5",
     openTool: "Visit",
     openToolAria: "Open official website for {name} (opens in new tab)",
+
+    // Tools comparison & details
+    comparisonHeading: "Quick comparison: {category}",
+    comparisonAriaLabel: "Side-by-side comparison of tools in {category}",
+    recommendationLabel: "Which one should I pick?",
+    rowBestFor: "Best for",
+    rowStrengths: "Strengths",
+    rowLimitations: "Limitations",
+    prosConsSummary: "Strengths / Limitations",
+    emptyValue: "—",
+    toolsDisclaimer: "Pricing and free-tier limits may change. Last verified: {date}.",
 
     // Pricing models
     pricing_free: "Free",
