@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-06T23:00:00Z",
+  "generated_at": "2026-12-07T04:02:04Z",
   "items": [
     {
       "id": "cd4de9e9e756",
@@ -38,6 +38,134 @@
       "summary_status": "ok"
     },
     {
+      "id": "819f28e69b8a",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-12-05T09:00:00Z",
+      "fetched_at": "2026-12-07T04:02:04Z",
+      "category": "other",
+      "tags": [],
+      "title": {
+        "vi": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "fallback"
+    },
+    {
+      "id": "e60e38ec0b08",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "source": {
+        "id": "anthropic",
+        "name": "Anthropic"
+      },
+      "published_at": "2026-12-05T00:00:00Z",
+      "fetched_at": "2026-12-07T04:02:04Z",
+      "category": "other",
+      "tags": [],
+      "title": {
+        "vi": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US gove",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "fallback"
+    },
+    {
+      "id": "9d2088865661",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-12-04T16:00:00Z",
+      "fetched_at": "2026-12-07T04:02:04Z",
+      "category": "other",
+      "tags": [],
+      "title": {
+        "vi": "Expanding AI access for California’s public servants",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "fallback"
+    },
+    {
+      "id": "294380d1fa5d",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "source": {
+        "id": "huggingface",
+        "name": "Hugging Face"
+      },
+      "published_at": "2026-12-04T15:30:06Z",
+      "fetched_at": "2026-12-07T04:02:04Z",
+      "category": "other",
+      "tags": [],
+      "title": {
+        "vi": "Ash: a leading Physical AI model built for the edge",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "fallback"
+    },
+    {
       "id": "0d95d58de1fe",
       "url": "https://huggingface.co/blog",
       "source": {
@@ -72,6 +200,166 @@
       "summary_status": "ok"
     },
     {
+      "id": "6c7d117aaa8b",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-12-04T00:00:00Z",
+      "fetched_at": "2026-12-07T04:02:04Z",
+      "category": "other",
+      "tags": [],
+      "title": {
+        "vi": "Sierra completes 3 months of work in 2 days with Codex",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "fallback"
+    },
+    {
+      "id": "dbb2285f26a4",
+      "url": "https://huggingface.co/blog/qwen4",
+      "source": {
+        "id": "huggingface",
+        "name": "Hugging Face"
+      },
+      "published_at": "2026-12-04T00:00:00Z",
+      "fetched_at": "2026-12-07T04:02:04Z",
+      "category": "other",
+      "tags": [],
+      "title": {
+        "vi": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "fallback"
+    },
+    {
+      "id": "cc1f9018dde7",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "source": {
+        "id": "google-ai",
+        "name": "Google AI"
+      },
+      "published_at": "2026-12-03T18:00:00Z",
+      "fetched_at": "2026-12-07T04:02:04Z",
+      "category": "other",
+      "tags": [],
+      "title": {
+        "vi": "Introducing mid-conversation instructions in the Gemini API",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "fallback"
+    },
+    {
+      "id": "37e2b0d2c2bf",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+      "source": {
+        "id": "google-ai",
+        "name": "Google AI"
+      },
+      "published_at": "2026-12-03T17:00:00Z",
+      "fetched_at": "2026-12-07T04:02:04Z",
+      "category": "other",
+      "tags": [],
+      "title": {
+        "vi": "The latest AI news we announced in November 2026",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Here are Google’s latest AI updates from November 2026",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "fallback"
+    },
+    {
+      "id": "c794660dc50f",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "source": {
+        "id": "huggingface",
+        "name": "Hugging Face"
+      },
+      "published_at": "2026-12-03T15:55:32Z",
+      "fetched_at": "2026-12-07T04:02:04Z",
+      "category": "other",
+      "tags": [],
+      "title": {
+        "vi": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "fallback"
+    },
+    {
       "id": "57596c57bd4b",
       "url": "https://deepmind.google/discover/blog/",
       "source": {
@@ -104,6 +392,198 @@
       },
       "access": "none",
       "summary_status": "ok"
+    },
+    {
+      "id": "cf4c73d79350",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-12-03T14:00:00Z",
+      "fetched_at": "2026-12-07T04:02:04Z",
+      "category": "other",
+      "tags": [],
+      "title": {
+        "vi": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "fallback"
+    },
+    {
+      "id": "7269235ed2cd",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+      "source": {
+        "id": "google-ai",
+        "name": "Google AI"
+      },
+      "published_at": "2026-12-03T14:00:00Z",
+      "fetched_at": "2026-12-07T04:02:04Z",
+      "category": "other",
+      "tags": [],
+      "title": {
+        "vi": "3 Gemini holiday trends — and prompts to try",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "fallback"
+    },
+    {
+      "id": "ec02305e0a9f",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-12-03T12:00:00Z",
+      "fetched_at": "2026-12-07T04:02:04Z",
+      "category": "other",
+      "tags": [],
+      "title": {
+        "vi": "How we measure alignment",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "fallback"
+    },
+    {
+      "id": "66a22631f353",
+      "url": "https://openai.com/business/customer-stories/pillsbury",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-12-03T08:00:00Z",
+      "fetched_at": "2026-12-07T04:02:04Z",
+      "category": "other",
+      "tags": [],
+      "title": {
+        "vi": "Pillsbury is rethinking access to its collective legal knowledge",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "fallback"
+    },
+    {
+      "id": "89c5d2b005a4",
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "source": {
+        "id": "huggingface",
+        "name": "Hugging Face"
+      },
+      "published_at": "2026-12-03T05:01:31Z",
+      "fetched_at": "2026-12-07T04:02:04Z",
+      "category": "other",
+      "tags": [],
+      "title": {
+        "vi": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "fallback"
+    },
+    {
+      "id": "f2921a416040",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-12-02T20:00:00Z",
+      "fetched_at": "2026-12-07T04:02:04Z",
+      "category": "other",
+      "tags": [],
+      "title": {
+        "vi": "The demand for frontier intelligence",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "fallback"
     },
     {
       "id": "cfba69041703",
