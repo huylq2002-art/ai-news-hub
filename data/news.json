@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-07T11:52:03Z",
+  "generated_at": "2026-12-07T12:02:03Z",
   "items": [
     {
       "id": "819f28e69b8a",
@@ -1556,6 +1556,546 @@
         },
         "who_can_use": {
           "vi": "Bài chưa nói rõ sinh viên hay người bình thường có dùng được không, có mất phí hay không và dùng ở đâu.",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "ok"
+    },
+    {
+      "id": "f3aa9260f109",
+      "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-11-24T11:00:00Z",
+      "fetched_at": "2026-12-07T12:02:03Z",
+      "category": "research",
+      "tags": [
+        "astronomy",
+        "codex",
+        "astra"
+      ],
+      "title": {
+        "vi": "Dùng AI tìm hành tinh ngoài hệ Mặt Trời",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Hai nhà thiên văn học nghiệp dư đã dùng Codex và Astra phân tích dữ liệu kính viễn vọng để tìm các dấu hiệu của hành tinh mới.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Bài chưa nói rõ điểm khác biệt so với trước.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Bài chưa nói rõ ai có thể dùng, chi phí hay nơi tải.",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "ok"
+    },
+    {
+      "id": "7a6462e387eb",
+      "url": "https://openai.com/business/customer-stories/ifood",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-11-24T00:00:00Z",
+      "fetched_at": "2026-12-07T12:02:03Z",
+      "category": "product",
+      "tags": [
+        "coding-agents",
+        "ifood",
+        "openai"
+      ],
+      "title": {
+        "vi": "iFood dùng Remote Agents Platform tự động hóa sửa mã nguồn",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "iFood xây dựng Remote Agents Platform để giao việc cho trợ lý AI (agentic coding) xử lý trên 15.000 kho lưu trữ mã nguồn.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Thay vì mỗi đội tự làm riêng lẻ, nền tảng mới kết hợp các bước cố định và chạy AI (GPT-5.6 Luna) trong một môi trường biệt lập (sandbox).",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Bài chưa nói rõ học sinh hay người ngoài có dùng được không vì đây là hệ thống nội bộ của công ty iFood.",
+          "en": ""
+        }
+      },
+      "access": "none",
+      "summary_status": "ok"
+    },
+    {
+      "id": "99b93f3e1098",
+      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-11-24T00:00:00Z",
+      "fetched_at": "2026-12-07T12:02:03Z",
+      "category": "product",
+      "tags": [
+        "clay",
+        "chatgpt",
+        "codex"
+      ],
+      "title": {
+        "vi": "Clay tích hợp Codex và ChatGPT để hỗ trợ đội ngũ bán hàng",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Clay tích hợp các mô hình trí tuệ nhân tạo (AI) mới để giúp người dùng nghiên cứu khách hàng và tạo chiến lược bán hàng.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Nền tảng này nay hỗ trợ qua plugin (tiện ích mở rộng) trong Codex và ChatGPT, đồng thời dùng các mô hình GPT-6 để xử lý suy luận.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Bài chưa nói rõ ai có thể dùng, giá cả ra sao và truy cập ở đâu.",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "ok"
+    },
+    {
+      "id": "ec442b764e04",
+      "url": "https://openai.com/business/customer-stories/intentful-dots",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-11-24T00:00:00Z",
+      "fetched_at": "2026-12-07T12:02:03Z",
+      "category": "product",
+      "tags": [
+        "ai-assistant",
+        "chatgpt",
+        "productivity"
+      ],
+      "title": {
+        "vi": "Cách doanh nghiệp Intentful dùng AI tự động hóa công việc",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Bài viết kể về cách Marina Petrova (CEO Intentful) dùng trợ lý AI cá nhân (có tên là Aria) để tự động hóa nghiên cứu và làm đề xuất kinh doanh.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Trước đây Marina tốn nhiều thời gian cho việc tìm tài liệu, định dạng văn bản; giờ đây AI có thể tự làm các việc này và rà soát lỗi giúp cô.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Bài chưa nêu rõ sản phẩm cụ thể này dành cho ai hay có giá bao nhiêu, nhưng công cụ này tích hợp với các ứng dụng quen thuộc như Gmail, Slack, Google Drive.",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "ok"
+    },
+    {
+      "id": "1d0c151fefed",
+      "url": "https://openai.com/index/introducing-shirudo",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-11-23T21:20:00Z",
+      "fetched_at": "2026-12-07T12:02:03Z",
+      "category": "open_source",
+      "tags": [
+        "shirudo",
+        "openai",
+        "cisco"
+      ],
+      "title": {
+        "vi": "OpenAI và Cisco ra mắt Shirudo bảo mật hệ thống Linux",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "OpenAI và Cisco giới thiệu Shirudo, một mã nguồn mở giúp bảo vệ hệ thống Linux đang chạy mà không cần khởi động lại.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Khác với trước đây, công cụ này cho phép tạo các lớp bảo vệ tạm thời để chặn lỗ hổng ngay cả khi chưa có bản vá chính thức.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Dự án dành cho nhà phát triển và chuyên gia bảo mật. Bài chưa nói rõ có bản trả phí hay không.",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "ok"
+    },
+    {
+      "id": "c5903c8754bb",
+      "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
+      "source": {
+        "id": "google-ai",
+        "name": "Google AI"
+      },
+      "published_at": "2026-11-23T17:00:00Z",
+      "fetched_at": "2026-12-07T12:02:03Z",
+      "category": "product",
+      "tags": [
+        "google-search",
+        "gemini",
+        "personal-intelligence"
+      ],
+      "title": {
+        "vi": "Google Search cập nhật tính năng cá nhân hóa thông minh hơn",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Google Search kết nối thêm Google Wallet, Google Drive và ứng dụng Gemini vào Personal Intelligence để đưa ra câu trả lời phù hợp hơn.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Trước đây chỉ có Gmail, Calendar và Photos; nay tìm kiếm hiểu thêm về tài chính, tài liệu cá nhân và lịch sử trò chuyện từ Gemini.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Người dùng có thể tự chọn kết nối ứng dụng trong phần cài đặt Search. Bài chưa nói rõ có bản miễn phí hay không.",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "ok"
+    },
+    {
+      "id": "9dddeb89e408",
+      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+      "source": {
+        "id": "deepmind",
+        "name": "Google DeepMind"
+      },
+      "published_at": "2026-11-23T16:59:40Z",
+      "fetched_at": "2026-12-07T12:02:03Z",
+      "category": "research",
+      "tags": [
+        "quantum-algorithms",
+        "gemini",
+        "lean"
+      ],
+      "title": {
+        "vi": "Dùng AI tìm thuật toán lượng tử nhanh hơn cho khoa học",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Google DeepMind dùng nhóm các tác nhân AI (agent) kết hợp kiểm định toán học để tối ưu hóa các thuật toán lượng tử.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Giúp giảm chi phí tính toán, tiết kiệm bộ nhớ cho các mạch lượng tử và tăng tốc độ xử lý trong giả lập khoa học.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Mã nguồn và thư viện Lean đã được mở trên GitHub cho cộng đồng. Bài chưa nói rõ có bản miễn phí hay không cho người dùng phổ thông.",
+          "en": ""
+        }
+      },
+      "access": "free",
+      "summary_status": "ok"
+    },
+    {
+      "id": "f8a4e02f4212",
+      "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-11-23T08:00:00Z",
+      "fetched_at": "2026-12-07T12:02:03Z",
+      "category": "product",
+      "tags": [
+        "openai",
+        "legal",
+        "ai"
+      ],
+      "title": {
+        "vi": "Trí tuệ nhân tạo kết nối cho đội ngũ pháp lý nội bộ",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "OpenAI giới thiệu cách AI giúp đội ngũ pháp lý kết nối ngữ cảnh kinh doanh và tạo quy trình làm việc.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Bài chưa nói rõ điểm khác biệt so với trước đây.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Bài chưa nói rõ ai có thể dùng, giá cả hay địa điểm sử dụng.",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "ok"
+    },
+    {
+      "id": "680b35173b97",
+      "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-11-23T08:00:00Z",
+      "fetched_at": "2026-12-07T12:02:03Z",
+      "category": "product",
+      "tags": [
+        "richpanel",
+        "customer-support",
+        "openai"
+      ],
+      "title": {
+        "vi": "Richpanel giúp doanh nghiệp tự động hóa chăm sóc khách hàng bằng AI",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Richpanel dùng các mô hình của OpenAI để tạo ra AI quản lý (Boss AI) giúp cài đặt công cụ và quy trình cho AI hỗ trợ khách hàng.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Bài chưa nói rõ điểm khác biệt so với trước đây.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Dành cho các công ty cần tự động hóa hỗ trợ khách hàng. Bài chưa nói rõ giá cả và cách dùng cụ thể cho sinh viên.",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "ok"
+    },
+    {
+      "id": "6fd4c32fe34a",
+      "url": "https://huggingface.co/blog/agentic-evals",
+      "source": {
+        "id": "huggingface",
+        "name": "Hugging Face"
+      },
+      "published_at": "2026-11-23T00:00:00Z",
+      "fetched_at": "2026-12-07T12:02:03Z",
+      "category": "tutorial",
+      "tags": [
+        "ai-evaluation",
+        "agentic-ai",
+        "hugging-face"
+      ],
+      "title": {
+        "vi": "Xây dựng và duy trì đánh giá AI tự trị",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Hugging Face chia sẻ hướng dẫn cách xây dựng và duy trì đánh giá AI tự trị (agentic evaluation), bao gồm 3 thời kỳ đánh giá và 8 bước thực hiện.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Bài viết chưa nói rõ về điểm thay đổi so với trước đây.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Bài chưa nói rõ ai có thể sử dụng, chi phí hay nơi dùng cụ thể.",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "ok"
+    },
+    {
+      "id": "de5cd1a6d51d",
+      "url": "https://openai.com/index/perplexity-and-intelligence",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-11-22T00:00:00Z",
+      "fetched_at": "2026-12-07T12:02:03Z",
+      "category": "research",
+      "tags": [
+        "perplexity",
+        "openai",
+        "pretraining"
+      ],
+      "title": {
+        "vi": "OpenAI chia sẻ về tiến độ đo lường độ phức bối (perplexity) của AI",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "OpenAI lần đầu công bố số liệu đo độ phức bối (perplexity - khả năng dự đoán từ tiếp theo của AI) nội bộ qua các đời mô hình.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Bài viết dùng độ phức bối làm chuẩn chung để so sánh tiến độ phát triển và sự xuất hiện của các năng lực mới ở AI.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Bài chưa nói rõ về việc người dùng có thể sử dụng công cụ hay không và không đề cập đến giá cả.",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "ok"
+    },
+    {
+      "id": "3ea993db7e3c",
+      "url": "https://openai.com/index/combatting-adversarial-distillation",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-11-20T10:00:00Z",
+      "fetched_at": "2026-12-07T12:02:03Z",
+      "category": "research",
+      "tags": [
+        "openai",
+        "safety",
+        "distillation"
+      ],
+      "title": {
+        "vi": "OpenAI ngăn chặn việc sao chép trái phép khả năng AI",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "OpenAI chia sẻ cách họ phát hiện và ngăn chặn việc chưng cất đối kháng (sao chép khả năng AI mà không có bộ lọc an toàn).",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Họ tăng cường bảo vệ cho các bước suy luận nội bộ (chuỗi suy nghĩ) của các mô hình GPT-6.2 Astra và GPT-6.2 Sol.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Bài chưa nói rõ ai có thể sử dụng các mô hình này hay có bản miễn phí hay không.",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "ok"
+    },
+    {
+      "id": "d15c45643214",
+      "url": "https://openai.com/business/customer-stories/hebbia",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-11-20T00:00:00Z",
+      "fetched_at": "2026-12-07T12:02:03Z",
+      "category": "model_release",
+      "tags": [
+        "gpt-6-astra",
+        "hebbia",
+        "financial-research"
+      ],
+      "title": {
+        "vi": "Hebbia thử nghiệm GPT-6 Astra trong nghiên cứu tài chính",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Hebbia đã thử nghiệm mô hình GPT-6 Astra của OpenAI để cải thiện việc tìm nguồn tài liệu và tạo bài thuyết trình cho ngân hàng.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "GPT-6 Astra vượt trội hơn các mô hình khác về độ chính xác khi trích dẫn nguồn tài liệu và tạo slide theo đúng yêu cầu.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Bài chưa nói rõ ai có thể sử dụng, mức phí hay cách truy cập.",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "ok"
+    },
+    {
+      "id": "f4784c304003",
+      "url": "https://openai.com/index/introducing-medchembench",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-11-20T00:00:00Z",
+      "fetched_at": "2026-12-07T12:02:03Z",
+      "category": "research",
+      "tags": [
+        "medchembench",
+        "openai",
+        "drug-discovery"
+      ],
+      "title": {
+        "vi": "OpenAI giới thiệu MedChemBench để đo lường AI trong nghiên cứu thuốc",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "OpenAI giới thiệu MedChemBench, một bài kiểm tra để đánh giá khả năng đọc cấu trúc phân tử và lý giải kết quả thí nghiệm của các mô hình AI.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Bài kiểm tra này đánh giá 4 thành phần gồm cấu trúc phân tử, suy luận khoa học, xếp hạng lựa chọn và dự đoán tính chất từ nghiên cứu thực tế.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Bài chưa nói rõ ai có thể sử dụng, có mất phí hay không và dùng ở đâu.",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "ok"
+    },
+    {
+      "id": "80d31a6dee29",
+      "url": "https://huggingface.co/blog/inkling2mini",
+      "source": {
+        "id": "huggingface",
+        "name": "Hugging Face"
+      },
+      "published_at": "2026-11-20T00:00:00Z",
+      "fetched_at": "2026-12-07T12:02:03Z",
+      "category": "model_release",
+      "tags": [
+        "mixture-of-experts",
+        "local-ai",
+        "multimodal"
+      ],
+      "title": {
+        "vi": "Inkling 2 Mini: Mô hình AI đa năng chạy máy tính cá nhân",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Ra mắt Inkling 2 Mini, mô hình AI đa phương thức (hiểu chữ và ảnh) với 26 tỷ thông số tổng nhưng chỉ có 3 tỷ thông số hoạt động mỗi token.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Mô hình dùng thủ thuật chạy lặp lại các lớp ở giữa 3 lần để đạt hiệu suất như mô hình lớn hơn, đồng thời hỗ trợ bối cảnh 1 triệu token.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Bài chưa nói rõ có bản miễn phí hay không, nhưng cung cấp mã nguồn để chạy cục bộ trên máy tính qua transformers, llama.cpp, MLX và SGLang.",
           "en": ""
         }
       },
