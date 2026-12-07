@@ -1,6 +1,6 @@
 {
-  "schema_version": "1.0",
-  "updated_at": "2026-12-06",
+  "schema_version": "1.1",
+  "updated_at": "2026-12-07",
   "categories": [
     {
       "id": "ui",
@@ -8,7 +8,15 @@
         "vi": "Làm giao diện (UI)",
         "en": "UI design"
       },
-      "icon": "🎨"
+      "icon": "🎨",
+      "description": {
+        "vi": "Mô tả bằng lời, AI vẽ giao diện web/app hoặc tạo luôn code.",
+        "en": ""
+      },
+      "recommendation": {
+        "vi": "Mới học, chỉ cần bản thiết kế để xem: Google Stitch. Muốn có web chạy được ngay: Lovable. Đã biết chút React và muốn code sạch: v0.",
+        "en": ""
+      }
     },
     {
       "id": "docs",
@@ -16,7 +24,15 @@
         "vi": "Đọc tài liệu",
         "en": "Documents"
       },
-      "icon": "📄"
+      "icon": "📄",
+      "description": {
+        "vi": "Tải PDF, giáo trình, báo cáo lên rồi hỏi đáp, tóm tắt.",
+        "en": ""
+      },
+      "recommendation": {
+        "vi": "Học theo bộ tài liệu môn học: NotebookLM (trả lời kèm trích dẫn đúng trang). Một file PDF lẻ cần hỏi nhanh: ChatPDF. Tài liệu rất dài hoặc cần phân tích sâu: Claude.",
+        "en": ""
+      }
     },
     {
       "id": "slides",
@@ -24,7 +40,15 @@
         "vi": "Làm slide",
         "en": "Slides"
       },
-      "icon": "📊"
+      "icon": "📊",
+      "description": {
+        "vi": "Tạo bài thuyết trình từ một đoạn mô tả hoặc dàn ý.",
+        "en": ""
+      },
+      "recommendation": {
+        "vi": "Cần slide đẹp nhanh từ một câu mô tả: Gamma. Muốn tự chỉnh nhiều, có sẵn kho mẫu tiếng Việt: Canva. Làm nhóm, xuất ra PowerPoint chuẩn: Microsoft Copilot trong PowerPoint (cần gói trả phí).",
+        "en": ""
+      }
     },
     {
       "id": "code",
@@ -32,7 +56,15 @@
         "vi": "Lập trình",
         "en": "Coding"
       },
-      "icon": "💻"
+      "icon": "💻",
+      "description": {
+        "vi": "Gợi ý code, giải thích lỗi, viết cả tính năng trong trình soạn code.",
+        "en": ""
+      },
+      "recommendation": {
+        "vi": "Sinh viên: xin GitHub Copilot Pro miễn phí qua GitHub Education. Muốn miễn phí mà không cần xác minh: Gemini Code Assist. Làm dự án lớn, muốn AI sửa nhiều file một lúc: Cursor.",
+        "en": ""
+      }
     },
     {
       "id": "study",
@@ -40,7 +72,15 @@
         "vi": "Học tập",
         "en": "Studying"
       },
-      "icon": "🎓"
+      "icon": "🎓",
+      "description": {
+        "vi": "Ôn bài, tạo câu hỏi trắc nghiệm, tìm nguồn tham khảo.",
+        "en": ""
+      },
+      "recommendation": {
+        "vi": "Ôn thi từ tài liệu của lớp: NotebookLM. Tìm thông tin có nguồn để viết tiểu luận: Perplexity. Học từ vựng, thẻ ghi nhớ: Quizlet.",
+        "en": ""
+      }
     },
     {
       "id": "chat",
@@ -48,7 +88,15 @@
         "vi": "Trợ lý chung",
         "en": "Assistant"
       },
-      "icon": "💬"
+      "icon": "💬",
+      "description": {
+        "vi": "Hỏi đáp, viết lách, dịch, lên ý tưởng mọi chủ đề.",
+        "en": ""
+      },
+      "recommendation": {
+        "vi": "Cả ba đều dùng miễn phí tốt. Dùng nhiều dịch vụ Google: Gemini. Cần nhiều tính năng (tạo ảnh, giọng nói): ChatGPT. Viết và phân tích văn bản dài, giọng văn tự nhiên: Claude.",
+        "en": ""
+      }
     }
   ],
   "tools": [
@@ -59,8 +107,8 @@
       "url": "https://claude.ai",
       "categories": [
         "chat",
-        "code",
-        "docs"
+        "docs",
+        "code"
       ],
       "description": {
         "vi": "Trợ lý AI viết, phân tích tài liệu dài và lập trình.",
@@ -69,7 +117,7 @@
       "pricing": {
         "model": "freemium",
         "free_tier": {
-          "vi": "Dùng miễn phí, giới hạn số tin nhắn mỗi ngày.",
+          "vi": "Dùng miễn phí hằng ngày, giới hạn số tin nhắn; hết lượt phải chờ vài giờ.",
           "en": ""
         },
         "paid_from_usd": 20
@@ -82,25 +130,108 @@
         "android",
         "desktop"
       ],
-      "last_verified": "2026-12-06"
+      "best_for": {
+        "vi": "Viết tiểu luận, đọc tài liệu dài, học lập trình.",
+        "en": ""
+      },
+      "strengths": [
+        {
+          "vi": "Văn tiếng Việt tự nhiên",
+          "en": ""
+        },
+        {
+          "vi": "Đọc được tài liệu rất dài",
+          "en": ""
+        },
+        {
+          "vi": "Giải thích code rõ ràng",
+          "en": ""
+        }
+      ],
+      "limitations": [
+        {
+          "vi": "Gói miễn phí hết lượt khá nhanh khi gửi file lớn",
+          "en": ""
+        },
+        {
+          "vi": "Không tạo ảnh",
+          "en": ""
+        }
+      ],
+      "last_verified": "2026-12-07"
     },
     {
-      "id": "notebooklm",
-      "name": "NotebookLM",
-      "vendor": "Google",
-      "url": "https://notebooklm.google.com",
+      "id": "chatgpt",
+      "name": "ChatGPT",
+      "vendor": "OpenAI",
+      "url": "https://chatgpt.com",
       "categories": [
-        "docs",
+        "chat",
         "study"
       ],
       "description": {
-        "vi": "Tải tài liệu lên rồi hỏi đáp, tóm tắt, tạo podcast ôn bài.",
+        "vi": "Trợ lý AI phổ biến nhất: hỏi đáp, viết, dịch, tạo ảnh, trò chuyện bằng giọng nói.",
         "en": ""
       },
       "pricing": {
         "model": "freemium",
         "free_tier": {
-          "vi": "Miễn phí với tài khoản Google, có giới hạn số sổ tay và nguồn.",
+          "vi": "Dùng miễn phí với giới hạn; mô hình mạnh nhất và tạo ảnh có hạn mức thấp.",
+          "en": ""
+        },
+        "paid_from_usd": 20
+      },
+      "ease_of_use": 5,
+      "vietnamese_support": "good",
+      "platforms": [
+        "web",
+        "ios",
+        "android",
+        "desktop"
+      ],
+      "best_for": {
+        "vi": "Người cần một trợ lý đa năng cho mọi việc.",
+        "en": ""
+      },
+      "strengths": [
+        {
+          "vi": "Nhiều tính năng nhất (ảnh, giọng nói, tìm web)",
+          "en": ""
+        },
+        {
+          "vi": "Nhiều hướng dẫn sử dụng trên mạng",
+          "en": ""
+        }
+      ],
+      "limitations": [
+        {
+          "vi": "Gói miễn phí bị giới hạn khi dùng nhiều",
+          "en": ""
+        },
+        {
+          "vi": "Đôi khi trả lời dài dòng",
+          "en": ""
+        }
+      ],
+      "last_verified": "2026-12-07"
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini",
+      "vendor": "Google",
+      "url": "https://gemini.google.com",
+      "categories": [
+        "chat",
+        "study"
+      ],
+      "description": {
+        "vi": "Trợ lý AI của Google, gắn với Gmail, Docs, YouTube.",
+        "en": ""
+      },
+      "pricing": {
+        "model": "freemium",
+        "free_tier": {
+          "vi": "Dùng miễn phí với tài khoản Google; tính năng nâng cao cần gói Google AI trả phí.",
           "en": ""
         },
         "paid_from_usd": null
@@ -112,24 +243,102 @@
         "ios",
         "android"
       ],
-      "last_verified": "2026-12-06"
+      "best_for": {
+        "vi": "Người dùng nhiều dịch vụ Google.",
+        "en": ""
+      },
+      "strengths": [
+        {
+          "vi": "Kết nối Gmail, Drive, YouTube",
+          "en": ""
+        },
+        {
+          "vi": "Tìm thông tin mới qua Google Search",
+          "en": ""
+        }
+      ],
+      "limitations": [
+        {
+          "vi": "Một số tính năng chỉ có ở gói trả phí",
+          "en": ""
+        },
+        {
+          "vi": "Chất lượng trả lời không đều giữa các chủ đề",
+          "en": ""
+        }
+      ],
+      "last_verified": "2026-12-07"
     },
     {
-      "id": "gamma",
-      "name": "Gamma",
-      "vendor": "Gamma",
-      "url": "https://gamma.app",
+      "id": "notebooklm",
+      "name": "NotebookLM",
+      "vendor": "Google",
+      "url": "https://notebooklm.google.com",
       "categories": [
-        "slides"
+        "docs",
+        "study"
       ],
       "description": {
-        "vi": "Tạo slide thuyết trình từ một đoạn mô tả.",
+        "vi": "Tải tài liệu lên rồi hỏi đáp, tóm tắt, tạo podcast và câu hỏi ôn bài.",
         "en": ""
       },
       "pricing": {
         "model": "freemium",
         "free_tier": {
-          "vi": "Có số tín dụng miễn phí ban đầu, đủ làm vài bài.",
+          "vi": "Miễn phí với tài khoản Google, giới hạn số sổ tay, số nguồn và số lượt hỏi mỗi ngày.",
+          "en": ""
+        },
+        "paid_from_usd": null
+      },
+      "ease_of_use": 5,
+      "vietnamese_support": "good",
+      "platforms": [
+        "web",
+        "ios",
+        "android"
+      ],
+      "best_for": {
+        "vi": "Ôn thi từ giáo trình, slide bài giảng của lớp.",
+        "en": ""
+      },
+      "strengths": [
+        {
+          "vi": "Trả lời kèm trích dẫn đúng đoạn trong tài liệu",
+          "en": ""
+        },
+        {
+          "vi": "Tạo podcast, sơ đồ tư duy, câu hỏi ôn tập",
+          "en": ""
+        }
+      ],
+      "limitations": [
+        {
+          "vi": "Chỉ trả lời trong phạm vi tài liệu đã tải lên",
+          "en": ""
+        },
+        {
+          "vi": "Không dùng để viết bài tự do",
+          "en": ""
+        }
+      ],
+      "last_verified": "2026-12-07"
+    },
+    {
+      "id": "chatpdf",
+      "name": "ChatPDF",
+      "vendor": "ChatPDF",
+      "url": "https://www.chatpdf.com",
+      "categories": [
+        "docs"
+      ],
+      "description": {
+        "vi": "Tải một file PDF lên và hỏi đáp ngay, không cần đăng ký.",
+        "en": ""
+      },
+      "pricing": {
+        "model": "freemium",
+        "free_tier": {
+          "vi": "Miễn phí vài file PDF mỗi ngày, giới hạn số trang và số câu hỏi.",
           "en": ""
         },
         "paid_from_usd": null
@@ -139,34 +348,138 @@
       "platforms": [
         "web"
       ],
-      "last_verified": "2026-12-06"
+      "best_for": {
+        "vi": "Hỏi nhanh một file PDF lẻ.",
+        "en": ""
+      },
+      "strengths": [
+        {
+          "vi": "Cực kỳ đơn giản, dùng được ngay",
+          "en": ""
+        },
+        {
+          "vi": "Chỉ ra trang chứa câu trả lời",
+          "en": ""
+        }
+      ],
+      "limitations": [
+        {
+          "vi": "Gói miễn phí giới hạn chặt",
+          "en": ""
+        },
+        {
+          "vi": "Kém hơn với tài liệu nhiều bảng biểu",
+          "en": ""
+        }
+      ],
+      "last_verified": "2026-12-07"
     },
     {
-      "id": "github-copilot",
-      "name": "GitHub Copilot",
-      "vendor": "GitHub",
-      "url": "https://github.com/features/copilot",
+      "id": "google-stitch",
+      "name": "Google Stitch",
+      "vendor": "Google",
+      "url": "https://stitch.withgoogle.com",
       "categories": [
+        "ui"
+      ],
+      "description": {
+        "vi": "Mô tả hoặc vẽ phác, AI tạo bản thiết kế giao diện app/web, xuất sang Figma hoặc code.",
+        "en": ""
+      },
+      "pricing": {
+        "model": "free",
+        "free_tier": {
+          "vi": "Đang miễn phí (thử nghiệm của Google Labs), giới hạn số lượt tạo mỗi tháng.",
+          "en": ""
+        },
+        "paid_from_usd": null
+      },
+      "ease_of_use": 5,
+      "vietnamese_support": "basic",
+      "platforms": [
+        "web"
+      ],
+      "best_for": {
+        "vi": "Người mới cần bản thiết kế giao diện để tham khảo.",
+        "en": ""
+      },
+      "strengths": [
+        {
+          "vi": "Miễn phí",
+          "en": ""
+        },
+        {
+          "vi": "Xuất sang Figma để chỉnh tiếp",
+          "en": ""
+        },
+        {
+          "vi": "Tạo được từ ảnh phác thảo",
+          "en": ""
+        }
+      ],
+      "limitations": [
+        {
+          "vi": "Là sản phẩm thử nghiệm, có thể thay đổi",
+          "en": ""
+        },
+        {
+          "vi": "Chỉ ra thiết kế, không tạo app chạy được",
+          "en": ""
+        }
+      ],
+      "last_verified": "2026-12-07"
+    },
+    {
+      "id": "lovable",
+      "name": "Lovable",
+      "vendor": "Lovable",
+      "url": "https://lovable.dev",
+      "categories": [
+        "ui",
         "code"
       ],
       "description": {
-        "vi": "Gợi ý và viết code ngay trong VS Code.",
+        "vi": "Mô tả ý tưởng bằng lời, AI tạo luôn web app chạy được và đăng lên mạng.",
         "en": ""
       },
       "pricing": {
         "model": "freemium",
         "free_tier": {
-          "vi": "Có gói Free giới hạn lượt dùng. Sinh viên có thể xin gói Pro miễn phí.",
+          "vi": "Có số lượt (credit) miễn phí mỗi ngày, đủ làm thử một app nhỏ.",
           "en": ""
         },
-        "paid_from_usd": 10
+        "paid_from_usd": null
       },
-      "ease_of_use": 3,
+      "ease_of_use": 4,
       "vietnamese_support": "basic",
       "platforms": [
-        "desktop"
+        "web"
       ],
-      "last_verified": "2026-12-06"
+      "best_for": {
+        "vi": "Muốn có web chạy được ngay mà không cần biết code.",
+        "en": ""
+      },
+      "strengths": [
+        {
+          "vi": "Ra sản phẩm chạy được rất nhanh",
+          "en": ""
+        },
+        {
+          "vi": "Đăng web lên mạng chỉ với một nút",
+          "en": ""
+        }
+      ],
+      "limitations": [
+        {
+          "vi": "Hết credit nhanh khi sửa nhiều",
+          "en": ""
+        },
+        {
+          "vi": "App phức tạp dễ phát sinh lỗi khó sửa",
+          "en": ""
+        }
+      ],
+      "last_verified": "2026-12-07"
     },
     {
       "id": "v0",
@@ -178,7 +491,7 @@
         "code"
       ],
       "description": {
-        "vi": "Mô tả giao diện bằng lời, AI tạo ra code web.",
+        "vi": "Mô tả giao diện bằng lời, AI tạo code web (React) chất lượng cao.",
         "en": ""
       },
       "pricing": {
@@ -194,7 +507,451 @@
       "platforms": [
         "web"
       ],
-      "last_verified": "2026-12-06"
+      "best_for": {
+        "vi": "Người đã biết chút HTML/React muốn code giao diện sạch.",
+        "en": ""
+      },
+      "strengths": [
+        {
+          "vi": "Code gọn, dễ đem vào dự án thật",
+          "en": ""
+        },
+        {
+          "vi": "Giao diện hiện đại",
+          "en": ""
+        }
+      ],
+      "limitations": [
+        {
+          "vi": "Cần biết code cơ bản để tận dụng",
+          "en": ""
+        },
+        {
+          "vi": "Tín dụng miễn phí ít",
+          "en": ""
+        }
+      ],
+      "last_verified": "2026-12-07"
+    },
+    {
+      "id": "gamma",
+      "name": "Gamma",
+      "vendor": "Gamma",
+      "url": "https://gamma.app",
+      "categories": [
+        "slides"
+      ],
+      "description": {
+        "vi": "Gõ chủ đề, AI tạo nguyên bộ slide có hình ảnh và bố cục đẹp.",
+        "en": ""
+      },
+      "pricing": {
+        "model": "freemium",
+        "free_tier": {
+          "vi": "Có tín dụng miễn phí khi đăng ký, đủ làm vài bài; bản miễn phí có logo Gamma.",
+          "en": ""
+        },
+        "paid_from_usd": null
+      },
+      "ease_of_use": 5,
+      "vietnamese_support": "basic",
+      "platforms": [
+        "web"
+      ],
+      "best_for": {
+        "vi": "Cần slide đẹp trong vài phút.",
+        "en": ""
+      },
+      "strengths": [
+        {
+          "vi": "Nhanh nhất từ ý tưởng đến slide",
+          "en": ""
+        },
+        {
+          "vi": "Bố cục đẹp, hiện đại",
+          "en": ""
+        }
+      ],
+      "limitations": [
+        {
+          "vi": "Tín dụng miễn phí không tự làm mới nhiều",
+          "en": ""
+        },
+        {
+          "vi": "Xuất PowerPoint đôi khi lệch định dạng",
+          "en": ""
+        }
+      ],
+      "last_verified": "2026-12-07"
+    },
+    {
+      "id": "canva",
+      "name": "Canva (Magic Studio)",
+      "vendor": "Canva",
+      "url": "https://www.canva.com",
+      "categories": [
+        "slides"
+      ],
+      "description": {
+        "vi": "Công cụ thiết kế có AI tạo slide, ảnh, viết nội dung; kho mẫu rất lớn.",
+        "en": ""
+      },
+      "pricing": {
+        "model": "freemium",
+        "free_tier": {
+          "vi": "Miễn phí dùng phần lớn mẫu; tính năng AI có số lượt giới hạn. Sinh viên/giáo viên có thể được Canva for Education miễn phí qua trường.",
+          "en": ""
+        },
+        "paid_from_usd": null
+      },
+      "ease_of_use": 5,
+      "vietnamese_support": "good",
+      "platforms": [
+        "web",
+        "ios",
+        "android",
+        "desktop"
+      ],
+      "best_for": {
+        "vi": "Muốn tự chỉnh từng chi tiết, làm nhóm.",
+        "en": ""
+      },
+      "strengths": [
+        {
+          "vi": "Kho mẫu khổng lồ, có giao diện tiếng Việt",
+          "en": ""
+        },
+        {
+          "vi": "Làm việc nhóm tốt",
+          "en": ""
+        }
+      ],
+      "limitations": [
+        {
+          "vi": "AI tạo slide không thông minh bằng Gamma",
+          "en": ""
+        },
+        {
+          "vi": "Nhiều mẫu đẹp cần bản Pro",
+          "en": ""
+        }
+      ],
+      "last_verified": "2026-12-07"
+    },
+    {
+      "id": "copilot-powerpoint",
+      "name": "Microsoft Copilot (PowerPoint)",
+      "vendor": "Microsoft",
+      "url": "https://www.microsoft.com/microsoft-365/copilot",
+      "categories": [
+        "slides",
+        "docs"
+      ],
+      "description": {
+        "vi": "AI trong PowerPoint, Word: tạo slide từ file Word, tóm tắt tài liệu.",
+        "en": ""
+      },
+      "pricing": {
+        "model": "paid",
+        "free_tier": {
+          "vi": "Không có gói miễn phí trong PowerPoint; cần gói Microsoft 365 có Copilot.",
+          "en": ""
+        },
+        "paid_from_usd": null
+      },
+      "ease_of_use": 4,
+      "vietnamese_support": "good",
+      "platforms": [
+        "desktop",
+        "web"
+      ],
+      "best_for": {
+        "vi": "Cần file PowerPoint chuẩn để nộp hoặc trình bày ở công ty.",
+        "en": ""
+      },
+      "strengths": [
+        {
+          "vi": "Ra đúng file .pptx, giữ định dạng",
+          "en": ""
+        },
+        {
+          "vi": "Tạo slide từ tài liệu Word có sẵn",
+          "en": ""
+        }
+      ],
+      "limitations": [
+        {
+          "vi": "Phải trả phí",
+          "en": ""
+        },
+        {
+          "vi": "Thiết kế kém sáng tạo hơn Gamma",
+          "en": ""
+        }
+      ],
+      "last_verified": "2026-12-07"
+    },
+    {
+      "id": "github-copilot",
+      "name": "GitHub Copilot",
+      "vendor": "GitHub",
+      "url": "https://github.com/features/copilot",
+      "categories": [
+        "code"
+      ],
+      "description": {
+        "vi": "Gợi ý và viết code ngay trong VS Code, có chế độ chat và agent.",
+        "en": ""
+      },
+      "pricing": {
+        "model": "freemium",
+        "free_tier": {
+          "vi": "Gói Free giới hạn số lượt gợi ý và chat mỗi tháng. Sinh viên được Copilot Pro miễn phí qua GitHub Education.",
+          "en": ""
+        },
+        "paid_from_usd": 10
+      },
+      "ease_of_use": 4,
+      "vietnamese_support": "basic",
+      "platforms": [
+        "desktop",
+        "extension"
+      ],
+      "best_for": {
+        "vi": "Sinh viên học lập trình (xin được bản Pro miễn phí).",
+        "en": ""
+      },
+      "strengths": [
+        {
+          "vi": "Miễn phí bản Pro cho sinh viên",
+          "en": ""
+        },
+        {
+          "vi": "Chạy ngay trong VS Code",
+          "en": ""
+        }
+      ],
+      "limitations": [
+        {
+          "vi": "Gói Free giới hạn lượt dùng",
+          "en": ""
+        },
+        {
+          "vi": "Cần xác minh thẻ sinh viên",
+          "en": ""
+        }
+      ],
+      "last_verified": "2026-12-07"
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor",
+      "vendor": "Anysphere",
+      "url": "https://cursor.com",
+      "categories": [
+        "code"
+      ],
+      "description": {
+        "vi": "Trình soạn code dựa trên VS Code, AI hiểu cả dự án và sửa nhiều file cùng lúc.",
+        "en": ""
+      },
+      "pricing": {
+        "model": "freemium",
+        "free_tier": {
+          "vi": "Gói Hobby miễn phí có giới hạn lượt dùng AI; dùng thử Pro một thời gian ngắn.",
+          "en": ""
+        },
+        "paid_from_usd": 20
+      },
+      "ease_of_use": 3,
+      "vietnamese_support": "basic",
+      "platforms": [
+        "desktop"
+      ],
+      "best_for": {
+        "vi": "Làm dự án lớn, muốn AI sửa nhiều file một lần.",
+        "en": ""
+      },
+      "strengths": [
+        {
+          "vi": "AI hiểu toàn bộ dự án",
+          "en": ""
+        },
+        {
+          "vi": "Chế độ agent mạnh",
+          "en": ""
+        }
+      ],
+      "limitations": [
+        {
+          "vi": "Gói miễn phí hết lượt nhanh",
+          "en": ""
+        },
+        {
+          "vi": "Nhiều tính năng, người mới dễ rối",
+          "en": ""
+        }
+      ],
+      "last_verified": "2026-12-07"
+    },
+    {
+      "id": "gemini-code-assist",
+      "name": "Gemini Code Assist",
+      "vendor": "Google",
+      "url": "https://codeassist.google",
+      "categories": [
+        "code"
+      ],
+      "description": {
+        "vi": "Trợ lý code của Google cho VS Code và JetBrains, miễn phí cho cá nhân.",
+        "en": ""
+      },
+      "pricing": {
+        "model": "free",
+        "free_tier": {
+          "vi": "Miễn phí cho cá nhân với hạn mức gợi ý code rất cao, chỉ cần tài khoản Google.",
+          "en": ""
+        },
+        "paid_from_usd": null
+      },
+      "ease_of_use": 4,
+      "vietnamese_support": "basic",
+      "platforms": [
+        "extension"
+      ],
+      "best_for": {
+        "vi": "Muốn trợ lý code miễn phí, không cần xác minh sinh viên.",
+        "en": ""
+      },
+      "strengths": [
+        {
+          "vi": "Miễn phí, hạn mức cao",
+          "en": ""
+        },
+        {
+          "vi": "Chỉ cần tài khoản Google",
+          "en": ""
+        }
+      ],
+      "limitations": [
+        {
+          "vi": "Ít phổ biến hơn Copilot, ít hướng dẫn tiếng Việt",
+          "en": ""
+        },
+        {
+          "vi": "Chất lượng chat kém hơn Cursor/Claude khi việc phức tạp",
+          "en": ""
+        }
+      ],
+      "last_verified": "2026-12-07"
+    },
+    {
+      "id": "perplexity",
+      "name": "Perplexity",
+      "vendor": "Perplexity AI",
+      "url": "https://www.perplexity.ai",
+      "categories": [
+        "study",
+        "chat"
+      ],
+      "description": {
+        "vi": "Công cụ tìm kiếm bằng AI: trả lời ngắn gọn kèm link nguồn.",
+        "en": ""
+      },
+      "pricing": {
+        "model": "freemium",
+        "free_tier": {
+          "vi": "Tìm kiếm cơ bản miễn phí không giới hạn; chế độ tìm sâu (Pro Search) có số lượt mỗi ngày.",
+          "en": ""
+        },
+        "paid_from_usd": 20
+      },
+      "ease_of_use": 5,
+      "vietnamese_support": "good",
+      "platforms": [
+        "web",
+        "ios",
+        "android",
+        "desktop"
+      ],
+      "best_for": {
+        "vi": "Tìm thông tin có nguồn để viết tiểu luận, báo cáo.",
+        "en": ""
+      },
+      "strengths": [
+        {
+          "vi": "Luôn có link nguồn để kiểm chứng",
+          "en": ""
+        },
+        {
+          "vi": "Thông tin cập nhật mới",
+          "en": ""
+        }
+      ],
+      "limitations": [
+        {
+          "vi": "Không đọc tài liệu riêng tốt bằng NotebookLM",
+          "en": ""
+        },
+        {
+          "vi": "Nguồn đôi khi chất lượng thấp, cần tự kiểm tra",
+          "en": ""
+        }
+      ],
+      "last_verified": "2026-12-07"
+    },
+    {
+      "id": "quizlet",
+      "name": "Quizlet",
+      "vendor": "Quizlet",
+      "url": "https://quizlet.com",
+      "categories": [
+        "study"
+      ],
+      "description": {
+        "vi": "Thẻ ghi nhớ (flashcard) và trò chơi ôn bài; AI tạo thẻ, đề kiểm tra từ ghi chú.",
+        "en": ""
+      },
+      "pricing": {
+        "model": "freemium",
+        "free_tier": {
+          "vi": "Học bằng thẻ miễn phí; tính năng AI và chế độ học nâng cao cần Quizlet Plus.",
+          "en": ""
+        },
+        "paid_from_usd": null
+      },
+      "ease_of_use": 5,
+      "vietnamese_support": "basic",
+      "platforms": [
+        "web",
+        "ios",
+        "android"
+      ],
+      "best_for": {
+        "vi": "Học từ vựng, thuật ngữ, ôn thi trắc nghiệm.",
+        "en": ""
+      },
+      "strengths": [
+        {
+          "vi": "Kho bộ thẻ có sẵn rất lớn",
+          "en": ""
+        },
+        {
+          "vi": "Học trên điện thoại tiện",
+          "en": ""
+        }
+      ],
+      "limitations": [
+        {
+          "vi": "Nhiều tính năng AI phải trả phí",
+          "en": ""
+        },
+        {
+          "vi": "Có quảng cáo ở bản miễn phí",
+          "en": ""
+        }
+      ],
+      "last_verified": "2026-12-07"
     }
   ]
 }

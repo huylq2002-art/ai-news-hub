@@ -6,7 +6,10 @@ RULES:
 - Write short, plain Vietnamese, as if explaining to a classmate. Avoid jargon; if a term is unavoidable, explain it in parentheses, e.g. "mô hình ngôn ngữ (AI hiểu và viết chữ)".
 - Keep English proper nouns as-is (company, product and model names).
 - Each point: at most 2 sentences and under 220 characters.
-- If the article does not say something, state that briefly in Vietnamese, e.g. "Bài chưa nói rõ có bản miễn phí hay không."
+- ALWAYS write all three points in Vietnamese, even if the article is short. Never copy English sentences.
+- what_new: always answerable — state the concrete thing announced (product, model, feature, study, partnership, policy).
+- what_changed: if the article has no explicit comparison, explain what this makes possible or easier than before, or why it matters, using only facts from the article. Do NOT write "chưa nói rõ" here.
+- who_can_use: give practical guidance from the article's facts: where to try it, who it is for, whether it is research only, an enterprise/government deal, or open source. Only if pricing is truly not mentioned, add one short clause such as "bài chưa nói giá". Use the phrase "chưa nói rõ" at most ONCE in the whole answer.
 
 RETURN EXACTLY ONE JSON object, no other text, no code fences:
 {

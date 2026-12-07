@@ -3,85 +3,216 @@
   "$id": "https://ai-news-hub/schemas/tools.schema.json",
   "title": "AI Tools catalog",
   "type": "object",
-  "required": ["schema_version", "updated_at", "categories", "tools"],
+  "required": [
+    "schema_version",
+    "updated_at",
+    "categories",
+    "tools"
+  ],
   "additionalProperties": false,
   "properties": {
-    "schema_version": { "type": "string", "pattern": "^1\\.[0-9]+$" },
-    "updated_at": { "$ref": "#/$defs/date" },
+    "schema_version": {
+      "type": "string",
+      "pattern": "^1\\.[0-9]+$"
+    },
+    "updated_at": {
+      "$ref": "#/$defs/date"
+    },
     "categories": {
       "type": "array",
       "minItems": 1,
       "items": {
         "type": "object",
-        "required": ["id", "name", "icon"],
+        "required": [
+          "id",
+          "name",
+          "icon"
+        ],
         "additionalProperties": false,
         "properties": {
-          "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
-          "name": { "$ref": "#/$defs/localizedTextRequired" },
-          "icon": { "type": "string", "minLength": 1 }
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9-]+$"
+          },
+          "name": {
+            "$ref": "#/$defs/localizedTextRequired"
+          },
+          "icon": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": {
+            "$ref": "#/$defs/localizedText"
+          },
+          "recommendation": {
+            "$ref": "#/$defs/localizedText"
+          }
         }
       }
     },
     "tools": {
       "type": "array",
-      "items": { "$ref": "#/$defs/tool" }
+      "items": {
+        "$ref": "#/$defs/tool"
+      }
     }
   },
   "$defs": {
-    "date": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+    "date": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
     "localizedText": {
       "type": "object",
-      "required": ["vi", "en"],
+      "required": [
+        "vi",
+        "en"
+      ],
       "additionalProperties": false,
       "properties": {
-        "vi": { "type": "string" },
-        "en": { "type": "string" }
+        "vi": {
+          "type": "string"
+        },
+        "en": {
+          "type": "string"
+        }
       }
     },
     "localizedTextRequired": {
       "allOf": [
-        { "$ref": "#/$defs/localizedText" },
-        { "properties": { "vi": { "minLength": 1 } } }
+        {
+          "$ref": "#/$defs/localizedText"
+        },
+        {
+          "properties": {
+            "vi": {
+              "minLength": 1
+            }
+          }
+        }
       ]
     },
     "tool": {
       "type": "object",
       "required": [
-        "id", "name", "vendor", "url", "categories", "description", "pricing",
-        "ease_of_use", "vietnamese_support", "platforms", "last_verified"
+        "id",
+        "name",
+        "vendor",
+        "url",
+        "categories",
+        "description",
+        "pricing",
+        "ease_of_use",
+        "vietnamese_support",
+        "platforms",
+        "last_verified"
       ],
       "additionalProperties": false,
       "properties": {
-        "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
-        "name": { "type": "string", "minLength": 1 },
-        "vendor": { "type": "string", "minLength": 1 },
-        "url": { "type": "string", "pattern": "^https://" },
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9-]+$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "vendor": {
+          "type": "string",
+          "minLength": 1
+        },
+        "url": {
+          "type": "string",
+          "pattern": "^https://"
+        },
         "categories": {
           "type": "array",
           "minItems": 1,
           "uniqueItems": true,
-          "items": { "type": "string", "pattern": "^[a-z0-9-]+$" }
-        },
-        "description": { "$ref": "#/$defs/localizedTextRequired" },
-        "pricing": {
-          "type": "object",
-          "required": ["model", "free_tier", "paid_from_usd"],
-          "additionalProperties": false,
-          "properties": {
-            "model": { "enum": ["free", "freemium", "paid", "open_source"] },
-            "free_tier": { "$ref": "#/$defs/localizedText" },
-            "paid_from_usd": { "type": ["number", "null"], "minimum": 0 }
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9-]+$"
           }
         },
-        "ease_of_use": { "type": "integer", "minimum": 1, "maximum": 5 },
-        "vietnamese_support": { "enum": ["good", "basic", "none"] },
+        "description": {
+          "$ref": "#/$defs/localizedTextRequired"
+        },
+        "pricing": {
+          "type": "object",
+          "required": [
+            "model",
+            "free_tier",
+            "paid_from_usd"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "model": {
+              "enum": [
+                "free",
+                "freemium",
+                "paid",
+                "open_source"
+              ]
+            },
+            "free_tier": {
+              "$ref": "#/$defs/localizedText"
+            },
+            "paid_from_usd": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            }
+          }
+        },
+        "ease_of_use": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 5
+        },
+        "vietnamese_support": {
+          "enum": [
+            "good",
+            "basic",
+            "none"
+          ]
+        },
         "platforms": {
           "type": "array",
           "minItems": 1,
           "uniqueItems": true,
-          "items": { "enum": ["web", "ios", "android", "desktop", "extension", "api"] }
+          "items": {
+            "enum": [
+              "web",
+              "ios",
+              "android",
+              "desktop",
+              "extension",
+              "api"
+            ]
+          }
         },
-        "last_verified": { "$ref": "#/$defs/date" }
+        "last_verified": {
+          "$ref": "#/$defs/date"
+        },
+        "best_for": {
+          "$ref": "#/$defs/localizedText"
+        },
+        "strengths": {
+          "type": "array",
+          "maxItems": 3,
+          "items": {
+            "$ref": "#/$defs/localizedText"
+          }
+        },
+        "limitations": {
+          "type": "array",
+          "maxItems": 3,
+          "items": {
+            "$ref": "#/$defs/localizedText"
+          }
+        }
       }
     }
   }

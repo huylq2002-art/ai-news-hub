@@ -5,7 +5,7 @@
 > **Agents communicate in English** (replies, commit messages, PR descriptions, code comments).
 > **User-facing content is Vietnamese** (UI text, news summaries).
 
-Version: 1.1 · Updated: 2026-12-07
+Version: 1.2 · Updated: 2026-12-07
 
 ## 1. Goal
 
@@ -79,7 +79,8 @@ Workflow: each agent works on its own branch (`codex/...`, `antigravity/...`) an
       who_can_use:  LocalizedText
     },
     access:         free | partial | paid | none | unknown,
-    summary_status: ok | fallback
+    summary_status: ok | fallback,
+    prompt_version: string of digits (optional; version of the LLM prompt that produced the summary)
   } ]
 }
 ```
@@ -96,7 +97,11 @@ Rules:
 {
   schema_version: "1.0",
   updated_at:     date,
-  categories: [ { id, name: LocalizedText, icon: emoji } ],
+  categories: [ {
+    id, name: LocalizedText, icon: emoji,
+    description:    LocalizedText (optional; one line on what the category is for),
+    recommendation: LocalizedText (optional; "which tool to pick when" comparison verdict)
+  } ],
   tools: [ {
     id, name, vendor, url,
     categories:          [category id] (must exist in categories),
@@ -109,12 +114,19 @@ Rules:
     ease_of_use:         1..5 (5 = very easy),
     vietnamese_support:  good | basic | none,
     platforms:           [web | ios | android | desktop | extension | api],
+    best_for:            LocalizedText (optional; who/what it suits best),
+    strengths:           [LocalizedText] (optional, max 3),
+    limitations:         [LocalizedText] (optional, max 3),
     last_verified:       date
   } ]
 }
 ```
 
+Content rule: every category has **at least 3 tools** (a tool may belong to several categories). All tools curated by the Tech Lead fill `best_for`, `strengths`, `limitations`, and every category fills `description` and `recommendation`.
+
 ## 7. Summary generation (LLM)
+
+- The current prompt version is in `scripts/prompts/summarize_vi.version` (a single integer). Items whose `prompt_version` is missing or lower than it are eligible for re-summarization (see the Codex brief).
 
 - The LLM prompt lives in `scripts/prompts/summarize_vi.txt` (owned by Claude Code). Code only loads it and substitutes `{title}`, `{source}`, `{content}` with `str.replace` (**not `str.format`** — the file contains literal `{}` from the JSON example).
 - Output language: Vietnamese. Audience: beginners and Vietnamese students. Short sentences, no jargon (or explain it in parentheses).
