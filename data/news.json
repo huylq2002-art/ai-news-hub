@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-07T04:02:04Z",
+  "generated_at": "2026-12-07T11:36:32Z",
   "items": [
     {
       "id": "cd4de9e9e756",
@@ -586,6 +586,42 @@
       "summary_status": "fallback"
     },
     {
+      "id": "94e1925493f4",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-12-02T20:00:00Z",
+      "fetched_at": "2026-12-07T11:36:32Z",
+      "category": "product",
+      "tags": [
+        "openai",
+        "productivity",
+        "workplace"
+      ],
+      "title": {
+        "vi": "Dot giúp giám đốc Leave a Nest tìm slide cũ",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Dot đã giúp George Yoshida (CIO của công ty Leave a Nest) phát hiện một trang trình bày (slide) bị lỗi thời trước buổi hội thảo.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Bài chưa nói rõ điểm khác biệt so với trước đây.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Bài chưa nói rõ ai có thể dùng, giá cả hay cách dùng ở đâu.",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "ok"
+    },
+    {
       "id": "cfba69041703",
       "url": "https://www.anthropic.com/news",
       "source": {
@@ -618,6 +654,510 @@
       },
       "access": "unknown",
       "summary_status": "fallback"
+    },
+    {
+      "id": "1892b127ca8e",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "source": {
+        "id": "huggingface",
+        "name": "Hugging Face"
+      },
+      "published_at": "2026-12-02T15:06:47Z",
+      "fetched_at": "2026-12-07T11:36:32Z",
+      "category": "research",
+      "tags": [
+        "eva-bench",
+        "multilingual",
+        "ai-evaluation"
+      ],
+      "title": {
+        "vi": "EVA-Bench mở rộng đánh giá đa ngôn ngữ cho AI",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Bài chưa nói rõ tính năng mới chi tiết.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Bài chưa nói rõ điểm khác biệt so với trước.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Bài chưa nói rõ ai có thể dùng và có mất phí hay không.",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "ok"
+    },
+    {
+      "id": "97eeb16efc6f",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-12-02T08:00:00Z",
+      "fetched_at": "2026-12-07T11:36:32Z",
+      "category": "policy",
+      "tags": [
+        "post-quantum-cryptography",
+        "nist",
+        "tech-giants"
+      ],
+      "title": {
+        "vi": "Các hãng công nghệ lớn ủng hộ chuẩn mã hóa chống lượng tử",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Nhiều công ty công nghệ lớn đồng loạt ủng hộ lời kêu gọi của Mỹ về việc sớm áp dụng các tiêu chuẩn mã hóa chống lượng tử của NIST.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Bài chưa nói rõ điểm thay đổi cụ thể so với trước đây.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Bài chưa nói rõ ai có thể dùng, chi phí hay địa điểm sử dụng.",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "ok"
+    },
+    {
+      "id": "a7ba952ed867",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-12-02T01:05:00Z",
+      "fetched_at": "2026-12-07T11:36:32Z",
+      "category": "product",
+      "tags": [
+        "openai",
+        "salesforce",
+        "chatgpt"
+      ],
+      "title": {
+        "vi": "OpenAI và Salesforce mở rộng hợp tác",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "OpenAI và Salesforce mở rộng hợp tác để đưa quy trình bán hàng, tiếp thị vào ChatGPT và dots thông qua plugin cập nhật.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Bài chưa nói rõ điểm khác biệt so với trước.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Bài chưa nói rõ ai có thể dùng, giá cả hay nơi dùng.",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "ok"
+    },
+    {
+      "id": "257bab04e1f6",
+      "url": "https://openai.com/business/customer-stories/godaddy",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-12-02T00:00:00Z",
+      "fetched_at": "2026-12-07T11:36:32Z",
+      "category": "product",
+      "tags": [
+        "openai",
+        "security",
+        "godaddy"
+      ],
+      "title": {
+        "vi": "GoDaddy dùng OpenAI Daybreak cho bảo mật",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "GoDaddy đang sử dụng công cụ OpenAI Daybreak để đẩy nhanh quá trình xem xét mã nguồn và phân loại lỗ hổng bảo mật.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Bài chưa nói rõ điểm khác biệt so với trước đây.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Bài chưa nói rõ ai có thể sử dụng, chi phí hay cách truy cập.",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "ok"
+    },
+    {
+      "id": "f9f78bf75028",
+      "url": "https://openai.com/business/customer-stories/momentic",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-12-02T00:00:00Z",
+      "fetched_at": "2026-12-07T11:36:32Z",
+      "category": "product",
+      "tags": [
+        "momentic",
+        "gpt-6-2",
+        "software-testing"
+      ],
+      "title": {
+        "vi": "Momentic dùng AI để tự động kiểm thử phần mềm",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Momentic dùng các mô hình GPT-6.2 Sol và GPT-6 Luna để tạo các bài kiểm thử phần mềm tự thích ứng khi sản phẩm thay đổi.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Bài chưa nói rõ điểm khác biệt so với trước đây.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Bài chưa nói rõ ai có thể dùng, có mất phí hay không và dùng ở đâu.",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "ok"
+    },
+    {
+      "id": "472e764eb88a",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-12-02T00:00:00Z",
+      "fetched_at": "2026-12-07T11:36:32Z",
+      "category": "product",
+      "tags": [
+        "chatgpt",
+        "openai",
+        "ai-assistant"
+      ],
+      "title": {
+        "vi": "Dots đã có sẵn cho ChatGPT Plus trên toàn cầu",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Tính năng Dots nay đã có cho ChatGPT Plus trên toàn cầu, giúp làm việc nhà, việc công sở và dùng các ứng dụng.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Bài chưa nói rõ điểm khác biệt so với trước đây.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Dành cho người dùng ChatGPT Plus trên toàn thế giới. Bài chưa nói rõ mức giá chi tiết.",
+          "en": ""
+        }
+      },
+      "access": "paid",
+      "summary_status": "ok"
+    },
+    {
+      "id": "d477ee79a8a9",
+      "url": "https://huggingface.co/blog/voice-code-bench",
+      "source": {
+        "id": "huggingface",
+        "name": "Hugging Face"
+      },
+      "published_at": "2026-12-02T00:00:00Z",
+      "fetched_at": "2026-12-07T11:36:32Z",
+      "category": "research",
+      "tags": [
+        "voice-code-bench",
+        "asr-leaderboard",
+        "hugging-face"
+      ],
+      "title": {
+        "vi": "Voice Code Bench tham gia Open ASR Leaderboard",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Bài chưa nói rõ điểm mới này là gì.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Bài chưa nói rõ điểm khác biệt so với trước.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Bài chưa nói rõ ai có thể dùng, giá cả hay nơi dùng.",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "ok"
+    },
+    {
+      "id": "276e5717eafe",
+      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "source": {
+        "id": "anthropic",
+        "name": "Anthropic"
+      },
+      "published_at": "2026-12-02T00:00:00Z",
+      "fetched_at": "2026-12-07T11:36:32Z",
+      "category": "policy",
+      "tags": [
+        "post-quantum-cryptography",
+        "anthropic",
+        "security"
+      ],
+      "title": {
+        "vi": "Tuyên bố chung về chuyển đổi sang mật mã hậu lượng tử",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Bài viết đưa ra một tuyên bố chung về việc chuyển đổi sang mật mã hậu lượng tử.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Bài chưa nói rõ điểm gì thay đổi so với trước đây.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Bài chưa nói rõ ai có thể sử dụng, có tính phí hay không và dùng ở đâu.",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "ok"
+    },
+    {
+      "id": "5568840391b0",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "source": {
+        "id": "deepmind",
+        "name": "Google DeepMind"
+      },
+      "published_at": "2026-12-01T17:01:46Z",
+      "fetched_at": "2026-12-07T11:36:32Z",
+      "category": "research",
+      "tags": [
+        "cellgemma",
+        "google-deepmind",
+        "cancer-research"
+      ],
+      "title": {
+        "vi": "CellGemma: Mô hình AI mới hỗ trợ nghiên cứu ung thư",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Bài chưa nói rõ tính năng cụ thể của CellGemma.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Bài chưa nói rõ điểm khác biệt so với trước.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Bài chưa nói rõ ai có thể dùng, giá cả hay nơi dùng.",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "ok"
+    },
+    {
+      "id": "64c64f6e043c",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "source": {
+        "id": "deepmind",
+        "name": "Google DeepMind"
+      },
+      "published_at": "2026-12-01T16:58:29Z",
+      "fetched_at": "2026-12-07T11:36:32Z",
+      "category": "product",
+      "tags": [
+        "google-antigravity",
+        "scientific-data",
+        "google-deepmind"
+      ],
+      "title": {
+        "vi": "Google Antigravity: Công cụ xử lý tài liệu khoa học mới",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Google DeepMind ra mắt tính năng tùy chỉnh tài liệu khoa học mới trong Google Antigravity giúp biến các bài báo thành tập dữ liệu.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Bài chưa nói rõ điểm khác biệt so với trước.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Bài chưa nói rõ ai có thể dùng, giá cả hay nơi sử dụng.",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "ok"
+    },
+    {
+      "id": "574d73863e27",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-12-01T16:30:00Z",
+      "fetched_at": "2026-12-07T11:36:32Z",
+      "category": "product",
+      "tags": [
+        "openai",
+        "aws",
+        "partnership"
+      ],
+      "title": {
+        "vi": "OpenAI và AWS hợp tác tăng cường bảo mật và AI",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "OpenAI và AWS mở rộng hợp tác để giúp doanh nghiệp mạnh hơn về an ninh mạng và đưa AI vào thực tế.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Bài chưa nói rõ điểm khác biệt so với trước đây.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Bài chưa nói rõ đối tượng sử dụng, chi phí hay nơi dùng.",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "ok"
+    },
+    {
+      "id": "9481c9bad7bc",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "source": {
+        "id": "huggingface",
+        "name": "Hugging Face"
+      },
+      "published_at": "2026-12-01T15:50:26Z",
+      "fetched_at": "2026-12-07T11:36:32Z",
+      "category": "research",
+      "tags": [
+        "engineering",
+        "configuration",
+        "ai"
+      ],
+      "title": {
+        "vi": "Bài học từ VAKRA và CUGA trong lập trình cấu hình",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Bài viết nói về cách áp dụng kỹ thuật thông qua cấu hình dựa trên kinh nghiệm từ VAKRA và CUGA.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Bài chưa nói rõ điểm thay đổi so với trước đây.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Bài chưa nói rõ ai có thể dùng, giá cả hay nơi dùng.",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "ok"
+    },
+    {
+      "id": "e093bb0035b6",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "source": {
+        "id": "huggingface",
+        "name": "Hugging Face"
+      },
+      "published_at": "2026-11-30T22:15:02Z",
+      "fetched_at": "2026-12-07T11:36:32Z",
+      "category": "open_source",
+      "tags": [
+        "hugging-face",
+        "open-source",
+        "ai-models"
+      ],
+      "title": {
+        "vi": "Tình hình mã nguồn mở trên Hugging Face mùa thu 2026",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Bài viết cung cấp thông tin cập nhật về tình hình mã nguồn mở (phần mềm và mô hình AI cho phép dùng chung) trên nền tảng Hugging Face vào mùa thu năm 2026.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Bài chưa nói rõ có gì thay đổi so với trước đây.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Bài chưa nói rõ ai có thể dùng, có phí hay không và dùng ở đâu.",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "ok"
+    },
+    {
+      "id": "8aca65860ea3",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "source": {
+        "id": "google-ai",
+        "name": "Google AI"
+      },
+      "published_at": "2026-11-30T17:00:00Z",
+      "fetched_at": "2026-12-07T11:36:32Z",
+      "category": "research",
+      "tags": [
+        "gemini",
+        "software-engineering",
+        "ai-agents"
+      ],
+      "title": {
+        "vi": "Agent tự động và Gemini 4 thay đổi kỹ thuật phần mềm",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Google giới thiệu cách agent tự động (chương trình tự chạy) và Gemini 4 đang thay đổi công việc lập trình.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Bài chưa nói rõ điểm khác biệt so với trước đây.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Bài chưa nói rõ ai được dùng, cách dùng hay có mất phí hay không.",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "ok"
     }
   ]
 }
