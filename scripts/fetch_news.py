@@ -1,4 +1,4 @@
-"""Fetch AI news, summarize new articles, and atomically publish the feed."""
+"""Fetch AI news, generate summaries, and atomically publish the feed."""
 
 import argparse
 import hashlib
@@ -6,6 +6,7 @@ import json
 import logging
 import os
 import sys
+import time
 from dataclasses import dataclass
 from datetime import UTC, datetime, timedelta
 from html.parser import HTMLParser
@@ -15,6 +16,7 @@ from urllib.parse import urljoin, urlsplit
 
 import feedparser
 import requests
+from trafilatura import extract
 
 from summarize import SUMMARY_POINTS, Summarizer, fallback_summary
 from validate_data import DataError, NEWS_PATH, read_json, validate_news
@@ -22,6 +24,8 @@ from validate_data import DataError, NEWS_PATH, read_json, validate_news
 
 SOURCES_PATH = Path(__file__).resolve().with_name("sources.json")
 USER_AGENT = "ai-news-hub-bot/1.0"
+ARTICLE_MAX_BYTES = 2 * 1024 * 1024
+ARTICLE_MIN_CHARS = 300
 MAX_ITEMS = 200
 LOG = logging.getLogger(__name__)
 
@@ -35,6 +39,42 @@ class Article:
     title: str
     excerpt: str
     content: str
+
+
+class ArticleReader:
+    def __init__(self):
+        self.next_download_at = 0.0
+
+    def read(self, article):
+        rss_text = max(article.content, article.excerpt, key=len)
+        delay = self.next_download_at - time.monotonic()
+        if delay > 0:
+            time.sleep(delay)
+
+        page = bytearray()
+        try:
+            with requests.get(
+                article.url, timeout=20, headers={"User-Agent": USER_AGENT}, stream=True,
+            ) as response:
+                response.raise_for_status()
+                for chunk in response.iter_content(chunk_size=64 * 1024):
+                    if len(page) + len(chunk) > ARTICLE_MAX_BYTES:
+                        return rss_text
+                    page.extend(chunk)
+        except requests.RequestException:
+            LOG.info("Could not download article %s; using feed text", article.id)
+            return rss_text
+        finally:
+            self.next_download_at = time.monotonic() + 1
+
+        try:
+            page_text = (extract(bytes(page), include_comments=False) or "").strip()
+        except Exception:
+            LOG.warning("Could not extract article %s; using feed text", article.id)
+            return rss_text
+        if len(page_text) < ARTICLE_MIN_CHARS:
+            return rss_text
+        return max(page_text, rss_text, key=len)
 
 
 class FeedText(HTMLParser):
@@ -183,27 +223,66 @@ def merge_items(existing, new, cutoff, now):
     return sorted(recent, key=lambda item: item["published_at"], reverse=True)[:MAX_ITEMS]
 
 
+def is_sample(item):
+    return item["title"]["vi"].startswith("[MẪU]")
+
+
+def retry_article(item, feed_article):
+    saved_excerpt = item["summary"]["what_new"]["vi"]
+    return Article(
+        id=item["id"],
+        url=item["url"],
+        source=item["source"],
+        published_at=item["published_at"],
+        title=feed_article.title if feed_article else item["title"]["vi"],
+        excerpt=(feed_article.excerpt if feed_article else "") or saved_excerpt,
+        content=feed_article.content if feed_article else saved_excerpt,
+    )
+
+
 def generate_news(existing, sources, limit, no_llm, now):
     generated_at = utc_string(now)
     cutoff = utc_string(now - timedelta(days=60))
+    existing_items = [item for item in existing["items"] if not is_sample(item)]
+    fallback_ids = {item["id"] for item in existing_items if item["summary_status"] == "fallback"}
     articles = collect_articles(sources, cutoff, generated_at)
-    new_articles = select_new(articles, existing["items"], limit, generated_at)
-    summarizer = Summarizer() if new_articles and not no_llm else None
+    new_articles = select_new(articles, existing_items, limit, generated_at)
+    summarizer = Summarizer() if not no_llm and limit and (new_articles or fallback_ids) else None
+    reader = ArticleReader()
 
     new_items = []
     for article in new_articles:
         if summarizer:
-            result = summarizer.summarize(article.title, article.source["name"], article.content, article.excerpt)
+            result = summarizer.summarize(article.title, article.source["name"], reader.read(article), article.excerpt)
         else:
             result = fallback_summary(article.title, article.excerpt)
         new_items.append(make_news_item(article, generated_at, result))
 
+    items = merge_items(existing_items, new_items, cutoff, generated_at)
+    remaining = limit - len(new_articles)
+    retried = recovered = 0
+    if summarizer and remaining and fallback_ids:
+        # If a feed repeats a URL, use the most recent entry for its text.
+        feed_by_url = {article.url: article for article in sorted(articles, key=lambda article: article.published_at)}
+        for index, item in enumerate(items):
+            if item["id"] not in fallback_ids:
+                continue
+            article = retry_article(item, feed_by_url.get(item["url"]))
+            result = summarizer.summarize(article.title, article.source["name"], reader.read(article), article.excerpt)
+            if result["summary_status"] == "ok":
+                items[index] = make_news_item(article, generated_at, result)
+                recovered += 1
+            retried += 1
+            if retried == remaining:
+                break
+
     fallback_count = sum(item["summary_status"] == "fallback" for item in new_items)
     LOG.info("Added %d new articles (%d fallback)", len(new_items), fallback_count)
+    LOG.info("Recovered %d of %d retried fallback articles", recovered, retried)
     return {
         "schema_version": existing["schema_version"],
         "generated_at": generated_at,
-        "items": merge_items(existing["items"], new_items, cutoff, generated_at),
+        "items": [item for item in items if not is_sample(item)],
     }
 
 
@@ -238,7 +317,7 @@ def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--dry-run", action="store_true", help="Print the JSON without writing it.")
     parser.add_argument("--no-llm", action="store_true", help="Use feed excerpts and skip all LLM calls.")
-    parser.add_argument("--limit", type=non_negative_integer, help="Lower the maximum number of new articles.")
+    parser.add_argument("--limit", type=non_negative_integer, help="Lower the combined limit for new articles and retries.")
     args = parser.parse_args(argv)
     try:
         limit = non_negative_integer(os.getenv("MAX_NEW_ITEMS", "15"))
