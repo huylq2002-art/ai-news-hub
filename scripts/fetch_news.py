@@ -18,15 +18,17 @@ import feedparser
 import requests
 from trafilatura import extract
 
-from summarize import SUMMARY_POINTS, Summarizer, fallback_summary
+from summarize import PROMPT_PATH, SUMMARY_POINTS, Summarizer, fallback_summary
 from validate_data import DataError, NEWS_PATH, read_json, validate_news
 
 
 SOURCES_PATH = Path(__file__).resolve().with_name("sources.json")
+PROMPT_VERSION_PATH = PROMPT_PATH.with_suffix(".version")
 USER_AGENT = "ai-news-hub-bot/1.0"
 ARTICLE_MAX_BYTES = 2 * 1024 * 1024
 ARTICLE_MIN_CHARS = 300
 MAX_ITEMS = 200
+DEFAULT_MAX_NEW_ITEMS = 40
 LOG = logging.getLogger(__name__)
 
 
@@ -202,8 +204,15 @@ def select_new(articles, existing, limit, now):
     return selected
 
 
-def make_news_item(article, fetched_at, result):
-    return {
+def read_prompt_version():
+    version = PROMPT_VERSION_PATH.read_text(encoding="utf-8").strip()
+    if not version.isascii() or not version.isdecimal():
+        raise DataError(f"{PROMPT_VERSION_PATH}: expected a non-negative integer")
+    return int(version)
+
+
+def make_news_item(article, fetched_at, result, prompt_version):
+    item = {
         "id": article.id,
         "url": article.url,
         "source": article.source,
@@ -216,6 +225,9 @@ def make_news_item(article, fetched_at, result):
         "access": result["access"],
         "summary_status": result["summary_status"],
     }
+    if item["summary_status"] == "ok":
+        item["prompt_version"] = str(prompt_version)
+    return item
 
 
 def merge_items(existing, new, cutoff, now):
@@ -228,7 +240,8 @@ def is_sample(item):
 
 
 def retry_article(item, feed_article):
-    saved_excerpt = item["summary"]["what_new"]["vi"]
+    # Only fallback text is an excerpt from the source article.
+    saved_excerpt = item["summary"]["what_new"]["vi"] if item["summary_status"] == "fallback" else ""
     return Article(
         id=item["id"],
         url=item["url"],
@@ -241,13 +254,19 @@ def retry_article(item, feed_article):
 
 
 def generate_news(existing, sources, limit, no_llm, now):
+    prompt_version = read_prompt_version()
     generated_at = utc_string(now)
     cutoff = utc_string(now - timedelta(days=60))
     existing_items = [item for item in existing["items"] if not is_sample(item)]
-    fallback_ids = {item["id"] for item in existing_items if item["summary_status"] == "fallback"}
+    retry_ids = {
+        item["id"] for item in existing_items
+        if item["summary_status"] == "fallback"
+        or "prompt_version" not in item
+        or int(item["prompt_version"]) < prompt_version
+    }
     articles = collect_articles(sources, cutoff, generated_at)
     new_articles = select_new(articles, existing_items, limit, generated_at)
-    summarizer = Summarizer() if not no_llm and limit and (new_articles or fallback_ids) else None
+    summarizer = Summarizer() if not no_llm and limit and (new_articles or retry_ids) else None
     reader = ArticleReader()
 
     new_items = []
@@ -256,29 +275,32 @@ def generate_news(existing, sources, limit, no_llm, now):
             result = summarizer.summarize(article.title, article.source["name"], reader.read(article), article.excerpt)
         else:
             result = fallback_summary(article.title, article.excerpt)
-        new_items.append(make_news_item(article, generated_at, result))
+        new_items.append(make_news_item(article, generated_at, result, prompt_version))
 
     items = merge_items(existing_items, new_items, cutoff, generated_at)
     remaining = limit - len(new_articles)
-    retried = recovered = 0
-    if summarizer and remaining and fallback_ids:
+    retried = updated = 0
+    if summarizer and remaining and retry_ids:
         # If a feed repeats a URL, use the most recent entry for its text.
         feed_by_url = {article.url: article for article in sorted(articles, key=lambda article: article.published_at)}
-        for index, item in enumerate(items):
-            if item["id"] not in fallback_ids:
-                continue
+        retry_indices = [index for index, item in enumerate(items) if item["id"] in retry_ids]
+        # The stable sort preserves newest-first order within each group.
+        retry_indices.sort(key=lambda index: items[index]["summary_status"] != "fallback")
+        for index in retry_indices[:remaining]:
+            item = items[index]
             article = retry_article(item, feed_by_url.get(item["url"]))
-            result = summarizer.summarize(article.title, article.source["name"], reader.read(article), article.excerpt)
-            if result["summary_status"] == "ok":
-                items[index] = make_news_item(article, generated_at, result)
-                recovered += 1
+            content = reader.read(article)
             retried += 1
-            if retried == remaining:
-                break
+            if not content and item["summary_status"] == "ok":
+                continue
+            result = summarizer.summarize(article.title, article.source["name"], content, article.excerpt)
+            if result["summary_status"] == "ok":
+                items[index] = make_news_item(article, generated_at, result, prompt_version)
+                updated += 1
 
     fallback_count = sum(item["summary_status"] == "fallback" for item in new_items)
     LOG.info("Added %d new articles (%d fallback)", len(new_items), fallback_count)
-    LOG.info("Recovered %d of %d retried fallback articles", recovered, retried)
+    LOG.info("Updated %d of %d retried articles", updated, retried)
     return {
         "schema_version": existing["schema_version"],
         "generated_at": generated_at,
@@ -320,7 +342,7 @@ def main(argv=None):
     parser.add_argument("--limit", type=non_negative_integer, help="Lower the combined limit for new articles and retries.")
     args = parser.parse_args(argv)
     try:
-        limit = non_negative_integer(os.getenv("MAX_NEW_ITEMS", "15"))
+        limit = non_negative_integer(os.getenv("MAX_NEW_ITEMS", str(DEFAULT_MAX_NEW_ITEMS)))
     except argparse.ArgumentTypeError as error:
         parser.error(f"MAX_NEW_ITEMS: {error}")
     if args.limit is not None:

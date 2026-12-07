@@ -68,6 +68,39 @@ def test_invalid_json_retried_once_and_prompt_keeps_json_braces(monkeypatch, clo
     assert prompt.endswith("x" * 6000 + "\n")
 
 
+@pytest.mark.parametrize("field", ["title_vi", *summarize.SUMMARY_POINTS])
+def test_english_fields_retry_once_then_fail(monkeypatch, clock, field):
+    english = {**VALID, field: "The new toolkit helps students compare AI responses."}
+    client = Mock()
+    create = client.chat.completions.create
+    create.return_value = completion(json.dumps(english))
+    monkeypatch.setattr(summarize, "OpenAI", Mock(return_value=client))
+    monkeypatch.setenv("LLM_API_KEY", "primary-key")
+
+    result = summarize.Summarizer().summarize("Original", "Publisher", "Article text", "Excerpt")
+
+    assert create.call_count == 2
+    assert clock.delays == [4]
+    assert result == summarize.fallback_summary("Original", "Excerpt")
+
+
+def test_accepts_vietnamese_after_english_retry(monkeypatch, clock):
+    english = {**VALID, "title_vi": "The new toolkit helps students compare AI responses."}
+    vietnamese = {**VALID, "title_vi": "Học sinh có thể dùng bộ công cụ OpenAI để so sánh câu trả lời"}
+    client = Mock()
+    create = client.chat.completions.create
+    create.side_effect = [completion(json.dumps(english)), completion(json.dumps(vietnamese))]
+    monkeypatch.setattr(summarize, "OpenAI", Mock(return_value=client))
+    monkeypatch.setenv("LLM_API_KEY", "primary-key")
+
+    result = summarize.Summarizer().summarize("Original", "Publisher", "Article text", "Excerpt")
+
+    assert result["summary_status"] == "ok"
+    assert result["title_vi"] == vietnamese["title_vi"]
+    assert create.call_count == 2
+    assert clock.delays == [4]
+
+
 def test_transient_errors_retry_then_produce_fallback(monkeypatch, clock, caplog):
     create = Mock(side_effect=[status_error(429), status_error(500), status_error(503), status_error(503)])
     client = SimpleNamespace(chat=SimpleNamespace(completions=SimpleNamespace(create=create)))
