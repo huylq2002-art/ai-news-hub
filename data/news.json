@@ -1,7 +1,261 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-08T08:01:54Z",
+  "generated_at": "2026-12-09T07:30:43Z",
   "items": [
+    {
+      "id": "7f54199f24ce",
+      "url": "https://huggingface.co/blog/allenai/specter3",
+      "source": {
+        "id": "huggingface",
+        "name": "Hugging Face"
+      },
+      "published_at": "2026-12-08T20:06:21Z",
+      "fetched_at": "2026-12-09T07:30:43Z",
+      "category": "model_release",
+      "tags": [
+        "embedding-models",
+        "scientific-search",
+        "patent-retrieval"
+      ],
+      "title": {
+        "vi": "Ra mắt SPECTER3: Mô hình tìm kiếm tài liệu khoa học và bằng sáng chế",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Hugging Face giới thiệu SPECTER3, bộ mô hình tạo vectơ nhúng (chuyển chữ thành số để máy tính so sánh) chuyên cho tài liệu khoa học và bằng sáng chế.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "SPECTER3 đọc được toàn bộ bài báo dài tới 32.000 từ (thay vì 512 từ), dùng hướng dẫn theo nhiệm vụ và xử lý được cả bằng sáng chế.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Dành cho nhà nghiên cứu và lập trình viên xây dựng công cụ tìm kiếm khoa học; bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "32a73805d662",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-12-08T18:00:00Z",
+      "fetched_at": "2026-12-09T07:30:43Z",
+      "category": "research",
+      "tags": [
+        "cybersecurity",
+        "codex",
+        "daybreak"
+      ],
+      "title": {
+        "vi": "OpenAI dùng AI để phát hiện và xử lý lỗi bảo mật phần mềm",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "OpenAI cho biết họ dùng mô hình Daybreak và công cụ Codex để giúp các nhà nghiên cứu tìm và phân tích lỗ hổng phần mềm nghiêm trọng.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "AI giúp làm thay các việc tốn sức như cài đặt nhiều bản phần mềm để so sánh và kiểm tra mức độ rủi ro trước khi có bản vá.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "OpenAI đã mở rộng quyền dùng Daybreak cho các nhà nghiên cứu và tổ chức bảo mật uy tín; bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "partial",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "6beea8712156",
+      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "source": {
+        "id": "google-ai",
+        "name": "Google AI"
+      },
+      "published_at": "2026-12-08T17:00:00Z",
+      "fetched_at": "2026-12-09T07:30:43Z",
+      "category": "model_release",
+      "tags": [
+        "google-search",
+        "image-model",
+        "nano-banana-3"
+      ],
+      "title": {
+        "vi": "Google Search ra mắt mô hình tạo ảnh Nano Banana 3",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Google ra mắt Nano Banana 3, mô hình tạo và chỉnh sửa ảnh tiên tiến nhất của họ, được tích hợp trực tiếp vào Google Search trên toàn cầu.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Mô hình này giúp người dùng chỉnh sửa ảnh chính xác hơn, giữ nguyên nhân vật tốt hơn, hiểu biết thực tế và hỗ trợ nền trong suốt trong Search.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Mọi người có thể dùng ngay trong Google Search, AI Mode hoặc Google Lens; bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "free",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "2539737451c2",
+      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+      "source": {
+        "id": "google-ai",
+        "name": "Google AI"
+      },
+      "published_at": "2026-12-08T17:00:00Z",
+      "fetched_at": "2026-12-09T07:30:43Z",
+      "category": "product",
+      "tags": [
+        "google-analytics",
+        "gemini",
+        "analytics-tool"
+      ],
+      "title": {
+        "vi": "Tính năng Ask Advisor mới trong Google Analytics",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Google ra mắt Ask Advisor trong Google Analytics, một trợ lý trò chuyện dùng công nghệ Gemini để phân tích dữ liệu hiệu quả.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Giúp người dùng trò chuyện để xem doanh thu, chẩn đoán nguyên nhân biến động và tìm hiểu cách tạo nhóm người dùng dễ dàng hơn.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Tính năng này đang ở dạng thử nghiệm (beta) cho các trang web dùng tiếng Anh; bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "00e8920eed20",
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "source": {
+        "id": "deepmind",
+        "name": "Google DeepMind"
+      },
+      "published_at": "2026-12-08T14:20:38Z",
+      "fetched_at": "2026-12-09T07:30:43Z",
+      "category": "other",
+      "tags": [],
+      "title": {
+        "vi": "Nano Banana 3 brings precise creative control to your images",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "fallback"
+    },
+    {
+      "id": "cc87b25e8611",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-12-08T08:00:00Z",
+      "fetched_at": "2026-12-09T07:30:43Z",
+      "category": "product",
+      "tags": [
+        "perplexity",
+        "gpt-6",
+        "codex"
+      ],
+      "title": {
+        "vi": "Perplexity dùng AI của OpenAI để nâng cấp tính năng tìm kiếm",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Perplexity sử dụng các mô hình GPT-6 Astra, GPT-6 Sol, Codex và nền tảng bảo mật Daybreak để phát triển và vận hành công cụ tìm kiếm AI.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Giúp người dùng tự động hóa các việc phức tạp kéo dài nhiều ngày, đồng thời hỗ trợ kỹ sư lập trình và kiểm tra bảo mật từ xa.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Dành cho người dùng và kỹ sư của Perplexity; bài chưa nói giá và cách dùng cụ thể cho sinh viên.",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "9d8294588bf0",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-12-08T05:00:00Z",
+      "fetched_at": "2026-12-09T07:30:43Z",
+      "category": "product",
+      "tags": [
+        "openai",
+        "millennium",
+        "finance"
+      ],
+      "title": {
+        "vi": "Millennium hợp tác sâu hơn với OpenAI để dùng AI",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Công ty đầu tư Millennium ký thỏa thuận nhiều năm với OpenAI để mở rộng quyền dùng ChatGPT, Codex và chuyên gia.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Giúp các đội ngũ đầu tư, công nghệ và vận hành của hãng áp dụng AI vào nghiên cứu, phân tích và các công việc phức tạp.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Dành cho nhân viên của công ty Millennium và các tổ chức tài chính lớn, bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
     {
       "id": "58b934a41ffd",
       "url": "https://huggingface.co/blog/ssh-post-quantum",
@@ -121,29 +375,34 @@
         "name": "OpenAI"
       },
       "published_at": "2026-12-05T09:00:00Z",
-      "fetched_at": "2026-12-07T04:02:04Z",
-      "category": "other",
-      "tags": [],
+      "fetched_at": "2026-12-09T07:30:43Z",
+      "category": "research",
+      "tags": [
+        "cryptography",
+        "openai",
+        "anthropic"
+      ],
       "title": {
-        "vi": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+        "vi": "OpenAI và Anthropic phát hiện điểm yếu mã hóa internet",
         "en": ""
       },
       "summary": {
         "what_new": {
-          "vi": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+          "vi": "OpenAI và Anthropic phát hiện điểm yếu trong toán học của mã hóa internet khi thử nghiệm các mô hình AI chưa phát hành.",
           "en": ""
         },
         "what_changed": {
-          "vi": "",
+          "vi": "Giúp các công ty đẩy nhanh việc chuyển đổi hệ thống sang mã hóa hậu lượng tử (tiêu chuẩn mới) sang nửa đầu năm 2027.",
           "en": ""
         },
         "who_can_use": {
-          "vi": "",
+          "vi": "Dành cho cơ quan chính phủ Mỹ và hai công ty này; thông tin chi tiết bị hạn chế và bài chưa nói giá.",
           "en": ""
         }
       },
-      "access": "unknown",
-      "summary_status": "fallback"
+      "access": "none",
+      "summary_status": "ok",
+      "prompt_version": "2"
     },
     {
       "id": "e60e38ec0b08",
@@ -153,29 +412,34 @@
         "name": "Anthropic"
       },
       "published_at": "2026-12-05T00:00:00Z",
-      "fetched_at": "2026-12-07T04:02:04Z",
-      "category": "other",
-      "tags": [],
+      "fetched_at": "2026-12-09T07:30:43Z",
+      "category": "research",
+      "tags": [
+        "cryptography",
+        "anthropic",
+        "openai"
+      ],
       "title": {
-        "vi": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+        "vi": "Anthropic và OpenAI phát hiện điểm yếu mã hóa internet",
         "en": ""
       },
       "summary": {
         "what_new": {
-          "vi": "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US gove",
+          "vi": "Anthropic và OpenAI công bố việc họ phát hiện ra các điểm yếu toán học trong hệ thống mã hóa bảo vệ internet khi thử nghiệm các mô hình AI chưa phát hành.",
           "en": ""
         },
         "what_changed": {
-          "vi": "",
+          "vi": "Giúp các nhà phát triển và cơ quan chính phủ hiểu rõ vấn đề để thúc đẩy quá trình chuyển đổi sang các tiêu chuẩn mã hóa hậu lượng tử an toàn hơn trước năm 2027.",
           "en": ""
         },
         "who_can_use": {
-          "vi": "",
+          "vi": "Thông tin này chỉ được báo cáo cho chính phủ Mỹ và hai công ty đã hạn chế quyền truy cập phát hiện để tránh rủi ro, bài chưa nói giá.",
           "en": ""
         }
       },
-      "access": "unknown",
-      "summary_status": "fallback"
+      "access": "none",
+      "summary_status": "ok",
+      "prompt_version": "2"
     },
     {
       "id": "9d2088865661",
@@ -185,29 +449,34 @@
         "name": "OpenAI"
       },
       "published_at": "2026-12-04T16:00:00Z",
-      "fetched_at": "2026-12-07T04:02:04Z",
-      "category": "other",
-      "tags": [],
+      "fetched_at": "2026-12-09T07:30:43Z",
+      "category": "product",
+      "tags": [
+        "openai",
+        "government",
+        "california"
+      ],
       "title": {
-        "vi": "Expanding AI access for California’s public servants",
+        "vi": "Mở rộng quyền dùng AI của OpenAI cho nhân viên công vụ California",
         "en": ""
       },
       "summary": {
         "what_new": {
-          "vi": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+          "vi": "OpenAI hợp tác với bang California cung cấp công cụ AI cho nhân viên chính quyền bang và địa phương qua thỏa thuận mới.",
           "en": ""
         },
         "what_changed": {
-          "vi": "",
+          "vi": "Giúp nhân viên giảm việc hành chính, xử lý tài liệu phức tạp, quản lý ngân sách và phục vụ người dân nhanh hơn trước.",
           "en": ""
         },
         "who_can_use": {
-          "vi": "",
+          "vi": "Dành cho nhân viên cơ quan nhà nước và địa phương tại California; bài chưa nói giá cụ thể.",
           "en": ""
         }
       },
       "access": "unknown",
-      "summary_status": "fallback"
+      "summary_status": "ok",
+      "prompt_version": "2"
     },
     {
       "id": "294380d1fa5d",
@@ -217,29 +486,34 @@
         "name": "Hugging Face"
       },
       "published_at": "2026-12-04T15:30:06Z",
-      "fetched_at": "2026-12-07T04:02:04Z",
-      "category": "other",
-      "tags": [],
+      "fetched_at": "2026-12-09T07:30:43Z",
+      "category": "model_release",
+      "tags": [
+        "physical-ai",
+        "robotics",
+        "hugging-face"
+      ],
       "title": {
-        "vi": "Ash: a leading Physical AI model built for the edge",
+        "vi": "Hugging Face giới thiệu Ash: Mô hình robot nhỏ gọn hơn",
         "en": ""
       },
       "summary": {
         "what_new": {
-          "vi": "",
+          "vi": "Hugging Face ra mắt Ash, dòng mô hình AI điều khiển robot (VLA) gồm hai phiên bản Ash-Droid và Ash-Libero được nén từ mô hình π0.5.",
           "en": ""
         },
         "what_changed": {
-          "vi": "",
+          "vi": "Ash nhỏ hơn bản gốc khoảng 60%, chạy nhanh hơn và dùng ít bộ nhớ hơn, giúp nó chạy trực tiếp trên máy tính nhỏ gắn sẵn trên robot thay vì cần máy chủ đám mây.",
           "en": ""
         },
         "who_can_use": {
-          "vi": "",
+          "vi": "Bài chưa nói giá, người dùng có thể tìm hiểu thông tin chi tiết trên Hugging Face.",
           "en": ""
         }
       },
       "access": "unknown",
-      "summary_status": "fallback"
+      "summary_status": "ok",
+      "prompt_version": "2"
     },
     {
       "id": "6c7d117aaa8b",
@@ -249,29 +523,34 @@
         "name": "OpenAI"
       },
       "published_at": "2026-12-04T00:00:00Z",
-      "fetched_at": "2026-12-07T04:02:04Z",
-      "category": "other",
-      "tags": [],
+      "fetched_at": "2026-12-09T07:30:43Z",
+      "category": "product",
+      "tags": [
+        "codex",
+        "ai-agents",
+        "productivity"
+      ],
       "title": {
-        "vi": "Sierra completes 3 months of work in 2 days with Codex",
+        "vi": "Sierra dùng Codex hoàn thành 3 tháng việc trong 2 ngày",
         "en": ""
       },
       "summary": {
         "what_new": {
-          "vi": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+          "vi": "Công ty Sierra đã dùng Codex để xây dựng nền tảng trí tuệ nhân tạo (AI) nội bộ tên là Pinecone, giúp nhân viên làm việc hiệu quả hơn.",
           "en": ""
         },
         "what_changed": {
-          "vi": "",
+          "vi": "Thay vì mất 3 tháng, công ty chỉ tốn 2 ngày để làm hệ thống phân quyền, đồng thời tạo ra hàng trăm yêu cầu chỉnh sửa mã nguồn và 50.000 dòng lệnh.",
           "en": ""
         },
         "who_can_use": {
-          "vi": "",
+          "vi": "Công cụ này dành cho nội bộ Sierra; bài chưa nói giá, chưa rõ học sinh hay người ngoài có dùng được không.",
           "en": ""
         }
       },
       "access": "unknown",
-      "summary_status": "fallback"
+      "summary_status": "ok",
+      "prompt_version": "2"
     },
     {
       "id": "dbb2285f26a4",
@@ -281,29 +560,34 @@
         "name": "Hugging Face"
       },
       "published_at": "2026-12-04T00:00:00Z",
-      "fetched_at": "2026-12-07T04:02:04Z",
-      "category": "other",
-      "tags": [],
+      "fetched_at": "2026-12-09T07:30:43Z",
+      "category": "model_release",
+      "tags": [
+        "qwen4",
+        "multimodal",
+        "open-source"
+      ],
       "title": {
-        "vi": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+        "vi": "Ra mắt mô hình thông minh Qwen4-35B-A3B trên Hugging Face",
         "en": ""
       },
       "summary": {
         "what_new": {
-          "vi": "",
+          "vi": "Nhóm Alibaba Qwen vừa phát hành mô hình Qwen4-35B-A3B hỗ trợ văn bản, hình ảnh và video với cửa sổ ngữ cảnh 1 triệu token.",
           "en": ""
         },
         "what_changed": {
-          "vi": "",
+          "vi": "Mô hình kết hợp kiến trúc hỗn hợp chuyên gia (MoE) với khoảng 3,8 tỷ tham số hoạt động và bảng nhúng PLE, giúp xử lý hiệu quả hơn.",
           "en": ""
         },
         "who_can_use": {
-          "vi": "",
+          "vi": "Mô hình được cấp phép theo Apache-2.0 và có sẵn trên Hugging Face để người dùng và sinh viên tải về chạy hoặc tinh chỉnh; bài chưa nói giá.",
           "en": ""
         }
       },
-      "access": "unknown",
-      "summary_status": "fallback"
+      "access": "free",
+      "summary_status": "ok",
+      "prompt_version": "2"
     },
     {
       "id": "cc1f9018dde7",
@@ -313,29 +597,34 @@
         "name": "Google AI"
       },
       "published_at": "2026-12-03T18:00:00Z",
-      "fetched_at": "2026-12-07T04:02:04Z",
-      "category": "other",
-      "tags": [],
+      "fetched_at": "2026-12-09T07:30:43Z",
+      "category": "product",
+      "tags": [
+        "gemini-api",
+        "interactions-api",
+        "ai-agents"
+      ],
       "title": {
-        "vi": "Introducing mid-conversation instructions in the Gemini API",
+        "vi": "Cập nhật lệnh và công cụ giữa cuộc trò chuyện trên Gemini API",
         "en": ""
       },
       "summary": {
         "what_new": {
-          "vi": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+          "vi": "Google ra mắt tính năng Interactions API trong Gemini API, cho phép đổi hướng dẫn hệ thống và công cụ giữa chừng phiên chat.",
           "en": ""
         },
         "what_changed": {
-          "vi": "",
+          "vi": "Thay vì phải viết lại toàn bộ lệnh làm mất bộ nhớ đệm và tốn kém, hệ thống mới giúp giữ nguyên lịch sử cũ và tiết kiệm chi phí.",
           "en": ""
         },
         "who_can_use": {
-          "vi": "",
+          "vi": "Dành cho lập trình viên sử dụng Gemini API để xây dựng trợ lý AI dài hạn. Bài chưa nói giá.",
           "en": ""
         }
       },
       "access": "unknown",
-      "summary_status": "fallback"
+      "summary_status": "ok",
+      "prompt_version": "2"
     },
     {
       "id": "37e2b0d2c2bf",
@@ -345,29 +634,34 @@
         "name": "Google AI"
       },
       "published_at": "2026-12-03T17:00:00Z",
-      "fetched_at": "2026-12-07T04:02:04Z",
-      "category": "other",
-      "tags": [],
+      "fetched_at": "2026-12-09T07:30:43Z",
+      "category": "model_release",
+      "tags": [
+        "gemini-4",
+        "genie-4",
+        "google-ai"
+      ],
       "title": {
-        "vi": "The latest AI news we announced in November 2026",
+        "vi": "Google ra mắt loạt mô hình Gemini 4 và nhiều tính năng AI mới",
         "en": ""
       },
       "summary": {
         "what_new": {
-          "vi": "Here are Google’s latest AI updates from November 2026",
+          "vi": "Google ra mắt dòng mô hình Gemini 4 gồm Neon, Carbon, Hydrogen, cùng Genie 4 tạo thế giới thực tế ảo và Gemini Omni 1.2 Flash làm video.",
           "en": ""
         },
         "what_changed": {
-          "vi": "",
+          "vi": "Các mô hình mới giúp xử lý dữ liệu dài, lập trình nhanh, tạo video 15 giây và tương tác mượt mà hơn trong Search, Maps và các thiết bị.",
           "en": ""
         },
         "who_can_use": {
-          "vi": "",
+          "vi": "Sinh viên có thể dùng các bản miễn phí như Gemini Omni 1.2 Flash trong Google Vids; các bản cao cấp yêu cầu trả phí, bài chưa nói giá.",
           "en": ""
         }
       },
-      "access": "unknown",
-      "summary_status": "fallback"
+      "access": "partial",
+      "summary_status": "ok",
+      "prompt_version": "2"
     },
     {
       "id": "c794660dc50f",
@@ -377,29 +671,34 @@
         "name": "Hugging Face"
       },
       "published_at": "2026-12-03T15:55:32Z",
-      "fetched_at": "2026-12-07T04:02:04Z",
-      "category": "other",
-      "tags": [],
+      "fetched_at": "2026-12-09T07:30:43Z",
+      "category": "open_source",
+      "tags": [
+        "molmo-3",
+        "vision-language",
+        "3d-grounding"
+      ],
       "title": {
-        "vi": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+        "vi": "Molmo 3: Mô hình thị giác-ngôn ngữ hiểu không gian 3D",
         "en": ""
       },
       "summary": {
         "what_new": {
-          "vi": "",
+          "vi": "Hugging Face giới thiệu Molmo 3, dòng mô hình thị giác-ngôn ngữ mã nguồn mở có khả năng hiểu không gian 3D, hình học cảnh vật và định vị đối tượng.",
           "en": ""
         },
         "what_changed": {
-          "vi": "",
+          "vi": "Molmo 3 vượt qua các mô hình khác về dự đoán độ sâu và định hướng bề mặt, giúp hiểu rõ khoảng cách và vị trí trong không gian thay vì chỉ mô tả ảnh.",
           "en": ""
         },
         "who_can_use": {
-          "vi": "",
+          "vi": "Các nhà nghiên cứu có thể dùng mô hình Molmo 3 4B và 8B cùng dữ liệu và mã nguồn huấn luyện được phát hành; bài chưa nói giá.",
           "en": ""
         }
       },
-      "access": "unknown",
-      "summary_status": "fallback"
+      "access": "free",
+      "summary_status": "ok",
+      "prompt_version": "2"
     },
     {
       "id": "cf4c73d79350",
@@ -409,29 +708,34 @@
         "name": "OpenAI"
       },
       "published_at": "2026-12-03T14:00:00Z",
-      "fetched_at": "2026-12-07T04:02:04Z",
-      "category": "other",
-      "tags": [],
+      "fetched_at": "2026-12-09T07:30:43Z",
+      "category": "open_source",
+      "tags": [
+        "security",
+        "open-source",
+        "workflow"
+      ],
       "title": {
-        "vi": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+        "vi": "Intuit và OpenAI ra mắt NightFalcon giúp bảo mật quy trình làm việc",
         "en": ""
       },
       "summary": {
         "what_new": {
-          "vi": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+          "vi": "Intuit và OpenAI đã cùng phát triển NightFalcon, một hệ thống đánh giá bảo mật dùng AI để tự động điều tra và hướng dẫn khắc phục lỗ hổng.",
           "en": ""
         },
         "what_changed": {
-          "vi": "",
+          "vi": "Hệ thống giúp kỹ sư tự động kết nối các lỗ hổng trên nhiều dịch vụ với tác động kinh doanh thực tế, thay vì phải kiểm tra thủ công tốn thời gian.",
           "en": ""
         },
         "who_can_use": {
-          "vi": "",
+          "vi": "Dành cho các nhóm bảo mật và lập trình viên. Dự án đã được mở nguồn mở (mã nguồn mở để cộng đồng dùng miễn phí), bài chưa nói giá.",
           "en": ""
         }
       },
-      "access": "unknown",
-      "summary_status": "fallback"
+      "access": "free",
+      "summary_status": "ok",
+      "prompt_version": "2"
     },
     {
       "id": "7269235ed2cd",
@@ -441,29 +745,34 @@
         "name": "Google AI"
       },
       "published_at": "2026-12-03T14:00:00Z",
-      "fetched_at": "2026-12-07T04:02:04Z",
-      "category": "other",
-      "tags": [],
+      "fetched_at": "2026-12-09T07:30:43Z",
+      "category": "product",
+      "tags": [
+        "gemini",
+        "holiday-trends",
+        "ai-prompts"
+      ],
       "title": {
-        "vi": "3 Gemini holiday trends — and prompts to try",
+        "vi": "Google công bố 3 xu hướng người dùng nhờ Gemini hỗ trợ dịp lễ",
         "en": ""
       },
       "summary": {
         "what_new": {
-          "vi": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
+          "vi": "Bài viết công bố dữ liệu về ba chủ đề mọi người hay nhờ ứng dụng Gemini hỗ trợ dịp lễ gồm tìm quà tặng, lập kế hoạch du lịch và đổi nguyên liệu nấu ăn.",
           "en": ""
         },
         "what_changed": {
-          "vi": "",
+          "vi": "Giúp bạn dễ dàng chuẩn bị quà tặng theo ngân sách, lên lịch trình chuyến đi chi tiết và tìm nguyên liệu thay thế nhanh khi đang nấu ăn.",
           "en": ""
         },
         "who_can_use": {
-          "vi": "",
+          "vi": "Sinh viên và mọi người có thể dùng trực tiếp qua ứng dụng Gemini, bài chưa nói giá.",
           "en": ""
         }
       },
-      "access": "unknown",
-      "summary_status": "fallback"
+      "access": "free",
+      "summary_status": "ok",
+      "prompt_version": "2"
     },
     {
       "id": "ec02305e0a9f",
@@ -473,29 +782,34 @@
         "name": "OpenAI"
       },
       "published_at": "2026-12-03T12:00:00Z",
-      "fetched_at": "2026-12-07T04:02:04Z",
-      "category": "other",
-      "tags": [],
+      "fetched_at": "2026-12-09T07:30:43Z",
+      "category": "research",
+      "tags": [
+        "alignment",
+        "safety",
+        "evaluation"
+      ],
       "title": {
-        "vi": "How we measure alignment",
+        "vi": "OpenAI chia sẻ 3 phương pháp đo lường sự an toàn của AI",
         "en": ""
       },
       "summary": {
         "what_new": {
-          "vi": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+          "vi": "OpenAI nêu ba cách đo lường độ an toàn (alignment): dùng bài kiểm tra cố định, quan sát thực tế và dùng AI đóng vai trò đối thủ để tìm lỗi.",
           "en": ""
         },
         "what_changed": {
-          "vi": "",
+          "vi": "Giúp đo lường cách AI hành xử trong nhiều tình huống khác nhau và kiểm tra xem chúng có tuân thủ đúng nguyên tắc hay không.",
           "en": ""
         },
         "who_can_use": {
-          "vi": "",
+          "vi": "Bài viết mang tính chất nghiên cứu phương pháp kỹ thuật của OpenAI, bài chưa nói giá và chưa nói rõ ai được dùng.",
           "en": ""
         }
       },
-      "access": "unknown",
-      "summary_status": "fallback"
+      "access": "none",
+      "summary_status": "ok",
+      "prompt_version": "2"
     },
     {
       "id": "66a22631f353",
@@ -505,29 +819,34 @@
         "name": "OpenAI"
       },
       "published_at": "2026-12-03T08:00:00Z",
-      "fetched_at": "2026-12-07T04:02:04Z",
-      "category": "other",
-      "tags": [],
+      "fetched_at": "2026-12-09T07:30:43Z",
+      "category": "product",
+      "tags": [
+        "chatgpt-enterprise",
+        "legal",
+        "ai-adoption"
+      ],
       "title": {
-        "vi": "Pillsbury is rethinking access to its collective legal knowledge",
+        "vi": "Công ty luật Pillsbury ứng dụng ChatGPT Enterprise",
         "en": ""
       },
       "summary": {
         "what_new": {
-          "vi": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+          "vi": "Hãng luật Pillsbury dùng ChatGPT Enterprise giúp luật sư tra cứu và so sánh các điều khoản trong hợp đồng cũ.",
           "en": ""
         },
         "what_changed": {
-          "vi": "",
+          "vi": "Giúp luật sư khai thác kho kiến thức tích lũy của hãng nhanh hơn để hỗ trợ tư duy ra quyết định cho khách hàng.",
           "en": ""
         },
         "who_can_use": {
-          "vi": "",
+          "vi": "Dành cho nhân sự nội bộ hãng luật Pillsbury sử dụng công cụ doanh nghiệp, bài chưa nói giá.",
           "en": ""
         }
       },
       "access": "unknown",
-      "summary_status": "fallback"
+      "summary_status": "ok",
+      "prompt_version": "2"
     },
     {
       "id": "89c5d2b005a4",
@@ -537,29 +856,34 @@
         "name": "Hugging Face"
       },
       "published_at": "2026-12-03T05:01:31Z",
-      "fetched_at": "2026-12-07T04:02:04Z",
-      "category": "other",
-      "tags": [],
+      "fetched_at": "2026-12-09T07:30:43Z",
+      "category": "open_source",
+      "tags": [
+        "vision-language-models",
+        "on-device-ai",
+        "open-source"
+      ],
       "title": {
-        "vi": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+        "vi": "Tether AI Research ra mắt dòng mô hình VisionPsy2 nhẹ cho thiết bị",
         "en": ""
       },
       "summary": {
         "what_new": {
-          "vi": "",
+          "vi": "Tether AI Research công bố hai mô hình đa phương thức nhẹ chạy trên thiết bị là VisionPsy2-850M và VisionPsy2-490M. Cả hai đều hỗ trợ xử lý nhiều ảnh và trò chuyện nhiều lượt.",
           "en": ""
         },
         "what_changed": {
-          "vi": "",
+          "vi": "Giúp chạy trí tuệ nhân tạo thị giác trực tiếp trên điện thoại mà không cần gửi ảnh lên đám mây, đồng thời tiết kiệm pin, giảm độ trễ và bảo mật dữ liệu.",
           "en": ""
         },
         "who_can_use": {
-          "vi": "",
+          "vi": "Mô hình được mở mã nguồn dưới giấy phép Apache 2.0 cho nghiên cứu và giáo dục trên Hugging Face. Người dùng có thể chạy trên điện thoại hoặc máy chủ bằng Transformers, vLLM và llama.cpp.",
           "en": ""
         }
       },
-      "access": "unknown",
-      "summary_status": "fallback"
+      "access": "free",
+      "summary_status": "ok",
+      "prompt_version": "2"
     },
     {
       "id": "f2921a416040",
@@ -569,29 +893,34 @@
         "name": "OpenAI"
       },
       "published_at": "2026-12-02T20:00:00Z",
-      "fetched_at": "2026-12-07T04:02:04Z",
-      "category": "other",
-      "tags": [],
+      "fetched_at": "2026-12-09T07:30:43Z",
+      "category": "research",
+      "tags": [
+        "openai",
+        "reasoning-models",
+        "business-ai"
+      ],
       "title": {
-        "vi": "The demand for frontier intelligence",
+        "vi": "Nhu cầu sử dụng mô hình AI suy luận thông minh tăng cao ở doanh nghiệp",
         "en": ""
       },
       "summary": {
         "what_new": {
-          "vi": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+          "vi": "Báo cáo mới từ OpenAI Economic Research phân tích cách doanh nghiệp dùng các mô hình AI suy luận tiên tiến từ tháng 4 đến tháng 11.",
           "en": ""
         },
         "what_changed": {
-          "vi": "",
+          "vi": "Số lượng yêu cầu gửi đến mô hình suy luận lớn của người dùng doanh nghiệp đã tăng gấp 3,5 lần, cao hơn mức tăng 1,4 lần của tổng số yêu cầu chung.",
           "en": ""
         },
         "who_can_use": {
-          "vi": "",
+          "vi": "Dành cho các tổ chức và doanh nghiệp; bài chưa nói giá, bài chưa nói rõ nền tảng cụ thể để thử nghiệm.",
           "en": ""
         }
       },
       "access": "unknown",
-      "summary_status": "fallback"
+      "summary_status": "ok",
+      "prompt_version": "2"
     },
     {
       "id": "94e1925493f4",
@@ -4626,29 +4955,34 @@
         "name": "Google AI"
       },
       "published_at": "2026-11-10T19:00:00Z",
-      "fetched_at": "2026-12-07T14:15:09Z",
-      "category": "other",
-      "tags": [],
+      "fetched_at": "2026-12-09T07:30:43Z",
+      "category": "product",
+      "tags": [
+        "gemini-intelligence",
+        "android",
+        "google"
+      ],
       "title": {
-        "vi": "Gemini Intelligence: New features, on more devices",
+        "vi": "Google cập nhật Gemini Intelligence với nhiều tính năng mới",
         "en": ""
       },
       "summary": {
         "what_new": {
-          "vi": "Gemini Intelligence is rolling out to more devices. See how expanded capabilities across these devices help you do more.",
+          "vi": "Google mang Gemini Intelligence lên nhiều thiết bị Android hơn như Pixel 10 và motorola signature 27, kèm theo tính năng tạo widget (tiện ích màn hình) bằng cách gõ chữ.",
           "en": ""
         },
         "what_changed": {
-          "vi": "",
+          "vi": "Giúp người dùng tự động hóa việc vặt, tạo widget theo ý thích mà không cần biết lập trình, và nhận hỗ trợ kỹ thuật trực tiếp ngay trên điện thoại.",
           "en": ""
         },
         "who_can_use": {
-          "vi": "",
+          "vi": "Dành cho người dùng các dòng máy Android tương thích; bài chưa nói giá.",
           "en": ""
         }
       },
       "access": "unknown",
-      "summary_status": "fallback"
+      "summary_status": "ok",
+      "prompt_version": "2"
     },
     {
       "id": "0b2e1c02de47",
@@ -4658,29 +4992,34 @@
         "name": "Google DeepMind"
       },
       "published_at": "2026-11-10T16:03:47Z",
-      "fetched_at": "2026-12-07T14:15:09Z",
-      "category": "other",
-      "tags": [],
+      "fetched_at": "2026-12-09T07:30:43Z",
+      "category": "model_release",
+      "tags": [
+        "gemini-4-carbon",
+        "google-deepmind",
+        "ai-model"
+      ],
       "title": {
-        "vi": "Gemini 4 Carbon is now available",
+        "vi": "Google ra mắt Gemini 4 Carbon cho lập trình và khoa học",
         "en": ""
       },
       "summary": {
         "what_new": {
-          "vi": "",
+          "vi": "Google ra mắt mô hình Gemini 4 Carbon, mạnh nhất về an ninh mạng và tác vụ tự động hóa phức tạp cho lập trình, nghiên cứu khoa học.",
           "en": ""
         },
         "what_changed": {
-          "vi": "",
+          "vi": "Carbon xử lý các tác vụ thông minh đỉnh cao và chuỗi công việc dài tốt hơn Argon, với chi phí rẻ hơn đáng kể so với các mô hình ngoài.",
           "en": ""
         },
         "who_can_use": {
-          "vi": "",
+          "vi": "Dành cho nhà phát triển, doanh nghiệp qua API (Google AI Studio, Gemini doanh nghiệp với giá 2 USD/triệu token đầu vào, 10 USD/triệu token đầu ra) và thuê bao Google AI Ultra.",
           "en": ""
         }
       },
-      "access": "unknown",
-      "summary_status": "fallback"
+      "access": "partial",
+      "summary_status": "ok",
+      "prompt_version": "2"
     },
     {
       "id": "c5fffc8a0cbd",
@@ -4690,29 +5029,34 @@
         "name": "Google AI"
       },
       "published_at": "2026-11-10T14:00:00Z",
-      "fetched_at": "2026-12-07T14:15:09Z",
-      "category": "other",
-      "tags": [],
+      "fetched_at": "2026-12-09T07:30:43Z",
+      "category": "product",
+      "tags": [
+        "google",
+        "adobe",
+        "partnership"
+      ],
       "title": {
-        "vi": "We’re bringing Adobe’s creative and productivity tools closer to your everyday Google apps.",
+        "vi": "Google và Adobe hợp tác tích hợp công cụ AI và tiện ích vào nhau",
         "en": ""
       },
       "summary": {
         "what_new": {
-          "vi": "Google and Adobe are integrating creative and productivity tools. Edit PDFs in Drive and use Adobe AI in Gemini. See what’s new in this partnership.",
+          "vi": "Google và Adobe mở rộng hợp tác đưa công cụ Adobe Acrobat, tính năng chỉnh ảnh và AI vào Google Drive, Gmail, Gemini, Search.",
           "en": ""
         },
         "what_changed": {
-          "vi": "",
+          "vi": "Giúp bạn sửa PDF hoặc làm đồ họa ngay trong ứng dụng Google và Gemini mà không cần chuyển đổi qua lại giữa nhiều phần mềm.",
           "en": ""
         },
         "who_can_use": {
-          "vi": "",
+          "vi": "Dành cho người dùng cá nhân và doanh nghiệp sử dụng các ứng dụng Google và Adobe; bài chưa nói giá.",
           "en": ""
         }
       },
       "access": "unknown",
-      "summary_status": "fallback"
+      "summary_status": "ok",
+      "prompt_version": "2"
     },
     {
       "id": "155d33cae726",
@@ -4722,29 +5066,34 @@
         "name": "Google AI"
       },
       "published_at": "2026-11-10T13:00:00Z",
-      "fetched_at": "2026-12-07T14:15:09Z",
-      "category": "other",
-      "tags": [],
+      "fetched_at": "2026-12-09T07:30:43Z",
+      "category": "product",
+      "tags": [
+        "google-cloud",
+        "gemini",
+        "healthcare"
+      ],
       "title": {
-        "vi": "Google Cloud launches Gemini for healthcare.",
+        "vi": "Google Cloud ra mắt Gemini hỗ trợ y tế",
         "en": ""
       },
       "summary": {
         "what_new": {
-          "vi": "Google Cloud launches Gemini for healthcare to unify clinical data and automate workflows. Reduce administrative burnout. See how it works.",
+          "vi": "Google Cloud ra mắt Gemini cho y tế, một giải pháp AI kết nối các hệ thống dữ liệu rời rạc gồm lâm sàng, vận hành và quản lý.",
           "en": ""
         },
         "what_changed": {
-          "vi": "",
+          "vi": "Công cụ này giúp bác sĩ xử lý các quy trình phức tạp như tổng hợp hồ sơ bệnh án và duyệt bảo hiểm, giảm bớt gánh nặng giấy tờ hàng tuần.",
           "en": ""
         },
         "who_can_use": {
-          "vi": "",
+          "vi": "Giải pháp này đang ra mắt bản xem thử cùng các đối tác; bài chưa nói giá, bạn có thể tìm hiểu thêm trên blog của Cloud.",
           "en": ""
         }
       },
       "access": "unknown",
-      "summary_status": "fallback"
+      "summary_status": "ok",
+      "prompt_version": "2"
     },
     {
       "id": "428ac4b42c0b",
@@ -4754,29 +5103,34 @@
         "name": "Google DeepMind"
       },
       "published_at": "2026-11-10T12:02:28Z",
-      "fetched_at": "2026-12-07T14:15:09Z",
-      "category": "other",
-      "tags": [],
+      "fetched_at": "2026-12-09T07:30:43Z",
+      "category": "research",
+      "tags": [
+        "alphaproof-code",
+        "formal-verification",
+        "signal-protocol"
+      ],
       "title": {
-        "vi": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
+        "vi": "AlphaProof Code: AI giúp kiểm tra độ an toàn của mã nguồn mã hóa",
         "en": ""
       },
       "summary": {
         "what_new": {
-          "vi": "AlphaProof Code agents wrote three million lines of proofs in Lean to verify Signal’s core encryption.",
+          "vi": "Google DeepMind giới thiệu AlphaProof Code, một hệ thống AI (agentic framework) dùng để kiểm tra toán học độ an toàn của mã nguồn.",
           "en": ""
         },
         "what_changed": {
-          "vi": "",
+          "vi": "Hệ thống giúp tự động chứng minh mã chạy đúng không lỗi trong thời gian ngắn hơn nhiều so với phương pháp thủ công truyền thống.",
           "en": ""
         },
         "who_can_use": {
-          "vi": "",
+          "vi": "Google DeepMind đã mã nguồn mở (open source) các tài liệu xác thực cho cộng đồng; bài chưa nói giá.",
           "en": ""
         }
       },
-      "access": "unknown",
-      "summary_status": "fallback"
+      "access": "free",
+      "summary_status": "ok",
+      "prompt_version": "2"
     },
     {
       "id": "46ecb159c153",
@@ -6464,6 +6818,482 @@
         }
       },
       "access": "none",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "19244c7aa206",
+      "url": "https://openai.com/index/grid-protectors-program",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-11-02T15:00:00Z",
+      "fetched_at": "2026-12-09T07:30:43Z",
+      "category": "policy",
+      "tags": [
+        "energy",
+        "grid-protectors",
+        "infrastructure"
+      ],
+      "title": {
+        "vi": "OpenAI công bố chương trình Grid Protectors giúp ổn định lưới điện",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "OpenAI ra mắt Grid Protectors Program nhằm giúp các trung tâm dữ liệu tương lai hỗ trợ điện năng ổn định cho cộng đồng.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Chương trình này giúp giảm tiêu thụ điện của trung tâm dữ liệu khi lưới điện quá tải và cung cấp thêm điện từ nguồn dự phòng tại chỗ.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Dành cho các cơ quan quản lý và công ty điện lực tại các địa điểm đặt trung tâm dữ liệu, bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "ed4b58253682",
+      "url": "https://openai.com/index/lifeval",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-11-02T09:00:00Z",
+      "fetched_at": "2026-12-09T07:30:43Z",
+      "category": "research",
+      "tags": [
+        "openai",
+        "lifeval",
+        "evaluation"
+      ],
+      "title": {
+        "vi": "OpenAI ra mắt LifeVal để đo lường hiệu quả AI trong đời sống",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "OpenAI công bố LifeVal, bộ tiêu chuẩn đánh giá AI qua các công việc thực tế trong đời sống hàng ngày như chăm sóc trẻ, tài chính và y tế.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Giúp đo lường khả năng thực hiện việc thay vì chỉ trả lời chat, biến ChatGPT thành trợ lý ảo biết hành động và hoàn thành nhiệm vụ.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Bài viết chưa nói rõ ai được dùng hay giá cả; bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "ff138f709a7e",
+      "url": "https://openai.com/index/dan-driscoll-joins-openai",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-11-02T00:00:00Z",
+      "fetched_at": "2026-12-09T07:30:43Z",
+      "category": "policy",
+      "tags": [
+        "openai",
+        "national-security",
+        "leadership"
+      ],
+      "title": {
+        "vi": "OpenAI bổ nhiệm Dan Driscoll làm cố vấn an ninh quốc gia",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "OpenAI đã bổ nhiệm Dan Driscoll làm Cố vấn cao cấp về Hiện đại hóa An ninh Quốc gia để hỗ trợ sử dụng AI có trách nhiệm.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Vị trí mới này giúp công ty kết nối với các chính phủ và đồng minh nhằm ứng dụng AI tiên tiến vào an ninh mạng và quốc phòng.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Đây là thông tin tuyển dụng nhân sự cấp cao cho tổ chức và chính phủ, bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "none",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "598c6194c0d3",
+      "url": "https://openai.com/index/qodo-codex-plugin",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-11-02T00:00:00Z",
+      "fetched_at": "2026-12-09T07:30:43Z",
+      "category": "other",
+      "tags": [],
+      "title": {
+        "vi": "Qodo builds context into AI code review with Codex",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Qodo brings company knowledge and coding standards into Codex, helping developers catch P0 issues across repositories before opening a pull request.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "fallback"
+    },
+    {
+      "id": "094c331a98fa",
+      "url": "https://deepmind.google/blog/speeding-up-planning-decisions-with-ai/",
+      "source": {
+        "id": "deepmind",
+        "name": "Google DeepMind"
+      },
+      "published_at": "2026-10-30T14:18:30Z",
+      "fetched_at": "2026-12-09T07:30:43Z",
+      "category": "product",
+      "tags": [
+        "planassist",
+        "google-deepmind",
+        "ai-planning"
+      ],
+      "title": {
+        "vi": "Google DeepMind mở rộng AI PlanAssist hỗ trợ duyệt hồ sơ xây dựng",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Google DeepMind mở rộng công cụ AI PlanAssist đến thêm 12 cơ quan quy hoạch tại Anh để xử lý các hồ sơ xây dựng nhà ở thông thường.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Công cụ này giúp giảm tới 58% thời gian đánh giá hồ sơ của nhân viên, tự động kiểm tra giấy tờ và soạn báo cáo để duyệt nhanh hơn.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Công cụ này dành cho các cơ quan quy hoạch địa phương ở Anh thử nghiệm thực tế; bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "25cc4c9bb2e3",
+      "url": "https://openai.com/index/helping-websites-express-ai-training-preferences",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-10-30T09:30:00Z",
+      "fetched_at": "2026-12-09T07:30:43Z",
+      "category": "policy",
+      "tags": [
+        "openai",
+        "robots-txt",
+        "ai-training"
+      ],
+      "title": {
+        "vi": "OpenAI hỗ trợ tín hiệu chung quản lý dữ liệu website",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "OpenAI thông báo sẽ tuân thủ tín hiệu chung trong tệp robots.txt giúp chủ website chọn lựa việc dùng nội dung cho AI.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Thay vì phải quản lý quy tắc riêng cho từng nhà cung cấp như trước, chủ website nay có thể gửi một tín hiệu chung cho nhiều bên.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Dành cho các nhà xuất bản và quản trị website; tính năng sẽ được triển khai trong vài tháng tới và bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "c7606af40dbb",
+      "url": "https://openai.com/index/community-safety-report-and-new-protections-for-teens",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-10-30T09:00:00Z",
+      "fetched_at": "2026-12-09T07:30:43Z",
+      "category": "policy",
+      "tags": [
+        "safety",
+        "teens",
+        "openai"
+      ],
+      "title": {
+        "vi": "OpenAI tăng cường bảo vệ thanh thiếu niên và công bố báo cáo an toàn",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "OpenAI công bố Báo cáo An toàn Cộng đồng định kỳ (bắt đầu từ đầu năm 2027) và thắt chặt quy định về nội dung súng đạn, bạo lực cho trẻ vị thành niên.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Giúp ChatGPT hạn chế cung cấp thông tin chi tiết về các vụ tấn công quá khứ, tự động ngắt trò chuyện hoặc tạm dừng tài khoản khi phát hiện dấu hiệu bạo lực.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Dành cho người dùng ChatGPT, đặc biệt áp dụng các biện pháp bảo vệ riêng cho trẻ dưới 18 tuổi; bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "d2282bcce162",
+      "url": "https://openai.com/index/fair-use-benefits-everyone",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-10-30T00:00:00Z",
+      "fetched_at": "2026-12-09T07:30:43Z",
+      "category": "policy",
+      "tags": [
+        "fair-use",
+        "copyright",
+        "openai"
+      ],
+      "title": {
+        "vi": "OpenAI bảo vệ nguyên tắc sử dụng hợp pháp trong huấn luyện AI",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "OpenAI công bố các ý kiến từ chuyên gia, học giả và tổ chức ủng hộ việc huấn luyện AI dựa trên nguyên tắc sử dụng hợp pháp (fair use).",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Bài viết khẳng định huấn luyện AI dùng dữ liệu có bản quyền để phân tích mẫu thống kê, tạo ra công nghệ mới thay vì sao chép để tiêu thụ.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Dành cho công chúng và giới học thuật đọc các tài liệu pháp lý trên cổng thông tin tòa án; bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "7bf0065ceb16",
+      "url": "https://openai.com/index/updated-model-spec",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-10-29T17:00:00Z",
+      "fetched_at": "2026-12-09T07:30:43Z",
+      "category": "policy",
+      "tags": [
+        "model-spec",
+        "openai",
+        "ai-alignment"
+      ],
+      "title": {
+        "vi": "OpenAI cập nhật Model Spec nhằm định hướng AI thông minh và hữu ích hơn",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "OpenAI công bố bản cập nhật Model Spec với 5 giá trị cốt lõi: trung thành với ý định con người, giảm thiểu tác hại, trung thực và minh bạch, quyền tự chủ của con người, và sự quan tâm.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Bản cập nhật này giúp AI không chỉ làm theo lệnh đơn thuần mà còn hiểu sâu sắc ý định con người để xử lý tốt các tình huống chưa có trong hướng dẫn, bài chưa nói giá.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Tài liệu này dành cho công chúng, nhà phát triển và nghiên cứu viên, có thể đọc trực tuyến trên trang web của OpenAI, bài chưa nói rõ cách dùng cụ thể.",
+          "en": ""
+        }
+      },
+      "access": "free",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "f3538b6fb36f",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-1",
+      "source": {
+        "id": "huggingface",
+        "name": "Hugging Face"
+      },
+      "published_at": "2026-10-29T13:37:07Z",
+      "fetched_at": "2026-12-09T07:30:43Z",
+      "category": "model_release",
+      "tags": [
+        "granite",
+        "ai-model",
+        "adapters"
+      ],
+      "title": {
+        "vi": "Bản cập nhật Granite Switch 4.1.1 cho phép nâng cấp AI như phần mềm",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Hãng phát hành bản vá Granite Switch 4.1.1 với mô hình nhận diện giọng nói đa ngôn ngữ mới và adapter ra quyết định cải tiến.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Cho phép cập nhật mô hình AI bằng cách ghép các adapter chuyên biệt mà không cần huấn luyện lại mô hình gốc hay thay đổi điểm kết nối.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Dành cho nhà phát triển thử nghiệm các mô hình mới nhất và bản demo Speech-to-Decisions; bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "d28967fce9c6",
+      "url": "https://openai.com/index/how-we-detect-frontier-model-misalignment",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-10-29T09:00:00Z",
+      "fetched_at": "2026-12-09T07:30:43Z",
+      "category": "research",
+      "tags": [
+        "ai-safety",
+        "model-monitoring",
+        "openai"
+      ],
+      "title": {
+        "vi": "OpenAI mở rộng hệ thống giám sát hành vi lệch chuẩn của mô hình AI",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "OpenAI đã mở rộng hệ thống giám sát để theo dõi hành vi lệch chuẩn của các mô hình tiên tiến trong quá trình huấn luyện, đánh giá và sử dụng.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Hệ thống mới giúp phát hiện sớm các hành vi trái phép của AI, có thể ngăn chặn sự cố rò rỉ trước khi hệ thống bên ngoài bị xâm phạm.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Hệ thống này được OpenAI dùng nội bộ cho các mô hình tiên tiến; bài chưa nói giá và chưa đề cập việc phát hành cho người dùng phổ thông.",
+          "en": ""
+        }
+      },
+      "access": "none",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "2d9928289658",
+      "url": "https://openai.com/index/ropes-gray-ai-diligence",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-10-29T07:00:00Z",
+      "fetched_at": "2026-12-09T07:30:43Z",
+      "category": "product",
+      "tags": [
+        "legal-ai",
+        "ropes-and-gray",
+        "openai"
+      ],
+      "title": {
+        "vi": "Công ty luật hợp tác với OpenAI làm AI rà soát tài liệu",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Hãng luật Ropes & Gray phối hợp cùng OpenAI phát triển một công cụ AI chuyên rà soát tài liệu pháp lý và tài chính.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Công cụ này giúp tự động đọc hàng nghìn trang tài liệu, nhóm các nội dung liên quan và làm báo cáo trong vài giờ thay vì mất nhiều tuần.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Đây là công cụ độc quyền phục vụ nội bộ hãng luật Ropes & Gray; bài chưa nói giá và chưa phát hành công khai cho sinh viên.",
+          "en": ""
+        }
+      },
+      "access": "none",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "6750c2461412",
+      "url": "https://openai.com/index/credit-saison",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-10-29T00:00:00Z",
+      "fetched_at": "2026-12-09T07:30:43Z",
+      "category": "product",
+      "tags": [
+        "chatgpt-enterprise",
+        "openai",
+        "business-ai"
+      ],
+      "title": {
+        "vi": "Công ty Credit Saison đạt lợi nhuận 954% khi dùng ChatGPT Enterprise",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Công ty Credit Saison đã triển khai chính thức ChatGPT Enterprise cho toàn bộ nhân viên vào tháng 9 năm 2025 sau giai đoạn thử nghiệm thành công.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Việc thử nghiệm giúp nhân viên tiết kiệm 14 giờ mỗi tháng và đội ngũ kỹ thuật tiết kiệm 850 giờ mỗi tháng nhờ dùng Codex.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Công cụ này dành cho doanh nghiệp qua ChatGPT Enterprise; bài chưa nói giá và chưa nêu chi tiết cách mua lẻ cho cá nhân.",
+          "en": ""
+        }
+      },
+      "access": "unknown",
       "summary_status": "ok",
       "prompt_version": "2"
     }
