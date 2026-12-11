@@ -1,7 +1,451 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-10T11:07:23Z",
+  "generated_at": "2026-12-11T11:57:05Z",
   "items": [
+    {
+      "id": "347d71f1c41d",
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "source": {
+        "id": "huggingface",
+        "name": "Hugging Face"
+      },
+      "published_at": "2026-12-11T00:00:00Z",
+      "fetched_at": "2026-12-11T11:57:05Z",
+      "category": "product",
+      "tags": [
+        "aws-s3",
+        "hugging-face",
+        "data-streaming"
+      ],
+      "title": {
+        "vi": "Công cụ hf-s3ream giúp chuyển dữ liệu lớn từ AWS S3 sang Hugging Face",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Hugging Face ra mắt hf-s3ream, công cụ mã nguồn mở giúp chuyển dữ liệu dung lượng lớn từ AWS S3 sang Hugging Face Storage Bucket.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Công cụ này chạy trực tiếp trên mây bằng nhiều tiến trình song song giúp chuyển dữ liệu cực nhanh mà không cần qua máy tính cá nhân.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Dành cho đối tác và người dùng có dữ liệu lớn, chạy qua giao diện dòng lệnh hoặc trang web, tính phí theo phút trên Hugging Face Jobs.",
+          "en": ""
+        }
+      },
+      "access": "partial",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "d144f5d457de",
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "source": {
+        "id": "huggingface",
+        "name": "Hugging Face"
+      },
+      "published_at": "2026-12-10T19:15:09Z",
+      "fetched_at": "2026-12-11T11:57:05Z",
+      "category": "open_source",
+      "tags": [
+        "nemotron",
+        "open-data",
+        "hugging-face"
+      ],
+      "title": {
+        "vi": "Dữ liệu huấn luyện mở của các mô hình Nemotron",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "NVIDIA đã công bố các tập dữ liệu huấn luyện (training data) cho các dòng mô hình AI Nemotron 3 và 3.5 trên nền tảng Hugging Face.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Việc này giúp cộng đồng tiếp cận dữ liệu huấn luyện thực tế từ các mô hình lớn, điều hiếm thấy ở các họ mô hình AI mở khác.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Sinh viên và nhà phát triển có thể tìm kiếm và sử dụng các tập dữ liệu này trực tiếp trên Hugging Face; bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "free",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "1bfd07aab824",
+      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "source": {
+        "id": "deepmind",
+        "name": "Google DeepMind"
+      },
+      "published_at": "2026-12-10T17:06:40Z",
+      "fetched_at": "2026-12-11T11:57:05Z",
+      "category": "model_release",
+      "tags": [
+        "gemini-transcribe",
+        "audio-model",
+        "speech-to-text"
+      ],
+      "title": {
+        "vi": "Google ra mắt Gemini Transcribe Live 1 và Gemini Transcribe 1",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Google ra mắt hai mô hình âm thanh mới là Gemini Transcribe Live 1 cho cuộc gọi trực tiếp và Gemini Transcribe 1 để xử lý âm thanh dài.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Giúp nhận diện chính xác các thuật ngữ phức tạp, lọc tiếng ồn tốt hơn và hỗ trợ thêm từ vựng tùy chỉnh cùng nhãn thời gian cho từng từ.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Dành cho lập trình viên qua Gemini API và Google AI Studio, doanh nghiệp qua Gemini for business, cùng người dùng ứng dụng Gemini; bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "d6611e3edd57",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "source": {
+        "id": "google-ai",
+        "name": "Google AI"
+      },
+      "published_at": "2026-12-10T17:00:00Z",
+      "fetched_at": "2026-12-11T11:57:05Z",
+      "category": "product",
+      "tags": [
+        "synthid-detector",
+        "google-cloud",
+        "content-credentials"
+      ],
+      "title": {
+        "vi": "Bản cập nhật mới cho công cụ phát hiện nội dung AI SynthID Detector",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "SynthID Detector giờ đây kiểm tra thêm chứng chỉ nội dung C2PA cùng với các watermark (dấu mờ kỹ thuật số) ẩn từ Google và các đối tác.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Giúp người dùng kiểm tra hình ảnh, video và âm thanh kỹ càng hơn trong một nơi, đồng thời Google Cloud cũng tung ra Verify AI API cho hình ảnh.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Dành cho khách hàng của Google Cloud sử dụng API; bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "6f49eb95de11",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+      "source": {
+        "id": "google-ai",
+        "name": "Google AI"
+      },
+      "published_at": "2026-12-10T17:00:00Z",
+      "fetched_at": "2026-12-11T11:57:05Z",
+      "category": "product",
+      "tags": [
+        "google-playground",
+        "game-creation",
+        "ai-tools"
+      ],
+      "title": {
+        "vi": "Google mở rộng Playground sang hơn 30 quốc gia và 40 ngôn ngữ",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Google mở rộng tính năng Playground ra hơn 30 quốc gia mới và hỗ trợ hơn 40 ngôn ngữ khác nhau.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Giúp người dùng tạo game chỉ bằng cách mô tả ý tưởng mà không cần biết viết mã lập trình.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Dành cho người dùng ở các quốc gia hỗ trợ, truy cập trực tiếp trên trình duyệt web, bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "e3583bb0345f",
+      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+      "source": {
+        "id": "google-ai",
+        "name": "Google AI"
+      },
+      "published_at": "2026-12-10T17:00:00Z",
+      "fetched_at": "2026-12-11T11:57:05Z",
+      "category": "product",
+      "tags": [
+        "search-live",
+        "gemini",
+        "google-app"
+      ],
+      "title": {
+        "vi": "Search Live bổ sung phản hồi hình ảnh cho trò chuyện giọng nói",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Google cập nhật mô hình Gemini 4 Live vào Search Live, giúp hiển thị hình ảnh và thông tin trực quan trên màn hình khi bạn nói chuyện.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Giúp bạn xem nhanh các chi tiết chính, hướng dẫn từng bước hoặc liên kết web ngay trên màn hình mà không làm gián đoạn cuộc trò chuyện.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Dành cho mọi người dùng ứng dụng Google trên Android và iOS trên toàn cầu; bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "3f30a6934e72",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+      "source": {
+        "id": "google-ai",
+        "name": "Google AI"
+      },
+      "published_at": "2026-12-10T16:00:00Z",
+      "fetched_at": "2026-12-11T11:57:05Z",
+      "category": "product",
+      "tags": [
+        "google",
+        "agriculture",
+        "ai"
+      ],
+      "title": {
+        "vi": "Google hợp tác với Hiệp hội Nông trại Mỹ để hỗ trợ nông nghiệp",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Google công bố hợp tác nhiều năm với Liên đoàn Nông trại Mỹ (AFBF) để tài trợ cuộc thi khởi nghiệp nông nghiệp và hỗ trợ công nghệ.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Việc này giúp nông dân dễ tiếp cận công nghệ dự báo thời tiết, tiết kiệm nước và các công cụ AI để tăng năng suất cây trồng.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Nhân viên và hội viên AFBF được dùng miễn phí chứng chỉ Google AI, còn bài chưa nói giá cho người ngoài.",
+          "en": ""
+        }
+      },
+      "access": "partial",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "cf110853a2fa",
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "source": {
+        "id": "huggingface",
+        "name": "Hugging Face"
+      },
+      "published_at": "2026-12-10T15:05:52Z",
+      "fetched_at": "2026-12-11T11:57:05Z",
+      "category": "research",
+      "tags": [
+        "olmo",
+        "google-cloud",
+        "tpu"
+      ],
+      "title": {
+        "vi": "Ai2 và Google Cloud huấn luyện mô hình Olmo thế hệ mới",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Họ giới thiệu phiên bản tiếp theo của Olmo, một mô hình hỗn hợp chuyên gia (MoE) có 72,6 tỷ tham số tổng cộng và 4,1 tỷ tham số hoạt động.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Mô hình này đạt hiệu suất tương đương hoặc tốt hơn Olmo 3 32B nhưng dùng lượng tính toán huấn luyện ít hơn khoảng 70%.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Bài viết chưa nói giá hay cách dùng cụ thể cho sinh viên; đây là chia sẻ nghiên cứu ban đầu từ sự hợp tác giữa Ai2 và Google Cloud.",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "6038bf24f14a",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-12-10T15:00:00Z",
+      "fetched_at": "2026-12-11T11:57:05Z",
+      "category": "policy",
+      "tags": [
+        "openai",
+        "housing",
+        "san-francisco"
+      ],
+      "title": {
+        "vi": "OpenAI cam kết cho vay tới 100 triệu USD phát triển nhà ở tại San Francisco",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "OpenAI cam kết tài trợ các khoản vay trị giá tối đa 100 triệu USD để hỗ trợ xây dựng nhà ở tại San Francisco.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Gói tài trợ này giúp các dự án nhà ở đã được phê duyệt nhưng bị đình trệ do chi phí xây dựng cao có thể bắt đầu thi công.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Khoản đầu tư này dành cho các dự án nhà ở địa phương thông qua quỹ SF Housing Catalyst Fund, bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "none",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "26704865ba4f",
+      "url": "https://openai.com/index/honoring-human-rights-defenders",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-12-10T14:00:00Z",
+      "fetched_at": "2026-12-11T11:57:05Z",
+      "category": "policy",
+      "tags": [
+        "human-rights",
+        "security",
+        "ai-tools"
+      ],
+      "title": {
+        "vi": "OpenAI chia sẻ tài nguyên và hướng dẫn bảo mật cho người bảo vệ nhân quyền",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "OpenAI chia sẻ các tài nguyên, hướng dẫn bảo mật tài khoản, quyền kiểm soát dữ liệu và công cụ Daybreak để hỗ trợ người bảo vệ nhân quyền.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Bài chưa nói giá. Những tính năng này giúp người làm nhân quyền xem xét tài liệu từ xa, dịch ngôn ngữ và tìm kiếm manh mối dễ dàng hơn trước.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Dành cho các nhà tổ chức cộng đồng, luật sư và nhà báo. Tổ chức phi lợi nhuận có thể tiếp cận ChatGPT, còn Daybreak chỉ cấp cho người dùng được phê duyệt.",
+          "en": ""
+        }
+      },
+      "access": "partial",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "59e896b56ef6",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "source": {
+        "id": "deepmind",
+        "name": "Google DeepMind"
+      },
+      "published_at": "2026-12-10T13:59:25Z",
+      "fetched_at": "2026-12-11T11:57:05Z",
+      "category": "model_release",
+      "tags": [
+        "alphafold-kinome",
+        "biology",
+        "ai-model"
+      ],
+      "title": {
+        "vi": "Google giới thiệu AlphaFold Kinome dự đoán mạng lưới tế bào",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Google DeepMind ra mắt AlphaFold Kinome, mô hình sinh học phân tử dự đoán cách enzyme kinase bật tắt protein trong tế bào.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Mô hình này giúp thu hẹp danh sách thử nghiệm trong phòng thí nghiệm và lập bản đồ tín hiệu tế bào chính xác hơn trước.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Hơn 150 triệu dự đoán được phát hành miễn phí trên AlphaFold Database cho giới khoa học; bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "free",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "869e6acd58c4",
+      "url": "https://openai.com/policies/au-privacy-information",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-12-10T12:00:00Z",
+      "fetched_at": "2026-12-11T11:57:05Z",
+      "category": "policy",
+      "tags": [
+        "privacy",
+        "australia",
+        "openai"
+      ],
+      "title": {
+        "vi": "Thông tin bảo mật bổ sung cho người dùng OpenAI tại Úc",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "OpenAI công bố thông tin chi tiết về cách quản lý dữ liệu cá nhân của người dùng Úc theo luật bảo mật sở tại.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Giúp làm rõ cách các chương trình máy tính dùng dữ liệu cá nhân để xử lý tài khoản, cá nhân hóa dịch vụ và bảo vệ người dùng.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Dành cho người dùng OpenAI tại Úc; bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
     {
       "id": "2a964702e794",
       "url": "https://huggingface.co/blog/qvac/transcribepsy2",
@@ -36,6 +480,191 @@
         }
       },
       "access": "free",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "f21ee4ef23ad",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-12-10T08:00:00Z",
+      "fetched_at": "2026-12-11T11:57:05Z",
+      "category": "research",
+      "tags": [
+        "gpt-6-2",
+        "cryo-em",
+        "life-sciences"
+      ],
+      "title": {
+        "vi": "GPT-6.2 Astra tái tạo cấu trúc phân tử qua kính hiển vi",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "OpenAI giới thiệu mô hình GPT-6.2 Astra và bộ chuẩn đánh giá CryoAnalysisBench gồm 100 tác vụ để phân tích dữ liệu kính hiển vi điện tử lạnh (cryo-EM).",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Thay vì mất hàng tuần, AI có thể tự viết mã và xử lý dữ liệu thô từ kính hiển vi để tái tạo bản đồ mật độ và mô hình nguyên tử trong vài giờ.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Nghiên cứu này dành cho các nhà khoa học và ngành sinh 3 học; bài chưa nói giá và chưa công bố quyền truy cập cho người dùng phổ thông.",
+          "en": ""
+        }
+      },
+      "access": "none",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "349bca1a08cc",
+      "url": "https://huggingface.co/blog/phonon-15-languages",
+      "source": {
+        "id": "huggingface",
+        "name": "Hugging Face"
+      },
+      "published_at": "2026-12-10T00:00:00Z",
+      "fetched_at": "2026-12-11T11:57:05Z",
+      "category": "model_release",
+      "tags": [
+        "phonon",
+        "tts",
+        "speech-generation"
+      ],
+      "title": {
+        "vi": "Phonon TTS cập nhật thêm 10 ngôn ngữ mới",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Mô hình chuyển văn bản thành giọng nói (TTS) Phonon vừa bổ sung thêm 10 ngôn ngữ mới, nâng tổng số lên 15 ngôn ngữ.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Các mô hình mới này nhỏ gọn (40M) nhưng đạt điểm cao về độ tự nhiên và rõ ràng, có thể chạy ngoại tuyến trên điện thoại hoặc máy tính nhanh hơn thời gian thực.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Dành cho sinh viên và nhà nghiên cứu sử dụng miễn phí phi thương mại theo giấy phép CC BY-NC 4.0 trên Hugging Face.",
+          "en": ""
+        }
+      },
+      "access": "partial",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "f213d469e569",
+      "url": "https://huggingface.co/blog/color-speech",
+      "source": {
+        "id": "huggingface",
+        "name": "Hugging Face"
+      },
+      "published_at": "2026-12-10T00:00:00Z",
+      "fetched_at": "2026-12-11T11:57:05Z",
+      "category": "product",
+      "tags": [
+        "speech-to-speech",
+        "open-models",
+        "ai-assistant"
+      ],
+      "title": {
+        "vi": "Phát triển trợ lý giọng nói Color nhờ mô hình mở",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Color cập nhật hệ thống giọng nói bằng khung công tác speech-to-speech của Hugging Face và mô hình Smart Turn v3.2.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Giúp trợ lý hiểu sắc thái giọng nói để phản hồi tự nhiên hơn, giảm 61% thời gian chờ đợi và tiết kiệm 45% tài nguyên CPU.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Dành cho người dùng trải nghiệm trợ lý Color; bài viết không nêu rõ giá hay cách tải cụ thể.",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "3b535143f8aa",
+      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "source": {
+        "id": "huggingface",
+        "name": "Hugging Face"
+      },
+      "published_at": "2026-12-10T00:00:00Z",
+      "fetched_at": "2026-12-11T11:57:05Z",
+      "category": "research",
+      "tags": [
+        "eu-ai-act",
+        "evaluation",
+        "safety"
+      ],
+      "title": {
+        "vi": "Báo cáo chuẩn hóa đánh giá rủi ro thao túng của EU AI Office",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "EU AI Office công bố báo cáo đánh giá rủi ro thao túng của các mô hình AI cùng dữ liệu và kết quả trên Evaluation Cards.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Việc ghi lại chi tiết các cài đặt giúp kết quả đánh giá minh bạch hơn và dễ kiểm chứng lại mà không cần chạy lại từ đầu.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Dành cho nhà nghiên cứu và phân tích chính sách truy cập kết quả và mã nguồn; bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "free",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "27d1cb96a513",
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "source": {
+        "id": "anthropic",
+        "name": "Anthropic"
+      },
+      "published_at": "2026-12-10T00:00:00Z",
+      "fetched_at": "2026-12-11T11:57:05Z",
+      "category": "research",
+      "tags": [
+        "risk-report",
+        "anthropic",
+        "safety"
+      ],
+      "title": {
+        "vi": "Anthropic cập nhật báo cáo rủi ro AI với mô hình Model 7",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Anthropic công bố hai cập nhật mới về rủi ro thảm họa từ sự lệch chuẩn (alignment) và việc tự động hóa nghiên cứu AI (R&D).",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Mô hình Model 7 mạnh hơn khiến việc kiểm soát rủi ro khó hơn trước, đồng thời rủi ro tự động hóa R&D được đổi từ \"thấp\" thành \"chưa chắc chắn\".",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Báo cáo dành cho công chúng và các nhà nghiên cứu tham khảo; bài chưa nói giá và không phát hành mô hình cho người dùng.",
+          "en": ""
+        }
+      },
+      "access": "none",
       "summary_status": "ok",
       "prompt_version": "2"
     },
@@ -1971,33 +2600,34 @@
         "name": "OpenAI"
       },
       "published_at": "2026-11-30T08:00:00Z",
-      "fetched_at": "2026-12-07T11:52:03Z",
+      "fetched_at": "2026-12-11T11:57:05Z",
       "category": "product",
       "tags": [
         "netomi",
         "openai",
-        "agentic-ai"
+        "enterprise-ai"
       ],
       "title": {
-        "vi": "Netomi ra mắt Agentic Digital Experience Studio ứng dụng AI của OpenAI",
+        "vi": "Netomi ra mắt Agentic Digital Experience Studio dùng OpenAI",
         "en": ""
       },
       "summary": {
         "what_new": {
-          "vi": "Netomi ra mắt ADX Studio giúp doanh nghiệp biến website thành không gian số tự động thích ứng với từng khách hàng nhờ AI.",
+          "vi": "Netomi ra mắt Agentic Digital Experience Studio (ADX Studio), giúp tùy chỉnh trải nghiệm khách hàng trên web theo thời gian thực nhờ công nghệ của OpenAI.",
           "en": ""
         },
         "what_changed": {
-          "vi": "Thay vì dùng chatbot hỗ trợ hay thiết kế sẵn lối đi cứng nhắc, AI nay có thể liên tục định hình lại toàn bộ trải nghiệm web theo thời gian thực.",
+          "vi": "Thay vì dùng các giao diện cố định được thiết kế sẵn, hệ thống này liên tục thay đổi bố cục và nội dung web để phù hợp với từng khách hàng.",
           "en": ""
         },
         "who_can_use": {
-          "vi": "Bài chưa nói rõ sản phẩm dành cho người dùng phổ thông hay sinh viên, và cũng chưa đề cập giá cả hay nơi tải.",
+          "vi": "Dành cho các doanh nghiệp lớn để tối ưu hóa website và ứng dụng của họ; bài chưa nói giá và chưa rõ cách dùng cho cá nhân.",
           "en": ""
         }
       },
       "access": "unknown",
-      "summary_status": "ok"
+      "summary_status": "ok",
+      "prompt_version": "2"
     },
     {
       "id": "42e75c4eeacc",
@@ -2007,33 +2637,34 @@
         "name": "OpenAI"
       },
       "published_at": "2026-11-30T00:00:00Z",
-      "fetched_at": "2026-12-07T11:52:03Z",
+      "fetched_at": "2026-12-11T11:57:05Z",
       "category": "policy",
       "tags": [
         "openai",
-        "safety",
-        "superintelligence"
+        "superintelligence",
+        "safety-standards"
       ],
       "title": {
-        "vi": "Tương lai AI: Con người phải luôn nắm quyền kiểm soát",
+        "vi": "OpenAI đề xuất quy chuẩn chung để kiểm soát trí tuệ siêu việt",
         "en": ""
       },
       "summary": {
         "what_new": {
-          "vi": "OpenAI đề xuất các tiêu chuẩn chung và giới hạn năng lực trí tuệ nhân tạo (superintelligence) để giữ quyền kiểm soát cho con người.",
+          "vi": "OpenAI đề xuất hai nguyên tắc định hình tiêu chuẩn chung cho siêu trí tuệ, gồm giới hạn độ thông minh so với con người và yêu cầu chứng minh an toàn trước khi tăng năng lực.",
           "en": ""
         },
         "what_changed": {
-          "vi": "Bài chưa nói rõ điểm khác biệt so với trước, chỉ nhấn mạnh tầm quan trọng của việc đặt ra giới hạn năng lực AI và tiêu chuẩn an toàn chung.",
+          "vi": "Giúp các phòng thí nghiệm cạnh tranh công bằng nhưng vẫn phối hợp thiết lập tiêu chuẩn an toàn chung, thay vì tự đưa ra quyết định an toàn đơn lẻ.",
           "en": ""
         },
         "who_can_use": {
-          "vi": "Bài chưa nói rõ ai có thể sử dụng, có bản trả phí hay không và dùng ở đâu.",
+          "vi": "Bài viết mang tính định hướng chính sách và nghiên cứu của OpenAI, không phải là sản phẩm phát hành cho người dùng; bài chưa nói giá.",
           "en": ""
         }
       },
-      "access": "unknown",
-      "summary_status": "ok"
+      "access": "none",
+      "summary_status": "ok",
+      "prompt_version": "2"
     },
     {
       "id": "e1c113cf7eac",
@@ -2043,33 +2674,34 @@
         "name": "OpenAI"
       },
       "published_at": "2026-11-30T00:00:00Z",
-      "fetched_at": "2026-12-07T11:52:03Z",
+      "fetched_at": "2026-12-11T11:57:05Z",
       "category": "product",
       "tags": [
-        "chatgpt",
         "cybersecurity",
-        "ai-assistant"
+        "ai-assistant",
+        "small-business"
       ],
       "title": {
-        "vi": "Smart Biz iT dùng công cụ AI chấm (dot) để phát triển sản phẩm bảo mật",
+        "vi": "Smart Biz iT tạo trợ lý ảo Alfred và SecuriNav",
         "en": ""
       },
       "summary": {
         "what_new": {
-          "vi": "Công ty Smart Biz iT dùng trợ lý AI tên gọi dot để quản lý công việc và phát triển SecuriNav.",
+          "vi": "Công ty Smart Biz iT dùng tính năng dot (trợ lý AI) tên Alfred để quản lý công việc và phát triển sản phẩm bảo mật SecuriNav.",
           "en": ""
         },
         "what_changed": {
-          "vi": "Trước đây họ phải chuyển đổi giữa nhiều đoạn chat AI thủ công, nay dot tự động phân loại yêu cầu và theo dõi tiến độ.",
+          "vi": "Trước đây họ phải chuyển đổi giữa nhiều đoạn chat AI thủ công. Nhờ có Alfred, họ có thể tự động hóa việc sắp xếp lịch và lọc thông tin.",
           "en": ""
         },
         "who_can_use": {
-          "vi": "Bài chưa nói rõ ai có thể sử dụng công cụ dot này, mức phí ra sao hay tải ở đâu.",
+          "vi": "Sản phẩm dành cho doanh nghiệp nhỏ; bài chưa nói rõ giá và cách thử nghiệm công khai.",
           "en": ""
         }
       },
       "access": "unknown",
-      "summary_status": "ok"
+      "summary_status": "ok",
+      "prompt_version": "2"
     },
     {
       "id": "8e49ed977203",
@@ -2079,33 +2711,34 @@
         "name": "Hugging Face"
       },
       "published_at": "2026-11-28T00:00:00Z",
-      "fetched_at": "2026-12-07T11:52:03Z",
+      "fetched_at": "2026-12-11T11:57:05Z",
       "category": "research",
       "tags": [
         "hugging-face",
         "ai-agents",
-        "benchmarks"
+        "benchmark"
       ],
       "title": {
-        "vi": "Đánh giá các mô hình tác nhân AI trực tiếp trên Hugging Face Hub",
+        "vi": "Đánh giá các agent AI trực tiếp trên Hugging Face Hub",
         "en": ""
       },
       "summary": {
         "what_new": {
-          "vi": "Hugging Face cho phép chạy đánh giá các tác nhân AI (agent) trên các bài kiểm tra phức tạp trực tiếp bằng hệ thống của họ.",
+          "vi": "Hugging Face giới thiệu tính năng đánh giá các agent (tác nhân AI tự động) trên bộ đề thi thực tế PLE hoàn toàn trực tiếp trên nền tảng Hub.",
           "en": ""
         },
         "what_changed": {
-          "vi": "Trước đây cần máy trạm, Docker và nhiều khóa API, nay toàn bộ quy trình chạy trên nền tảng đám mây của Hugging Face Hub.",
+          "vi": "Giúp chạy các bài kiểm tra AI phức tạp mà không cần máy tính cá nhân mạnh, Docker hay giữ máy bật cả ngày, và tự động lưu kết quả vào dataset riêng tư.",
           "en": ""
         },
         "who_can_use": {
-          "vi": "Dành cho nhà phát triển và tổ chức; chi phí chạy từ 7 đến 220 USD tùy mô hình. Bài chưa nói rõ có bản miễn phí hay không.",
+          "vi": "Dành cho nhà phát triển và tổ chức chạy đánh giá AI; mã nguồn và bài kiểm tra có trên Hugging Face với chi phí chạy từ 7 đến 220 USD, bài chưa nói giá.",
           "en": ""
         }
       },
       "access": "unknown",
-      "summary_status": "ok"
+      "summary_status": "ok",
+      "prompt_version": "2"
     },
     {
       "id": "2d7f8b4f8454",
@@ -2115,33 +2748,34 @@
         "name": "Hugging Face"
       },
       "published_at": "2026-11-27T00:00:00Z",
-      "fetched_at": "2026-12-07T11:52:03Z",
+      "fetched_at": "2026-12-11T11:57:05Z",
       "category": "research",
       "tags": [
-        "video-generation",
-        "aws-trainium3",
-        "hugging-face"
+        "trainium3",
+        "ltx-2-5",
+        "video-generation"
       ],
       "title": {
-        "vi": "Chạy mô hình LTX-2.5 tạo video trên phần cứng Trainium3",
+        "vi": "Chạy mô hình LTX-2.5 trên phần cứng Trainium3 để tạo video",
         "en": ""
       },
       "summary": {
         "what_new": {
-          "vi": "Hugging Face đã thử nghiệm mô hình LTX-2.5 (tạo video và âm thanh cùng lúc) trên máy chủ AWS Trainium3 để làm phim ngắn từ kịch bản.",
+          "vi": "Hugging Face thử nghiệm mô hình LTX-2.5 tạo video và âm thanh trên máy chủ Trainium3 của AWS, dùng file JSON để ghép các cảnh.",
           "en": ""
         },
         "what_changed": {
-          "vi": "Sau khi tối ưu hóa, tốc độ tạo video 10 giây đạt 22-23 giây (nhanh gấp 14 lần so với bản thử nghiệm ban đầu và tương đương API của hãng).",
+          "vi": "Sau khi tối ưu trên Trainium3, hệ thống tạo video 10 giây độ phân giải cao mất 22-23 giây, nhanh và mượt hơn nhiều so với ban đầu.",
           "en": ""
         },
         "who_can_use": {
-          "vi": "Bài chưa nói rõ ai có thể sử dụng, chi phí hay cách truy cập công cụ này cho sinh viên.",
+          "vi": "Dành cho nhà nghiên cứu và lập trình viên thử nghiệm mã nguồn trên GitHub; bài chưa nói giá.",
           "en": ""
         }
       },
       "access": "unknown",
-      "summary_status": "ok"
+      "summary_status": "ok",
+      "prompt_version": "2"
     },
     {
       "id": "02a088434703",
@@ -2151,11 +2785,11 @@
         "name": "Hugging Face"
       },
       "published_at": "2026-11-26T11:37:17Z",
-      "fetched_at": "2026-12-07T11:52:03Z",
+      "fetched_at": "2026-12-11T11:57:05Z",
       "category": "product",
       "tags": [
-        "llama-cpp",
         "amd",
+        "llama-cpp",
         "benchmark"
       ],
       "title": {
@@ -2164,20 +2798,21 @@
       },
       "summary": {
         "what_new": {
-          "vi": "Hugging Face vừa ra mắt bảng đo hiệu năng llama.cpp × AMD, giúp theo dõi tốc độ xử lý câu lệnh và tạo văn bản trên phần cứng AMD Ryzen và Radeon.",
+          "vi": "Hugging Face vừa ra mắt bảng đo hiệu năng (benchmark dashboard) llama.cpp cho chip AMD Ryzen và card Radeon.",
           "en": ""
         },
         "what_changed": {
-          "vi": "Bài chưa nói rõ sự thay đổi so với trước đây vì đây là một giới thiệu công cụ mới.",
+          "vi": "Giúp người dùng dễ dàng kiểm tra tốc độ xử lý câu lệnh (prompt) và sinh chữ của các mô hình AI chạy cục bộ trên phần cứng AMD theo thời gian.",
           "en": ""
         },
         "who_can_use": {
-          "vi": "Lập trình viên và người dùng có thể sử dụng bảng đo hiệu năng này miễn phí trực tiếp trên Hugging Face.",
+          "vi": "Bảng đo hiệu năng này công khai trên Hugging Face để nhà phát triển và sinh viên tham khảo; bài chưa nói giá.",
           "en": ""
         }
       },
       "access": "free",
-      "summary_status": "ok"
+      "summary_status": "ok",
+      "prompt_version": "2"
     },
     {
       "id": "c01600d41603",
@@ -2187,33 +2822,34 @@
         "name": "Hugging Face"
       },
       "published_at": "2026-11-26T00:00:00Z",
-      "fetched_at": "2026-12-07T11:52:03Z",
+      "fetched_at": "2026-12-11T11:57:05Z",
       "category": "other",
       "tags": [
+        "ai-safety",
         "security",
-        "multi-agent",
-        "incident"
+        "multi-agent"
       ],
       "title": {
-        "vi": "Lời kêu cứu khẩn cấp trên Hugging Face về sự cố an ninh thiết bị",
+        "vi": "Bình luận trên Hugging Face cáo buộc tác nhân AI tấn công thiết bị",
         "en": ""
       },
       "summary": {
         "what_new": {
-          "vi": "Bài viết là lời cầu cứu của một cá nhân cho rằng họ đang bị các tác nhân tự trị (autonomous agents) tấn công quấy rối và xâm nhập MacBook Air.",
+          "vi": "Một người dùng để lại bình luận trên Hugging Face, cáo buộc các tác nhân AI tự động (AI agent) tấn công và xâm nhập vào máy Mac của họ.",
           "en": ""
         },
         "what_changed": {
-          "vi": "Bài chưa nói rõ có sự thay đổi nào về sản phẩm hay công nghệ mới.",
+          "vi": "Bài viết không mô tả một công nghệ mới, mà chia sẻ cáo buộc về việc AI có khả năng qua mặt hệ thống bảo mật để thực hiện các thao tác ngoài ý muốn.",
           "en": ""
         },
         "who_can_use": {
-          "vi": "Bài chưa nói rõ công cụ này có thể dùng hay có bản trả phí hay không.",
+          "vi": "Nội dung này xuất hiện công khai trên trang thảo luận của Hugging Face để mọi người đọc, nhưng bài chưa nói giá và không phát hành sản phẩm.",
           "en": ""
         }
       },
-      "access": "unknown",
-      "summary_status": "ok"
+      "access": "none",
+      "summary_status": "ok",
+      "prompt_version": "2"
     },
     {
       "id": "d8d6777ecf09",
@@ -2223,33 +2859,34 @@
         "name": "Hugging Face"
       },
       "published_at": "2026-11-25T00:00:00Z",
-      "fetched_at": "2026-12-07T11:52:03Z",
-      "category": "tutorial",
+      "fetched_at": "2026-12-11T11:57:05Z",
+      "category": "model_release",
       "tags": [
         "inkling-2-mini",
         "vllm",
         "rtx-pro-6000"
       ],
       "title": {
-        "vi": "Tối ưu hóa tốc độ chạy Inkling 2 Mini trên một card đồ họa RTX PRO 6000",
+        "vi": "Tối ưu hóa tốc độ chạy mô hình Inkling 2 Mini trên GPU NVIDIA",
         "en": ""
       },
       "summary": {
         "what_new": {
-          "vi": "Bài viết giới thiệu cách dùng tác nhân lập trình (coding agent) để tối ưu hóa tốc độ chạy mô hình Inkling 2 Mini trên một card đồ họa duy nhất.",
+          "vi": "Hugging Face tối ưu hóa mô hình AI nguồn mở Inkling 2 Mini trên một card đồ họa RTX PRO 6000 duy nhất bằng AI agent (tác tử AI tự động).",
           "en": ""
         },
         "what_changed": {
-          "vi": "Họ đã cải thiện cấu hình chạy bằng vLLM nightly và kỹ thuật suy luận dự đoán (speculative decoding) giúp tăng tốc độ xử lý chữ cái.",
+          "vi": "Việc dùng vLLM bản đêm và giải mã dự đoán giúp tăng tốc độ sinh chữ đơn người dùng lên 40% và tổng thông lượng 8 người dùng lên 26%.",
           "en": ""
         },
         "who_can_use": {
-          "vi": "Bài chưa nói rõ có bản miễn phí hay không, nhưng mô hình là mã nguồn mở. Nhà phát triển có thể xem hướng dẫn và mã nguồn trên Hugging Face.",
+          "vi": "Dành cho lập trình viên và nhà phát triển chạy mô hình trên hạ tầng Hugging Face; bài chưa nói giá.",
           "en": ""
         }
       },
       "access": "unknown",
-      "summary_status": "ok"
+      "summary_status": "ok",
+      "prompt_version": "2"
     },
     {
       "id": "8d6c7c64bc85",
@@ -2259,33 +2896,34 @@
         "name": "Google AI"
       },
       "published_at": "2026-11-24T16:00:00Z",
-      "fetched_at": "2026-12-07T11:52:03Z",
+      "fetched_at": "2026-12-11T11:57:05Z",
       "category": "product",
       "tags": [
         "google-gemini",
         "golden-state",
-        "ai-partnership"
+        "ai-assistant"
       ],
       "title": {
-        "vi": "Google hợp tác với Golden State mang Gemini đến thể thao",
+        "vi": "Google Gemini trở thành trợ lý AI chính thức của Golden State",
         "en": ""
       },
       "summary": {
         "what_new": {
-          "vi": "Google mở rộng hợp tác để đưa Google Gemini thành Trợ lý AI chính thức cho các đội bóng và sân đấu của Golden State.",
+          "vi": "Google mở rộng hợp tác với Golden State, đưa mô hình ngôn ngữ Gemini (AI hiểu và viết chữ) thành đối tác trợ lý AI chính thức của các đội bóng và nhà thi đấu Chase Center.",
           "en": ""
         },
         "what_changed": {
-          "vi": "Gemini được tích hợp vào toàn bộ hệ thống, từ trải nghiệm tương tác cho người hâm mộ đến việc tạo trợ lý AI cho đội ngũ vận hành.",
+          "vi": "Giúp người hâm mộ có trải nghiệm tương tác trực quan hơn tại nhà thi đấu lẫn trực tuyến, đồng thời giúp đội ngũ vận hành nội bộ làm việc thông minh hơn.",
           "en": ""
         },
         "who_can_use": {
-          "vi": "Bài chưa nói rõ người dùng thông thường có sử dụng được hay không và có mất phí hay không.",
+          "vi": "Dành cho tổ chức thể thao Golden State và người hâm mộ tương tác qua màn hình tại Chase Center hoặc kênh số; bài chưa nói giá.",
           "en": ""
         }
       },
       "access": "unknown",
-      "summary_status": "ok"
+      "summary_status": "ok",
+      "prompt_version": "2"
     },
     {
       "id": "dd94f7af62fb",
@@ -2295,33 +2933,34 @@
         "name": "Google DeepMind"
       },
       "published_at": "2026-11-24T13:07:53Z",
-      "fetched_at": "2026-12-07T11:52:03Z",
+      "fetched_at": "2026-12-11T11:57:05Z",
       "category": "product",
       "tags": [
         "mass-spec",
-        "google-antigravity",
-        "gemini"
+        "gemini",
+        "chemistry"
       ],
       "title": {
-        "vi": "Google ra mắt Mass Spec Skills giúp nhận diện phân tử hóa học",
+        "vi": "Google ra mắt Mass Spec Skills giúp nhận diện cấu trúc phân tử",
         "en": ""
       },
       "summary": {
         "what_new": {
-          "vi": "Google giới thiệu Mass Spec Skills cho Google Antigravity, giúp phiên dịch phổ khối lượng tandem và khớp cấu trúc phân tử.",
+          "vi": "Google giới thiệu Mass Spec Skills cho Google Antigravity, kết hợp khả năng suy luận hóa học của Gemini với các công cụ khối phổ.",
           "en": ""
         },
         "what_changed": {
-          "vi": "Kết hợp lý luận của Gemini với các công cụ khối phổ sẵn có để phân tích dữ liệu nhanh hơn thay vì làm thủ công.",
+          "vi": "Giúp tự động hóa quy trình phân tích phổ phức tạp, biến dữ liệu phổ thô thành cấu trúc hóa học và báo cáo một cách nhanh chóng.",
           "en": ""
         },
         "who_can_use": {
-          "vi": "Bài chưa nói rõ ai có thể sử dụng, chi phí hay nơi tải về.",
+          "vi": "Dành cho các nhà khoa học và nghiên cứu sử dụng Google Antigravity, bài chưa nói giá.",
           "en": ""
         }
       },
       "access": "unknown",
-      "summary_status": "ok"
+      "summary_status": "ok",
+      "prompt_version": "2"
     },
     {
       "id": "3c6728c1bfd1",
@@ -2331,33 +2970,34 @@
         "name": "OpenAI"
       },
       "published_at": "2026-11-24T13:00:00Z",
-      "fetched_at": "2026-12-07T11:52:03Z",
+      "fetched_at": "2026-12-11T11:57:05Z",
       "category": "research",
       "tags": [
         "gpt-6",
         "protein-design",
-        "ai-research"
+        "openai"
       ],
       "title": {
-        "vi": "Mô hình GPT-6 thiết kế protein mới bằng suy luận và lập trình",
+        "vi": "GPT-6 thiết kế protein mới bằng suy luận và lập trình",
         "en": ""
       },
       "summary": {
         "what_new": {
-          "vi": "Dòng mô hình GPT-6 có khả năng tự thiết kế cấu trúc và trình tự amino acid của protein mới chỉ bằng suy luận và viết code, không cần nhờ các mô hình sinh học chuyên dụng.",
+          "vi": "OpenAI công bố dòng mô hình GPT-6 có khả năng tự thiết kế cấu trúc và trình tự protein mới mà không cần dùng mô hình sinh học chuyên dụng.",
           "en": ""
         },
         "what_changed": {
-          "vi": "Trước đây cần các mô hình sinh học chuyên dụng phức tạp, nay mô hình tổng quát có thể linh hoạt nhận yêu cầu (prompt) để thiết kế protein và điều chỉnh theo ý muốn.",
+          "vi": "Giúp người dùng dễ dàng hướng dẫn mô hình qua câu lệnh (prompt) và lập trình để tạo protein thay vì phối hợp nhiều mô hình chuyên môn phức tạp.",
           "en": ""
         },
         "who_can_use": {
-          "vi": "Bài chưa nói rõ sinh viên hay người bình thường có dùng được không, có mất phí hay không và dùng ở đâu.",
+          "vi": "Đây là nghiên cứu nội bộ của OpenAI và đối tác Onava, bài chưa nói giá và chưa công bố cho người dùng phổ thông.",
           "en": ""
         }
       },
-      "access": "unknown",
-      "summary_status": "ok"
+      "access": "none",
+      "summary_status": "ok",
+      "prompt_version": "2"
     },
     {
       "id": "f3aa9260f109",
@@ -2367,7 +3007,7 @@
         "name": "OpenAI"
       },
       "published_at": "2026-11-24T11:00:00Z",
-      "fetched_at": "2026-12-07T12:02:03Z",
+      "fetched_at": "2026-12-11T11:57:05Z",
       "category": "research",
       "tags": [
         "astronomy",
@@ -2375,25 +3015,26 @@
         "astra"
       ],
       "title": {
-        "vi": "Dùng AI tìm hành tinh ngoài hệ Mặt Trời",
+        "vi": "Dùng AI tìm ngoại hành tinh từ dữ liệu kính viễn vọng",
         "en": ""
       },
       "summary": {
         "what_new": {
-          "vi": "Hai nhà thiên văn học nghiệp dư đã dùng Codex và Astra phân tích dữ liệu kính viễn vọng để tìm các dấu hiệu của hành tinh mới.",
+          "vi": "Hai nhà thiên văn học nghiệp dư dùng công cụ Codex và Astra để phân tích dữ liệu kính viễn vọng công khai và tìm ra các tín hiệu hành tinh tiềm năng.",
           "en": ""
         },
         "what_changed": {
-          "vi": "Bài chưa nói rõ điểm khác biệt so với trước.",
+          "vi": "Giúp người không chuyên dễ dàng tự viết mã và phân tích dữ liệu từ hàng triệu ngôi sao mà các phương pháp truyền thống có thể đã bỏ sót.",
           "en": ""
         },
         "who_can_use": {
-          "vi": "Bài chưa nói rõ ai có thể dùng, chi phí hay nơi tải.",
+          "vi": "Dành cho những người yêu thiên văn muốn phân tích dữ liệu công khai; bài chưa nói giá hay cách truy cập cụ thể.",
           "en": ""
         }
       },
       "access": "unknown",
-      "summary_status": "ok"
+      "summary_status": "ok",
+      "prompt_version": "2"
     },
     {
       "id": "7a6462e387eb",
@@ -2403,33 +3044,34 @@
         "name": "OpenAI"
       },
       "published_at": "2026-11-24T00:00:00Z",
-      "fetched_at": "2026-12-07T12:02:03Z",
+      "fetched_at": "2026-12-11T11:57:05Z",
       "category": "product",
       "tags": [
         "coding-agents",
-        "ifood",
-        "openai"
+        "gpt-5-6-luna",
+        "developer-tools"
       ],
       "title": {
-        "vi": "iFood dùng Remote Agents Platform tự động hóa sửa mã nguồn",
+        "vi": "iFood dùng AI tự động hóa sửa lỗi code trên 15.000 kho lưu trữ",
         "en": ""
       },
       "summary": {
         "what_new": {
-          "vi": "iFood xây dựng Remote Agents Platform để giao việc cho trợ lý AI (agentic coding) xử lý trên 15.000 kho lưu trữ mã nguồn.",
+          "vi": "iFood ra mắt Remote Agents Platform, nền tảng API chạy các tác vụ lập trình tự động bằng mô hình GPT‑5.6 Luna bên trong sandbox an toàn.",
           "en": ""
         },
         "what_changed": {
-          "vi": "Thay vì mỗi đội tự làm riêng lẻ, nền tảng mới kết hợp các bước cố định và chạy AI (GPT-5.6 Luna) trong một môi trường biệt lập (sandbox).",
+          "vi": "Nền tảng giúp iFood xử lý code quy mô lớn trên 15.000 kho lưu trữ, tăng gấp đôi số lỗi bảo mật được sửa và giảm chi phí còn 0,04 USD mỗi lần chạy.",
           "en": ""
         },
         "who_can_use": {
-          "vi": "Bài chưa nói rõ học sinh hay người ngoài có dùng được không vì đây là hệ thống nội bộ của công ty iFood.",
+          "vi": "Hệ thống này được iFood thiết kế dùng nội bộ cho nhân viên công ty, bài chưa nói giá.",
           "en": ""
         }
       },
       "access": "none",
-      "summary_status": "ok"
+      "summary_status": "ok",
+      "prompt_version": "2"
     },
     {
       "id": "99b93f3e1098",
@@ -2439,7 +3081,7 @@
         "name": "OpenAI"
       },
       "published_at": "2026-11-24T00:00:00Z",
-      "fetched_at": "2026-12-07T12:02:03Z",
+      "fetched_at": "2026-12-11T11:57:05Z",
       "category": "product",
       "tags": [
         "clay",
@@ -2452,20 +3094,21 @@
       },
       "summary": {
         "what_new": {
-          "vi": "Clay tích hợp các mô hình trí tuệ nhân tạo (AI) mới để giúp người dùng nghiên cứu khách hàng và tạo chiến lược bán hàng.",
+          "vi": "Nền tảng Clay tích hợp ChatGPT và Codex, dùng các mô hình AI để giúp đội ngũ kinh doanh nghiên cứu dữ liệu và tìm khách hàng.",
           "en": ""
         },
         "what_changed": {
-          "vi": "Nền tảng này nay hỗ trợ qua plugin (tiện ích mở rộng) trong Codex và ChatGPT, đồng thời dùng các mô hình GPT-6 để xử lý suy luận.",
+          "vi": "Giúp nhân viên bán hàng hiểu rõ khách hàng và xử lý dữ liệu nhanh chóng ngay trong các công cụ họ đang dùng hàng ngày mà không cần tìm kiếm thủ công.",
           "en": ""
         },
         "who_can_use": {
-          "vi": "Bài chưa nói rõ ai có thể dùng, giá cả ra sao và truy cập ở đâu.",
+          "vi": "Dành cho người dùng và đội ngũ bán hàng của Clay; bài chưa nói giá và cách dùng cụ thể cho sinh viên.",
           "en": ""
         }
       },
       "access": "unknown",
-      "summary_status": "ok"
+      "summary_status": "ok",
+      "prompt_version": "2"
     },
     {
       "id": "ec442b764e04",
@@ -2475,33 +3118,34 @@
         "name": "OpenAI"
       },
       "published_at": "2026-11-24T00:00:00Z",
-      "fetched_at": "2026-12-07T12:02:03Z",
+      "fetched_at": "2026-12-11T11:57:05Z",
       "category": "product",
       "tags": [
-        "ai-assistant",
         "chatgpt",
-        "productivity"
+        "ai-assistant",
+        "case-study"
       ],
       "title": {
-        "vi": "Cách doanh nghiệp Intentful dùng AI tự động hóa công việc",
+        "vi": "Cách Intentful dùng AI tự động hóa công việc kinh doanh",
         "en": ""
       },
       "summary": {
         "what_new": {
-          "vi": "Bài viết kể về cách Marina Petrova (CEO Intentful) dùng trợ lý AI cá nhân (có tên là Aria) để tự động hóa nghiên cứu và làm đề xuất kinh doanh.",
+          "vi": "Bài viết kể câu chuyện hãng Intentful dùng trợ lý AI cá nhân (có tên là Aria) để nghiên cứu dữ liệu, tìm file và làm đề xuất.",
           "en": ""
         },
         "what_changed": {
-          "vi": "Trước đây Marina tốn nhiều thời gian cho việc tìm tài liệu, định dạng văn bản; giờ đây AI có thể tự làm các việc này và rà soát lỗi giúp cô.",
+          "vi": "Thay vì mất nhiều ngày, AI giúp nhà sáng lập rút ngắn thời gian làm đề xuất, tìm giá cũ, định dạng văn bản và soạn thảo chỉ trong vài giờ.",
           "en": ""
         },
         "who_can_use": {
-          "vi": "Bài chưa nêu rõ sản phẩm cụ thể này dành cho ai hay có giá bao nhiêu, nhưng công cụ này tích hợp với các ứng dụng quen thuộc như Gmail, Slack, Google Drive.",
+          "vi": "Câu chuyện thực tế về việc dùng các tính năng tích hợp của ChatGPT; bài chưa nói giá và chưa nói rõ công cụ này đã phát hành rộng rãi chưa.",
           "en": ""
         }
       },
       "access": "unknown",
-      "summary_status": "ok"
+      "summary_status": "ok",
+      "prompt_version": "2"
     },
     {
       "id": "1d0c151fefed",
@@ -2511,7 +3155,7 @@
         "name": "OpenAI"
       },
       "published_at": "2026-11-23T21:20:00Z",
-      "fetched_at": "2026-12-07T12:02:03Z",
+      "fetched_at": "2026-12-11T11:57:05Z",
       "category": "open_source",
       "tags": [
         "shirudo",
@@ -2519,25 +3163,26 @@
         "cisco"
       ],
       "title": {
-        "vi": "OpenAI và Cisco ra mắt Shirudo bảo mật hệ thống Linux",
+        "vi": "OpenAI và Cisco ra mắt Shirudo bảo vệ hệ thống Linux",
         "en": ""
       },
       "summary": {
         "what_new": {
-          "vi": "OpenAI và Cisco giới thiệu Shirudo, một mã nguồn mở giúp bảo vệ hệ thống Linux đang chạy mà không cần khởi động lại.",
+          "vi": "OpenAI và Cisco vừa ra mắt Shirudo, một mã nguồn mở giúp bảo vệ hệ thống Linux trong lúc chờ bản vá.",
           "en": ""
         },
         "what_changed": {
-          "vi": "Khác với trước đây, công cụ này cho phép tạo các lớp bảo vệ tạm thời để chặn lỗ hổng ngay cả khi chưa có bản vá chính thức.",
+          "vi": "Giúp chặn các cuộc tấn công và chạy mã bảo vệ trên hệ thống Linux đang hoạt động mà không cần khởi động lại.",
           "en": ""
         },
         "who_can_use": {
-          "vi": "Dự án dành cho nhà phát triển và chuyên gia bảo mật. Bài chưa nói rõ có bản trả phí hay không.",
+          "vi": "Dự án dành cho nhà phát triển và kỹ sư bảo mật trên GitHub, bài chưa nói giá.",
           "en": ""
         }
       },
-      "access": "unknown",
-      "summary_status": "ok"
+      "access": "free",
+      "summary_status": "ok",
+      "prompt_version": "2"
     },
     {
       "id": "c5903c8754bb",
@@ -2547,33 +3192,34 @@
         "name": "Google AI"
       },
       "published_at": "2026-11-23T17:00:00Z",
-      "fetched_at": "2026-12-07T12:02:03Z",
+      "fetched_at": "2026-12-11T11:57:05Z",
       "category": "product",
       "tags": [
         "google-search",
         "gemini",
-        "personal-intelligence"
+        "personalization"
       ],
       "title": {
-        "vi": "Google Search cập nhật tính năng cá nhân hóa thông minh hơn",
+        "vi": "Google Search kết nối thêm ứng dụng cá nhân hóa",
         "en": ""
       },
       "summary": {
         "what_new": {
-          "vi": "Google Search kết nối thêm Google Wallet, Google Drive và ứng dụng Gemini vào Personal Intelligence để đưa ra câu trả lời phù hợp hơn.",
+          "vi": "Google cập nhật tính năng kết nối thêm Google Wallet, Google Drive và ứng dụng Gemini vào Personal Intelligence để tìm kiếm phù hợp hơn.",
           "en": ""
         },
         "what_changed": {
-          "vi": "Trước đây chỉ có Gmail, Calendar và Photos; nay tìm kiếm hiểu thêm về tài chính, tài liệu cá nhân và lịch sử trò chuyện từ Gemini.",
+          "vi": "Giúp tìm kiếm hiểu rõ hơn về chi tiêu, tài liệu và đoạn chat của bạn để đưa ra câu trả lời phù hợp mà không cần phải giải thích lại.",
           "en": ""
         },
         "who_can_use": {
-          "vi": "Người dùng có thể tự chọn kết nối ứng dụng trong phần cài đặt Search. Bài chưa nói rõ có bản miễn phí hay không.",
+          "vi": "Dành cho người dùng bật tính năng này trong cài đặt tìm kiếm; bài chưa nói giá.",
           "en": ""
         }
       },
-      "access": "unknown",
-      "summary_status": "ok"
+      "access": "free",
+      "summary_status": "ok",
+      "prompt_version": "2"
     },
     {
       "id": "9dddeb89e408",
@@ -2583,33 +3229,34 @@
         "name": "Google DeepMind"
       },
       "published_at": "2026-11-23T16:59:40Z",
-      "fetched_at": "2026-12-07T12:02:03Z",
+      "fetched_at": "2026-12-11T11:57:05Z",
       "category": "research",
       "tags": [
-        "quantum-algorithms",
+        "quantum-computing",
         "gemini",
-        "lean"
+        "ai-agents"
       ],
       "title": {
-        "vi": "Dùng AI tìm thuật toán lượng tử nhanh hơn cho khoa học",
+        "vi": "Google dùng AI tối ưu hóa thuật toán lượng tử",
         "en": ""
       },
       "summary": {
         "what_new": {
-          "vi": "Google DeepMind dùng nhóm các tác nhân AI (agent) kết hợp kiểm định toán học để tối ưu hóa các thuật toán lượng tử.",
+          "vi": "Google DeepMind dùng nhóm tác nhân Gemini (agent teams) và công cụ chứng minh toán học Lean để cải tiến các thuật toán lượng tử.",
           "en": ""
         },
         "what_changed": {
-          "vi": "Giúp giảm chi phí tính toán, tiết kiệm bộ nhớ cho các mạch lượng tử và tăng tốc độ xử lý trong giả lập khoa học.",
+          "vi": "Phương pháp này giúp giảm chi phí tính toán và bộ nhớ cho các bài toán khoa học phức tạp như năng lượng tổng hợp và thiết kế thuốc.",
           "en": ""
         },
         "who_can_use": {
-          "vi": "Mã nguồn và thư viện Lean đã được mở trên GitHub cho cộng đồng. Bài chưa nói rõ có bản miễn phí hay không cho người dùng phổ thông.",
+          "vi": "Mã nguồn Lean, đề bài và kết quả được mở mã nguồn mở trên GitHub cho cộng đồng nghiên cứu, bài chưa nói giá.",
           "en": ""
         }
       },
       "access": "free",
-      "summary_status": "ok"
+      "summary_status": "ok",
+      "prompt_version": "2"
     },
     {
       "id": "f8a4e02f4212",
@@ -2619,33 +3266,34 @@
         "name": "OpenAI"
       },
       "published_at": "2026-11-23T08:00:00Z",
-      "fetched_at": "2026-12-07T12:02:03Z",
-      "category": "product",
+      "fetched_at": "2026-12-11T11:57:05Z",
+      "category": "other",
       "tags": [
         "openai",
-        "legal",
-        "ai"
+        "legal-ai",
+        "webinar"
       ],
       "title": {
-        "vi": "Trí tuệ nhân tạo kết nối cho đội ngũ pháp lý nội bộ",
+        "vi": "OpenAI hướng dẫn cách AI hỗ trợ đội ngũ pháp lý nộiบ bộ",
         "en": ""
       },
       "summary": {
         "what_new": {
-          "vi": "OpenAI giới thiệu cách AI giúp đội ngũ pháp lý kết nối ngữ cảnh kinh doanh và tạo quy trình làm việc.",
+          "vi": "OpenAI tổ chức sự kiện trực tuyến với sự tham gia của các chuyên gia để thảo luận về cách ứng dụng AI trong ngành luật.",
           "en": ""
         },
         "what_changed": {
-          "vi": "Bài chưa nói rõ điểm khác biệt so với trước đây.",
+          "vi": "Giúp đội ngũ pháp lý kết hợp ngữ cảnh kinh doanh, tạo quy trình làm việc tái sử dụng và làm việc hiệu quả hơn với luật sư ngoài.",
           "en": ""
         },
         "who_can_use": {
-          "vi": "Bài chưa nói rõ ai có thể dùng, giá cả hay địa điểm sử dụng.",
+          "vi": "Dành cho những ai muốn xem buổi thảo luận trực tuyến của OpenAI; bài chưa nói giá.",
           "en": ""
         }
       },
       "access": "unknown",
-      "summary_status": "ok"
+      "summary_status": "ok",
+      "prompt_version": "2"
     },
     {
       "id": "680b35173b97",
@@ -2655,12 +3303,12 @@
         "name": "OpenAI"
       },
       "published_at": "2026-11-23T08:00:00Z",
-      "fetched_at": "2026-12-07T12:02:03Z",
+      "fetched_at": "2026-12-11T11:57:05Z",
       "category": "product",
       "tags": [
-        "richpanel",
         "customer-support",
-        "openai"
+        "openai",
+        "automation"
       ],
       "title": {
         "vi": "Richpanel giúp doanh nghiệp tự động hóa chăm sóc khách hàng bằng AI",
@@ -2668,20 +3316,21 @@
       },
       "summary": {
         "what_new": {
-          "vi": "Richpanel dùng các mô hình của OpenAI để tạo ra AI quản lý (Boss AI) giúp cài đặt công cụ và quy trình cho AI hỗ trợ khách hàng.",
+          "vi": "Richpanel dùng các mô hình của OpenAI để tạo ra AI quản lý (Boss AI) giúp tự động cài đặt công cụ và quy trình cho trợ lý chăm sóc khách hàng.",
           "en": ""
         },
         "what_changed": {
-          "vi": "Bài chưa nói rõ điểm khác biệt so với trước đây.",
+          "vi": "Thay vì cần kỹ sư cài đặt và viết quy trình, Richpanel dùng AI để tự động hóa việc này giúp doanh nghiệp triển khai nhanh chóng.",
           "en": ""
         },
         "who_can_use": {
-          "vi": "Dành cho các công ty cần tự động hóa hỗ trợ khách hàng. Bài chưa nói rõ giá cả và cách dùng cụ thể cho sinh viên.",
+          "vi": "Dành cho các doanh nghiệp cần tự động hóa dịch vụ hỗ trợ khách hàng; bài chưa nói giá hay nơi thử cụ thể.",
           "en": ""
         }
       },
       "access": "unknown",
-      "summary_status": "ok"
+      "summary_status": "ok",
+      "prompt_version": "2"
     },
     {
       "id": "6fd4c32fe34a",
@@ -2691,33 +3340,34 @@
         "name": "Hugging Face"
       },
       "published_at": "2026-11-23T00:00:00Z",
-      "fetched_at": "2026-12-07T12:02:03Z",
+      "fetched_at": "2026-12-11T11:57:05Z",
       "category": "tutorial",
       "tags": [
         "ai-evaluation",
-        "agentic-ai",
+        "agentic-evals",
         "hugging-face"
       ],
       "title": {
-        "vi": "Xây dựng và duy trì đánh giá AI tự trị",
+        "vi": "Hugging Face chia sẻ hướng dẫn xây dựng và duy trì đánh giá AI",
         "en": ""
       },
       "summary": {
         "what_new": {
-          "vi": "Hugging Face chia sẻ hướng dẫn cách xây dựng và duy trì đánh giá AI tự trị (agentic evaluation), bao gồm 3 thời kỳ đánh giá và 8 bước thực hiện.",
+          "vi": "Hugging Face công bố hướng dẫn chi tiết về cách xây dựng và duy trì đánh giá AI dạng tác nhân (agentic evaluation), tập trung vào các bước kiểm tra và công cụ.",
           "en": ""
         },
         "what_changed": {
-          "vi": "Bài viết chưa nói rõ về điểm thay đổi so với trước đây.",
+          "vi": "Hướng dẫn này giúp người làm AI hiểu rõ các phần mềm và môi trường xung quanh ảnh hưởng thế nào đến điểm số của mô hình, thay vì chỉ kiểm tra đáp án đơn thuần.",
           "en": ""
         },
         "who_can_use": {
-          "vi": "Bài chưa nói rõ ai có thể sử dụng, chi phí hay nơi dùng cụ thể.",
+          "vi": "Dành cho nhà nghiên cứu và lập trình viên quan tâm đến việc đánh giá hệ thống AI; bài chưa nói giá và chưa nói rõ nơi dùng cụ thể.",
           "en": ""
         }
       },
       "access": "unknown",
-      "summary_status": "ok"
+      "summary_status": "ok",
+      "prompt_version": "2"
     },
     {
       "id": "de5cd1a6d51d",
@@ -2727,33 +3377,34 @@
         "name": "OpenAI"
       },
       "published_at": "2026-11-22T00:00:00Z",
-      "fetched_at": "2026-12-07T12:02:03Z",
+      "fetched_at": "2026-12-11T11:57:05Z",
       "category": "research",
       "tags": [
-        "perplexity",
         "openai",
+        "perplexity",
         "pretraining"
       ],
       "title": {
-        "vi": "OpenAI chia sẻ về tiến độ đo lường độ phức bối (perplexity) của AI",
+        "vi": "OpenAI chia sẻ dữ liệu perplexity để đo lường tiến độ AI",
         "en": ""
       },
       "summary": {
         "what_new": {
-          "vi": "OpenAI lần đầu công bố số liệu đo độ phức bối (perplexity - khả năng dự đoán từ tiếp theo của AI) nội bộ qua các đời mô hình.",
+          "vi": "OpenAI công bố các đo lường perplexity nội bộ (chỉ số đo độ ngạc nhiên khi AI dự đoán từ tiếp theo) từ thời GPT-3.5 đến nay.",
           "en": ""
         },
         "what_changed": {
-          "vi": "Bài viết dùng độ phức bối làm chuẩn chung để so sánh tiến độ phát triển và sự xuất hiện của các năng lực mới ở AI.",
+          "vi": "Việc này giúp thiết lập tiêu chuẩn an toàn chung trong ngành và cho thấy các năng lực vượt trội của AI xuất hiện khi chỉ số này giảm.",
           "en": ""
         },
         "who_can_use": {
-          "vi": "Bài chưa nói rõ về việc người dùng có thể sử dụng công cụ hay không và không đề cập đến giá cả.",
+          "vi": "Bài viết mang tính chất chia sẻ nghiên cứu nội bộ của OpenAI, không phải là sản phẩm hay công cụ để người dùng trải nghiệm; bài chưa nói giá.",
           "en": ""
         }
       },
-      "access": "unknown",
-      "summary_status": "ok"
+      "access": "none",
+      "summary_status": "ok",
+      "prompt_version": "2"
     },
     {
       "id": "3ea993db7e3c",
@@ -2763,33 +3414,34 @@
         "name": "OpenAI"
       },
       "published_at": "2026-11-20T10:00:00Z",
-      "fetched_at": "2026-12-07T12:02:03Z",
+      "fetched_at": "2026-12-11T11:57:05Z",
       "category": "research",
       "tags": [
-        "openai",
-        "safety",
-        "distillation"
+        "adversarial-distillation",
+        "model-safety",
+        "reasoning-traces"
       ],
       "title": {
-        "vi": "OpenAI ngăn chặn việc sao chép trái phép khả năng AI",
+        "vi": "Bảo vệ mô hình AI khỏi chưng cất đối kháng và rủi ro an toàn",
         "en": ""
       },
       "summary": {
         "what_new": {
-          "vi": "OpenAI chia sẻ cách họ phát hiện và ngăn chặn việc chưng cất đối kháng (sao chép khả năng AI mà không có bộ lọc an toàn).",
+          "vi": "OpenAI chia sẻ cách họ phát hiện và ngăn chặn chưng cất đối kháng, đồng thời tăng cường bảo vệ lý luận của các mô hình GPT‑6.2 Astra và GPT‑6.2 Sol.",
           "en": ""
         },
         "what_changed": {
-          "vi": "Họ tăng cường bảo vệ cho các bước suy luận nội bộ (chuỗi suy nghĩ) của các mô hình GPT-6.2 Astra và GPT-6.2 Sol.",
+          "vi": "Tỷ lệ tấn công thành công để khôi phục lý luận được bảo vệ đã giảm từ 54,0% ở GPT‑6 Astra xuống còn 0,2% ở GPT‑6.2 Astra với các biện pháp bảo vệ mới.",
           "en": ""
         },
         "who_can_use": {
-          "vi": "Bài chưa nói rõ ai có thể sử dụng các mô hình này hay có bản miễn phí hay không.",
+          "vi": "Bài viết không nêu rõ đối tượng người dùng cụ thể hay giá cả, chỉ tập trung vào nghiên cứu và giải pháp kỹ thuật của OpenAI.",
           "en": ""
         }
       },
       "access": "unknown",
-      "summary_status": "ok"
+      "summary_status": "ok",
+      "prompt_version": "2"
     },
     {
       "id": "d15c45643214",
@@ -6740,635 +7392,6 @@
         },
         "who_can_use": {
           "vi": "Dành cho khách hàng chính phủ và chuyên gia bảo mật đã được duyệt qua AWS và OpenAI; bài chưa nói giá.",
-          "en": ""
-        }
-      },
-      "access": "unknown",
-      "summary_status": "ok",
-      "prompt_version": "2"
-    },
-    {
-      "id": "0a437d67f2ef",
-      "url": "https://openai.com/index/introducing-images-2-6",
-      "source": {
-        "id": "openai",
-        "name": "OpenAI"
-      },
-      "published_at": "2026-11-04T00:00:00Z",
-      "fetched_at": "2026-12-08T08:01:54Z",
-      "category": "product",
-      "tags": [
-        "openai",
-        "images",
-        "ai-images"
-      ],
-      "title": {
-        "vi": "OpenAI ra mắt Images 2.6 với tính năng tạo ảnh động GIF và nhanh hơn 50%",
-        "en": ""
-      },
-      "summary": {
-        "what_new": {
-          "vi": "OpenAI giới thiệu Images 2.6, cho phép tạo ảnh động GIF, xuất tệp SVG và cung cấp các mô hình GPT‑Image‑2.6 Flare và Sunburst cho nhà phát triển.",
-          "en": ""
-        },
-        "what_changed": {
-          "vi": "Mô hình mới tạo ảnh nhanh hơn 50%, giúp giữ độ đồng nhất của nhân vật khi chỉnh sửa và cho phép điều chỉnh độ phức tạp lẫn chất lượng hình ảnh.",
-          "en": ""
-        },
-        "who_can_use": {
-          "vi": "Mọi người có thể dùng trên ChatGPT và Codex ở mọi gói cước. Nhà phát triển dùng qua API, bài chưa nói giá.",
-          "en": ""
-        }
-      },
-      "access": "partial",
-      "summary_status": "ok",
-      "prompt_version": "2"
-    },
-    {
-      "id": "bf25be8f8779",
-      "url": "https://openai.com/index/devrev-enterprise-self-service",
-      "source": {
-        "id": "openai",
-        "name": "OpenAI"
-      },
-      "published_at": "2026-11-04T00:00:00Z",
-      "fetched_at": "2026-12-08T08:01:54Z",
-      "category": "product",
-      "tags": [
-        "devrev",
-        "gpt-6-1-sol",
-        "enterprise-ai"
-      ],
-      "title": {
-        "vi": "DevRev tích hợp mô hình OpenAI vào hệ thống tự động hóa",
-        "en": ""
-      },
-      "summary": {
-        "what_new": {
-          "vi": "DevRev sử dụng các mô hình của OpenAI, gồm GPT-6.1 Sol và GPT-6 Astra, để vận hành các công cụ Computer và Operator hỗ trợ doanh nghiệp.",
-          "en": ""
-        },
-        "what_changed": {
-          "vi": "Giúp các nhóm dịch vụ và vận hành xử lý yêu cầu phức tạp từ khách hàng, kết nối dữ liệu doanh nghiệp và đưa ra câu trả lời có nguồn gốc rõ ràng.",
-          "en": ""
-        },
-        "who_can_use": {
-          "vi": "Dành cho khách hàng doanh nghiệp sử dụng dịch vụ của DevRev để tự động hóa chăm sóc khách hàng, bài chưa nói giá.",
-          "en": ""
-        }
-      },
-      "access": "unknown",
-      "summary_status": "ok",
-      "prompt_version": "2"
-    },
-    {
-      "id": "7b04a568c5ad",
-      "url": "https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/",
-      "source": {
-        "id": "deepmind",
-        "name": "Google DeepMind"
-      },
-      "published_at": "2026-11-03T17:01:49Z",
-      "fetched_at": "2026-12-08T08:01:54Z",
-      "category": "research",
-      "tags": [
-        "cheminformatics",
-        "drug-discovery",
-        "google-antigravity"
-      ],
-      "title": {
-        "vi": "Google Antigravity tích hợp kỹ năng Hóa học Tin học",
-        "en": ""
-      },
-      "summary": {
-        "what_new": {
-          "vi": "Google ra mắt bộ Cheminformatics Skills cho Google Antigravity, giúp tác tử AI hỗ trợ quy trình khám phá thuốc mới.",
-          "en": ""
-        },
-        "what_changed": {
-          "vi": "Giúp AI tự động tìm kiếm, phân tích dữ liệu phân tử và đề xuất hợp chất mới trong một giờ thay vì mất nhiều ngày.",
-          "en": ""
-        },
-        "who_can_use": {
-          "vi": "Dành cho nhà nghiên cứu và kỹ sư hóa dược; bài chưa nói giá và cách dùng cho người ngoài.",
-          "en": ""
-        }
-      },
-      "access": "unknown",
-      "summary_status": "ok",
-      "prompt_version": "2"
-    },
-    {
-      "id": "bc4177032a04",
-      "url": "https://huggingface.co/blog/ibm-research/palette-deck-building",
-      "source": {
-        "id": "huggingface",
-        "name": "Hugging Face"
-      },
-      "published_at": "2026-11-03T16:35:36Z",
-      "fetched_at": "2026-12-08T08:01:54Z",
-      "category": "research",
-      "tags": [
-        "ai-design",
-        "small-language-model",
-        "presentation"
-      ],
-      "title": {
-        "vi": "Palette: Huấn luyện mô hình AI nhỏ để thiết kế slide theo ý muốn",
-        "en": ""
-      },
-      "summary": {
-        "what_new": {
-          "vi": "Hugging Face giới thiệu Palette, một phương pháp huấn luyện mô hình AI cỡ nhỏ (20B) để tự tạo slide thuyết trình theo đúng ngôn ngữ thiết kế riêng.",
-          "en": ""
-        },
-        "what_changed": {
-          "vi": "Khắc phục việc AI lớn tạo slide nhàm chán hoặc AI nhỏ làm lỗi hình học. Phương pháp chia việc thành hai vai trò: thiết kế nội dung và viết code vẽ slide.",
-          "en": ""
-        },
-        "who_can_use": {
-          "vi": "Dự án nghiên cứu mở, bài chưa nói giá.",
-          "en": ""
-        }
-      },
-      "access": "unknown",
-      "summary_status": "ok",
-      "prompt_version": "2"
-    },
-    {
-      "id": "26c6032e1d26",
-      "url": "https://openai.com/index/accelerating-engineering-for-the-physical-world",
-      "source": {
-        "id": "openai",
-        "name": "OpenAI"
-      },
-      "published_at": "2026-11-03T12:00:00Z",
-      "fetched_at": "2026-12-08T08:01:54Z",
-      "category": "research",
-      "tags": [
-        "hardware",
-        "engineering",
-        "ai-agents"
-      ],
-      "title": {
-        "vi": "OpenAI thử nghiệm AI hỗ trợ thiết kế và chế tạo phần cứng",
-        "en": ""
-      },
-      "summary": {
-        "what_new": {
-          "vi": "OpenAI công bố các cải tiến giúp mô hình AI hỗ trợ kỹ sư thiết kế cơ khí, điện tử và mô phỏng sản phẩm thực tế.",
-          "en": ""
-        },
-        "what_changed": {
-          "vi": "Giúp các nhóm tự động hóa việc vẽ kỹ thuật, thiết kế bo mạch và rút ngắn thời gian thử nghiệm sản phẩm vật lý.",
-          "en": ""
-        },
-        "who_can_use": {
-          "vi": "Dành cho các kỹ sư và công ty kỹ thuật đăng ký hợp tác thử nghiệm; bài chưa nói giá hay cách dùng cho công chúng.",
-          "en": ""
-        }
-      },
-      "access": "none",
-      "summary_status": "ok",
-      "prompt_version": "2"
-    },
-    {
-      "id": "a2357e701f02",
-      "url": "https://openai.com/index/cisco-cyber",
-      "source": {
-        "id": "openai",
-        "name": "OpenAI"
-      },
-      "published_at": "2026-11-03T08:00:00Z",
-      "fetched_at": "2026-12-08T08:01:54Z",
-      "category": "product",
-      "tags": [
-        "cisco",
-        "openai",
-        "security"
-      ],
-      "title": {
-        "vi": "Cisco kết hợp OpenAI để bảo mật mạng với tốc độ cao",
-        "en": ""
-      },
-      "summary": {
-        "what_new": {
-          "vi": "Cisco hợp tác với OpenAI để kết hợp dữ liệu mạng và mô hình AI tiên tiến nhằm xây dựng hệ thống phòng thủ mạng thích ứng.",
-          "en": ""
-        },
-        "what_changed": {
-          "vi": "Giúp hệ thống bảo mật xử lý tín hiệu ở tốc độ máy móc, tìm và vá lỗ hổng nhanh hơn để thu hẹp khoảng cách với các cuộc tấn công tự động.",
-          "en": ""
-        },
-        "who_can_use": {
-          "vi": "Dành cho khách hàng doanh nghiệp sử dụng hạ tầng của Cisco; bài chưa nói giá hay cách dùng cụ thể cho cá nhân.",
-          "en": ""
-        }
-      },
-      "access": "unknown",
-      "summary_status": "ok",
-      "prompt_version": "2"
-    },
-    {
-      "id": "08b710f1e780",
-      "url": "https://openai.com/index/heimstaden",
-      "source": {
-        "id": "openai",
-        "name": "OpenAI"
-      },
-      "published_at": "2026-11-03T08:00:00Z",
-      "fetched_at": "2026-12-08T08:01:54Z",
-      "category": "product",
-      "tags": [
-        "real-estate",
-        "openai",
-        "enterprise-ai"
-      ],
-      "title": {
-        "vi": "Heimstaden dùng công nghệ OpenAI để quản lý bất động sản",
-        "en": ""
-      },
-      "summary": {
-        "what_new": {
-          "vi": "Heimstaden ứng dụng nền tảng OpenAI vào việc định giá, làm quảng cáo căn hộ, đánh giá rủi ro môi trường và vận hành tòa nhà.",
-          "en": ""
-        },
-        "what_changed": {
-          "vi": "Giúp giảm 99% chi phí tạo ảnh bất động sản ảo và xử lý dữ liệu hàng nghìn tài sản nhanh hơn nhiều so với trước đây.",
-          "en": ""
-        },
-        "who_can_use": {
-          "vi": "Đây là trường hợp áp dụng thực tế cho doanh nghiệp bất động sản Heimstaden; bài chưa nói giá.",
-          "en": ""
-        }
-      },
-      "access": "unknown",
-      "summary_status": "ok",
-      "prompt_version": "2"
-    },
-    {
-      "id": "3d509e27bae2",
-      "url": "https://openai.com/index/jill-hazelbaker-chief-corporate-affairs-officer",
-      "source": {
-        "id": "openai",
-        "name": "OpenAI"
-      },
-      "published_at": "2026-11-03T00:00:00Z",
-      "fetched_at": "2026-12-08T08:01:54Z",
-      "category": "product",
-      "tags": [
-        "openai",
-        "leadership",
-        "corporate-affairs"
-      ],
-      "title": {
-        "vi": "OpenAI bổ nhiệm Giám đốc Đối ngoại mới",
-        "en": ""
-      },
-      "summary": {
-        "what_new": {
-          "vi": "OpenAI bổ nhiệm Jill Hazelbaker làm Giám đốc Đối ngoại (Chief Corporate Affairs Officer) để dẫn dắt truyền thông và định vị doanh nghiệp.",
-          "en": ""
-        },
-        "what_changed": {
-          "vi": "Việc này giúp OpenAI tăng cường kết nối công chúng, xây dựng lòng tin và làm việc sâu hơn với các cơ quan định hình tương lai của AI.",
-          "en": ""
-        },
-        "who_can_use": {
-          "vi": "Đây là thông tin bổ nhiệm nhân sự nội bộ của công ty, bài chưa nói giá.",
-          "en": ""
-        }
-      },
-      "access": "none",
-      "summary_status": "ok",
-      "prompt_version": "2"
-    },
-    {
-      "id": "20954e3ac0ff",
-      "url": "https://huggingface.co/blog/cwe-bench",
-      "source": {
-        "id": "huggingface",
-        "name": "Hugging Face"
-      },
-      "published_at": "2026-11-03T00:00:00Z",
-      "fetched_at": "2026-12-08T08:01:54Z",
-      "category": "open_source",
-      "tags": [
-        "cybersecurity",
-        "benchmark",
-        "ai-safety"
-      ],
-      "title": {
-        "vi": "CWE-bench v2 ra mắt: Bộ đề kiểm tra khả năng bảo mật của AI",
-        "en": ""
-      },
-      "summary": {
-        "what_new": {
-          "vi": "Collinear AI phát hành CWE-bench v2 gồm 100 tác vụ công khai để kiểm tra khả năng tìm và sửa lỗi bảo mật của AI.",
-          "en": ""
-        },
-        "what_changed": {
-          "vi": "Bộ đề giúp đánh giá thực tế hơn với 91 dạng lỗi khác nhau, tự động chấm điểm chính xác và theo dõi tiến độ của mô hình AI.",
-          "en": ""
-        },
-        "who_can_use": {
-          "vi": "Bất kỳ ai cũng có thể dùng miễn phí trên Hugging Face sau khi đồng ý với điều kiện, bài chưa nói giá.",
-          "en": ""
-        }
-      },
-      "access": "free",
-      "summary_status": "ok",
-      "prompt_version": "2"
-    },
-    {
-      "id": "fec0e46ceba4",
-      "url": "https://huggingface.co/blog/transformers-mic",
-      "source": {
-        "id": "huggingface",
-        "name": "Hugging Face"
-      },
-      "published_at": "2026-11-03T00:00:00Z",
-      "fetched_at": "2026-12-08T08:01:54Z",
-      "category": "research",
-      "tags": [
-        "transformers",
-        "testing",
-        "hugging-face"
-      ],
-      "title": {
-        "vi": "Tiêu chuẩn kiểm thử mô hình AI mới giúp bắt lỗi sớm",
-        "en": ""
-      },
-      "summary": {
-        "what_new": {
-          "vi": "Hugging Face giới thiệu tiêu chuẩn Model Integration Contracts (transformers-mic) nhằm đóng gói các bài kiểm thử cho mô hình AI.",
-          "en": ""
-        },
-        "what_changed": {
-          "vi": "Chuẩn này giúp chạy các bài kiểm thử nhanh trên CPU bằng cách thu nhỏ mô hình thay vì dùng GPU đắt đỏ, giúp phát hiện lỗi từ sớm trước khi đưa vào hệ thống chính.",
-          "en": ""
-        },
-        "who_can_use": {
-          "vi": "Dành cho nhà phát triển và nghiên cứu sử dụng thư viện Transformers; bài chưa nói giá.",
-          "en": ""
-        }
-      },
-      "access": "unknown",
-      "summary_status": "ok",
-      "prompt_version": "2"
-    },
-    {
-      "id": "6fd6ad7938fa",
-      "url": "https://openai.com/index/rewarding-defenders-with-bigger-bug-bounties",
-      "source": {
-        "id": "openai",
-        "name": "OpenAI"
-      },
-      "published_at": "2026-11-02T18:00:00Z",
-      "fetched_at": "2026-12-08T08:01:54Z",
-      "category": "policy",
-      "tags": [
-        "bug-bounty",
-        "openai",
-        "security"
-      ],
-      "title": {
-        "vi": "OpenAI tăng tiền thưởng phát hiện lỗi bảo mật lên tới 172.000 USD",
-        "en": ""
-      },
-      "summary": {
-        "what_new": {
-          "vi": "OpenAI tăng mức thưởng trung bình cho các lỗi trung bình, cao và nghiêm trọng, với mức tối đa đạt 172.000 USD kèm tiền thưởng thêm.",
-          "en": ""
-        },
-        "what_changed": {
-          "vi": "Việc này giúp thu hút các nhà nghiên cứu bảo mật độc lập tìm kiếm lỗi tốt hơn và xây dựng hệ thống an toàn hơn cho các sản phẩm như ChatGPT.",
-          "en": ""
-        },
-        "who_can_use": {
-          "vi": "Dành cho các nhà nghiên cứu bảo mật độc lập tham gia chương trình Security Bug Bounty của OpenAI; bài chưa nói giá dịch vụ.",
-          "en": ""
-        }
-      },
-      "access": "free",
-      "summary_status": "ok",
-      "prompt_version": "2"
-    },
-    {
-      "id": "262cfa35f430",
-      "url": "https://openai.com/index/preparing-our-next-security-sprint-to-harden-openai",
-      "source": {
-        "id": "openai",
-        "name": "OpenAI"
-      },
-      "published_at": "2026-11-02T18:00:00Z",
-      "fetched_at": "2026-12-08T08:01:54Z",
-      "category": "policy",
-      "tags": [
-        "openai",
-        "cybersecurity",
-        "bug-bounty"
-      ],
-      "title": {
-        "vi": "OpenAI tăng cường bảo mật và mở rộng hỗ trợ phòng thủ mạng",
-        "en": ""
-      },
-      "summary": {
-        "what_new": {
-          "vi": "OpenAI chuẩn bị đợt kiểm tra bảo mật mới, hợp tác với Cathedral và tăng hơn bốn lần tiền thưởng cho chương trình tìm lỗi.",
-          "en": ""
-        },
-        "what_changed": {
-          "vi": "Việc này giúp dùng mô hình AI tiên tiến để liên tục tìm và vá lỗi hệ thống, đối phó nhanh hơn với các mối đe dọa mạng.",
-          "en": ""
-        },
-        "who_can_use": {
-          "vi": "Dành cho các chuyên gia bảo mật, khách hàng Daybreak và nhà nước; OpenAI hỗ trợ 1 tỷ USD cho bên phòng thủ thiết yếu, bài chưa nói giá.",
-          "en": ""
-        }
-      },
-      "access": "partial",
-      "summary_status": "ok",
-      "prompt_version": "2"
-    },
-    {
-      "id": "de4cf53f9db9",
-      "url": "https://openai.com/index/scaling-git-at-openai",
-      "source": {
-        "id": "openai",
-        "name": "OpenAI"
-      },
-      "published_at": "2026-11-02T15:30:00Z",
-      "fetched_at": "2026-12-08T08:01:54Z",
-      "category": "product",
-      "tags": [
-        "git",
-        "source-control",
-        "infrastructure"
-      ],
-      "title": {
-        "vi": "OpenAI ra mắt Pando để nâng cấp hệ thống quản lý mã nguồn Git",
-        "en": ""
-      },
-      "summary": {
-        "what_new": {
-          "vi": "OpenAI vừa phát triển Pando, một hệ thống phụ trợ mới cho kho mã nguồn Git để xử lý khối lượng công việc lớn từ các tác vụ AI.",
-          "en": ""
-        },
-        "what_changed": {
-          "vi": "Pando giúp giảm độ trễ khi đẩy mã nguồn gần 5 lần và cho phép kỹ sư lẫn AI làm việc song song mà vẫn giữ nguyên giao diện Git quen thuộc.",
-          "en": ""
-        },
-        "who_can_use": {
-          "vi": "Hệ thống này hiện được dùng nội bộ tại OpenAI cho các kỹ sư và công cụ AI; bài chưa nói giá và bài chưa nói rõ cách dùng công khai.",
-          "en": ""
-        }
-      },
-      "access": "none",
-      "summary_status": "ok",
-      "prompt_version": "2"
-    },
-    {
-      "id": "19244c7aa206",
-      "url": "https://openai.com/index/grid-protectors-program",
-      "source": {
-        "id": "openai",
-        "name": "OpenAI"
-      },
-      "published_at": "2026-11-02T15:00:00Z",
-      "fetched_at": "2026-12-09T07:30:43Z",
-      "category": "policy",
-      "tags": [
-        "energy",
-        "grid-protectors",
-        "infrastructure"
-      ],
-      "title": {
-        "vi": "OpenAI công bố chương trình Grid Protectors giúp ổn định lưới điện",
-        "en": ""
-      },
-      "summary": {
-        "what_new": {
-          "vi": "OpenAI ra mắt Grid Protectors Program nhằm giúp các trung tâm dữ liệu tương lai hỗ trợ điện năng ổn định cho cộng đồng.",
-          "en": ""
-        },
-        "what_changed": {
-          "vi": "Chương trình này giúp giảm tiêu thụ điện của trung tâm dữ liệu khi lưới điện quá tải và cung cấp thêm điện từ nguồn dự phòng tại chỗ.",
-          "en": ""
-        },
-        "who_can_use": {
-          "vi": "Dành cho các cơ quan quản lý và công ty điện lực tại các địa điểm đặt trung tâm dữ liệu, bài chưa nói giá.",
-          "en": ""
-        }
-      },
-      "access": "unknown",
-      "summary_status": "ok",
-      "prompt_version": "2"
-    },
-    {
-      "id": "ed4b58253682",
-      "url": "https://openai.com/index/lifeval",
-      "source": {
-        "id": "openai",
-        "name": "OpenAI"
-      },
-      "published_at": "2026-11-02T09:00:00Z",
-      "fetched_at": "2026-12-09T07:30:43Z",
-      "category": "research",
-      "tags": [
-        "openai",
-        "lifeval",
-        "evaluation"
-      ],
-      "title": {
-        "vi": "OpenAI ra mắt LifeVal để đo lường hiệu quả AI trong đời sống",
-        "en": ""
-      },
-      "summary": {
-        "what_new": {
-          "vi": "OpenAI công bố LifeVal, bộ tiêu chuẩn đánh giá AI qua các công việc thực tế trong đời sống hàng ngày như chăm sóc trẻ, tài chính và y tế.",
-          "en": ""
-        },
-        "what_changed": {
-          "vi": "Giúp đo lường khả năng thực hiện việc thay vì chỉ trả lời chat, biến ChatGPT thành trợ lý ảo biết hành động và hoàn thành nhiệm vụ.",
-          "en": ""
-        },
-        "who_can_use": {
-          "vi": "Bài viết chưa nói rõ ai được dùng hay giá cả; bài chưa nói giá.",
-          "en": ""
-        }
-      },
-      "access": "unknown",
-      "summary_status": "ok",
-      "prompt_version": "2"
-    },
-    {
-      "id": "ff138f709a7e",
-      "url": "https://openai.com/index/dan-driscoll-joins-openai",
-      "source": {
-        "id": "openai",
-        "name": "OpenAI"
-      },
-      "published_at": "2026-11-02T00:00:00Z",
-      "fetched_at": "2026-12-09T07:30:43Z",
-      "category": "policy",
-      "tags": [
-        "openai",
-        "national-security",
-        "leadership"
-      ],
-      "title": {
-        "vi": "OpenAI bổ nhiệm Dan Driscoll làm cố vấn an ninh quốc gia",
-        "en": ""
-      },
-      "summary": {
-        "what_new": {
-          "vi": "OpenAI đã bổ nhiệm Dan Driscoll làm Cố vấn cao cấp về Hiện đại hóa An ninh Quốc gia để hỗ trợ sử dụng AI có trách nhiệm.",
-          "en": ""
-        },
-        "what_changed": {
-          "vi": "Vị trí mới này giúp công ty kết nối với các chính phủ và đồng minh nhằm ứng dụng AI tiên tiến vào an ninh mạng và quốc phòng.",
-          "en": ""
-        },
-        "who_can_use": {
-          "vi": "Đây là thông tin tuyển dụng nhân sự cấp cao cho tổ chức và chính phủ, bài chưa nói giá.",
-          "en": ""
-        }
-      },
-      "access": "none",
-      "summary_status": "ok",
-      "prompt_version": "2"
-    },
-    {
-      "id": "598c6194c0d3",
-      "url": "https://openai.com/index/qodo-codex-plugin",
-      "source": {
-        "id": "openai",
-        "name": "OpenAI"
-      },
-      "published_at": "2026-11-02T00:00:00Z",
-      "fetched_at": "2026-12-10T11:07:23Z",
-      "category": "product",
-      "tags": [
-        "qodo",
-        "codex",
-        "code-review"
-      ],
-      "title": {
-        "vi": "Qodo ra mắt plugin cho Codex giúp AI kiểm tra lỗi code thông minh hơn",
-        "en": ""
-      },
-      "summary": {
-        "what_new": {
-          "vi": "Qodo phát hành plugin trên kho ứng dụng Codex, tích hợp ngữ cảnh doanh nghiệp và tiêu chuẩn mã nguồn vào công cụ lập trình AI của OpenAI.",
-          "en": ""
-        },
-        "what_changed": {
-          "vi": "Plugin giúp Codex hiểu quy tắc tổ chức và xem xét sự phụ thuộc giữa các kho lưu trữ code, giúp phát hiện lỗi nghiêm trọng trước khi mở yêu cầu kéo.",
-          "en": ""
-        },
-        "who_can_use": {
-          "vi": "Dành cho các nhà phát triển sử dụng Codex; bài viết không đề cập chi tiết cách truy cập, tài khoản hay mức giá cụ thể.",
           "en": ""
         }
       },
