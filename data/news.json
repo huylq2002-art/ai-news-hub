@@ -1,7 +1,81 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-11T11:57:05Z",
+  "generated_at": "2026-12-12T12:11:47Z",
   "items": [
+    {
+      "id": "a0beaac744c1",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-12-11T19:00:00Z",
+      "fetched_at": "2026-12-12T12:11:47Z",
+      "category": "model_release",
+      "tags": [
+        "gpt-6-3-astra",
+        "openai",
+        "multimodal-ai"
+      ],
+      "title": {
+        "vi": "OpenAI ra mắt GPT-6.3 Astra: Mô hình AI mới thông minh và đa năng hơn",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "OpenAI giới thiệu GPT-6.3 Astra, mô hình AI chủ lực mới giỏi về lập trình, thiết kế và xử lý trực tiếp cả âm thanh lẫn chuyển động hình ảnh.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Mô hình này làm việc thông minh và nhanh hơn, vượt trội các đối thủ trên nhiều bài kiểm tra, đồng thời có thể phân tích video và âm thanh trực tiếp.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Dành cho người dùng ChatGPT Plus, Pro, Business (tăng gấp ba lần hạn mức) và lập trình viên qua API; bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "partial",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "34019ad79910",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "source": {
+        "id": "deepmind",
+        "name": "Google DeepMind"
+      },
+      "published_at": "2026-12-11T14:59:34Z",
+      "fetched_at": "2026-12-12T12:11:47Z",
+      "category": "research",
+      "tags": [
+        "power-grid",
+        "machine-learning",
+        "google-deepmind"
+      ],
+      "title": {
+        "vi": "Google giới thiệu hai mô hình AI giúp giảm quá tải lưới điện",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Google DeepMind ra mắt hai mô hình học máy mới mang tên CANOS-PST và CANOS-Switch nhằm giải quyết tình trạng tắc nghẽn lưới điện trong vài mili-giây.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Các mô hình này tìm ra phương án định tuyến điện nhanh hơn hàng trăm đến hàng nghìn lần so với công cụ truyền thống mà không cần thay đổi nguồn phát điện tốn kém.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Bài viết chưa nói rõ giá và cách dùng cho công chúng; đây hiện là nghiên cứu mới được thử nghiệm trên dữ liệu giả lập và cần đánh giá thêm trước khi áp dụng thực tế.",
+          "en": ""
+        }
+      },
+      "access": "none",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
     {
       "id": "347d71f1c41d",
       "url": "https://huggingface.co/blog/hf-s3ream",
@@ -36,6 +110,80 @@
         }
       },
       "access": "partial",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "e9e709dd7903",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-12-11T00:00:00Z",
+      "fetched_at": "2026-12-12T12:11:47Z",
+      "category": "product",
+      "tags": [
+        "gpt-6-cyber",
+        "mozilla",
+        "firefox"
+      ],
+      "title": {
+        "vi": "Mozilla dùng GPT-6 Cyber tìm 146 lỗi Firefox",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Mozilla đã tạo ra quy trình làm việc tự động với GPT-6 Cyber để quét và tìm ra 146 lỗi trên trình duyệt Firefox chỉ trong khoảng 3 tuần.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Quy trình này giúp kiểm tra mã nguồn, tự động tạo ca kiểm thử và đề xuất bản vá, giúp Mozilla phát hiện và sửa lỗi nhiều gấp khoảng 8 lần so với năm 2025.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Bài viết không nói rõ học sinh hay người dùng phổ thông có thể dùng công cụ này hay không, và bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "51f2b3cffcab",
+      "url": "https://huggingface.co/blog/training-swarms-part-2",
+      "source": {
+        "id": "huggingface",
+        "name": "Hugging Face"
+      },
+      "published_at": "2026-12-11T00:00:00Z",
+      "fetched_at": "2026-12-12T12:11:47Z",
+      "category": "research",
+      "tags": [
+        "multi-agent",
+        "llm",
+        "agents"
+      ],
+      "title": {
+        "vi": "Học cách huấn luyện hệ thống nhiều tác nhân AI giao tiếp hiệu quả",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Bài viết giới thiệu phần 2 của loạt blog về cách huấn luyện hệ thống nhiều tác nhân AI (đa tác nhân) giao tiếp cùng nhau tại nhà.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Giúp tìm hiểu xem việc cho các tác nhân AI trò chuyện và chia sẻ thông tin có thực sự giúp giải quyết công việc tốt hơn hay chỉ tốn thêm tài nguyên tính toán.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Dành cho sinh viên và người mới tò mò về lập trình AI muốn thử nghiệm trên máy tính cá nhân; bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "unknown",
       "summary_status": "ok",
       "prompt_version": "2"
     },
@@ -3451,7 +3599,7 @@
         "name": "OpenAI"
       },
       "published_at": "2026-11-20T00:00:00Z",
-      "fetched_at": "2026-12-07T12:02:03Z",
+      "fetched_at": "2026-12-12T12:11:47Z",
       "category": "model_release",
       "tags": [
         "gpt-6-astra",
@@ -3459,25 +3607,26 @@
         "financial-research"
       ],
       "title": {
-        "vi": "Hebbia thử nghiệm GPT-6 Astra trong nghiên cứu tài chính",
+        "vi": "Hebbia thử nghiệm GPT-6 Astra giúp cải thiện nghiên cứu tài chính",
         "en": ""
       },
       "summary": {
         "what_new": {
-          "vi": "Hebbia đã thử nghiệm mô hình GPT-6 Astra của OpenAI để cải thiện việc tìm nguồn tài liệu và tạo bài thuyết trình cho ngân hàng.",
+          "vi": "Hebbia đã thử nghiệm mô hình GPT-6 Astra để cải thiện việc tìm nguồn tài liệu và tạo bài thuyết trình cho công việc tài chính.",
           "en": ""
         },
         "what_changed": {
-          "vi": "GPT-6 Astra vượt trội hơn các mô hình khác về độ chính xác khi trích dẫn nguồn tài liệu và tạo slide theo đúng yêu cầu.",
+          "vi": "Mô hình này giúp trích dẫn tài liệu chính xác hơn và tự động tạo slide PowerPoint theo đúng yêu cầu, giúp tiết kiệm thời gian làm việc.",
           "en": ""
         },
         "who_can_use": {
-          "vi": "Bài chưa nói rõ ai có thể sử dụng, mức phí hay cách truy cập.",
+          "vi": "Công cụ này hỗ trợ các chuyên gia tài chính làm việc với dữ liệu lớn; bài chưa nói giá và chưa nêu cách dùng cho sinh viên.",
           "en": ""
         }
       },
       "access": "unknown",
-      "summary_status": "ok"
+      "summary_status": "ok",
+      "prompt_version": "2"
     },
     {
       "id": "f4784c304003",
@@ -3487,33 +3636,34 @@
         "name": "OpenAI"
       },
       "published_at": "2026-11-20T00:00:00Z",
-      "fetched_at": "2026-12-07T12:02:03Z",
+      "fetched_at": "2026-12-12T12:11:47Z",
       "category": "research",
       "tags": [
         "medchembench",
-        "openai",
+        "ai-benchmark",
         "drug-discovery"
       ],
       "title": {
-        "vi": "OpenAI giới thiệu MedChemBench để đo lường AI trong nghiên cứu thuốc",
+        "vi": "OpenAI giới thiệu MedChemBench: Bộ bài toán đánh giá AI trong dược hóa học",
         "en": ""
       },
       "summary": {
         "what_new": {
-          "vi": "OpenAI giới thiệu MedChemBench, một bài kiểm tra để đánh giá khả năng đọc cấu trúc phân tử và lý giải kết quả thí nghiệm của các mô hình AI.",
+          "vi": "OpenAI giới thiệu MedChemBench, một bộ bài toán (benchmark) gồm 99 vấn đề từ nghiên cứu khoa học để đánh giá khả năng suy luận của AI trong lĩnh vực dược hóa học.",
           "en": ""
         },
         "what_changed": {
-          "vi": "Bài kiểm tra này đánh giá 4 thành phần gồm cấu trúc phân tử, suy luận khoa học, xếp hạng lựa chọn và dự đoán tính chất từ nghiên cứu thực tế.",
+          "vi": "Bài toán giúp đo lường khả năng đọc cấu trúc phân tử, giải thích kết quả thí nghiệm và dự đoán tính chất hợp chất của AI, giúp phát triển thuốc tốt hơn.",
           "en": ""
         },
         "who_can_use": {
-          "vi": "Bài chưa nói rõ ai có thể sử dụng, có mất phí hay không và dùng ở đâu.",
+          "vi": "Dành cho việc đánh giá các mô hình GPT của OpenAI; bài chưa nói giá, chưa rõ thông tin cho người dùng phổ thông hay sinh viên dùng thử.",
           "en": ""
         }
       },
       "access": "unknown",
-      "summary_status": "ok"
+      "summary_status": "ok",
+      "prompt_version": "2"
     },
     {
       "id": "80d31a6dee29",
@@ -3523,33 +3673,34 @@
         "name": "Hugging Face"
       },
       "published_at": "2026-11-20T00:00:00Z",
-      "fetched_at": "2026-12-07T12:02:03Z",
+      "fetched_at": "2026-12-12T12:11:47Z",
       "category": "model_release",
       "tags": [
-        "mixture-of-experts",
-        "local-ai",
-        "multimodal"
+        "model-release",
+        "multimodal",
+        "local-ai"
       ],
       "title": {
-        "vi": "Inkling 2 Mini: Mô hình AI đa năng chạy máy tính cá nhân",
+        "vi": "Ra mắt mô hình Inkling 2 Mini cho máy tính cá nhân",
         "en": ""
       },
       "summary": {
         "what_new": {
-          "vi": "Ra mắt Inkling 2 Mini, mô hình AI đa phương thức (hiểu chữ và ảnh) với 26 tỷ thông số tổng nhưng chỉ có 3 tỷ thông số hoạt động mỗi token.",
+          "vi": "Thinking Machines Lab vừa ra mắt Inkling 2 Mini, mô hình AI đa phương thức đọc được cả ảnh và chữ với dung lượng 26 tỷ tham số tổng.",
           "en": ""
         },
         "what_changed": {
-          "vi": "Mô hình dùng thủ thuật chạy lặp lại các lớp ở giữa 3 lần để đạt hiệu suất như mô hình lớn hơn, đồng thời hỗ trợ bối cảnh 1 triệu token.",
+          "vi": "Mô hình này lặp lại các lớp ở giữa ba lần để hoạt động hiệu quả như mô hình 48 lớp nhưng chỉ tốn bộ nhớ như mô hình nhỏ, hỗ trợ ngữ cảnh 1 triệu từ.",
           "en": ""
         },
         "who_can_use": {
-          "vi": "Bài chưa nói rõ có bản miễn phí hay không, nhưng cung cấp mã nguồn để chạy cục bộ trên máy tính qua transformers, llama.cpp, MLX và SGLang.",
+          "vi": "Mô hình hỗ trợ chạy cục bộ trên máy cá nhân qua transformers, llama.cpp, MLX và SGLang; bài chưa nói giá.",
           "en": ""
         }
       },
       "access": "unknown",
-      "summary_status": "ok"
+      "summary_status": "ok",
+      "prompt_version": "2"
     },
     {
       "id": "211fbe8009a4",
@@ -7248,154 +7399,6 @@
         }
       },
       "access": "free",
-      "summary_status": "ok",
-      "prompt_version": "2"
-    },
-    {
-      "id": "5afc49da7bd4",
-      "url": "https://huggingface.co/blog/Dharma-AI/dharma-field-extractor",
-      "source": {
-        "id": "huggingface",
-        "name": "Hugging Face"
-      },
-      "published_at": "2026-11-04T17:50:10Z",
-      "fetched_at": "2026-12-08T08:01:54Z",
-      "category": "model_release",
-      "tags": [
-        "dharma-field-extractor",
-        "hugging-face",
-        "ocr"
-      ],
-      "title": {
-        "vi": "Mô hình Dharma Field Extractor trích xuất dữ liệu từ tài liệu",
-        "en": ""
-      },
-      "summary": {
-        "what_new": {
-          "vi": "Hugging Face công bố mô hình Dharma Field Extractor với 2 tỷ tham số, giúp lấy dữ liệu từ hóa đơn, hợp đồng hay giấy tờ thành định dạng JSON.",
-          "en": ""
-        },
-        "what_changed": {
-          "vi": "Mô hình giúp trích xuất thẳng các mục cần thiết với chi phí thấp và độ chính xác cao hơn so với việc dùng các mô hình ngôn ngữ lớn đắt đỏ.",
-          "en": ""
-        },
-        "who_can_use": {
-          "vi": "Sinh viên và người dùng có thể thử trực tiếp trên nền tảng của Hugging Face. Bài viết chưa nói rõ giá và các điều kiện sử dụng thương mại.",
-          "en": ""
-        }
-      },
-      "access": "unknown",
-      "summary_status": "ok",
-      "prompt_version": "2"
-    },
-    {
-      "id": "3a06f84c0f51",
-      "url": "https://openai.com/index/openai-to-acquire-pierre",
-      "source": {
-        "id": "openai",
-        "name": "OpenAI"
-      },
-      "published_at": "2026-11-04T14:30:00Z",
-      "fetched_at": "2026-12-08T08:01:54Z",
-      "category": "product",
-      "tags": [
-        "openai",
-        "pierre",
-        "codex"
-      ],
-      "title": {
-        "vi": "OpenAI mua lại Pierre Computer Company để nâng cấp Codex",
-        "en": ""
-      },
-      "summary": {
-        "what_new": {
-          "vi": "OpenAI thông báo sẽ mua lại Pierre Computer Company, công ty đứng sau Code Storage và các công cụ mã nguồn mở cho lập trình viên.",
-          "en": ""
-        },
-        "what_changed": {
-          "vi": "Giúp cải tiến các công cụ trong ứng dụng Codex, giúp lập trình viên và các trợ lý AI làm việc hiệu quả hơn với mã nguồn.",
-          "en": ""
-        },
-        "who_can_use": {
-          "vi": "Dành cho khách hàng hiện tại của Code Storage và cộng đồng lập trình viên; bài chưa nói giá và thời điểm hoàn tất.",
-          "en": ""
-        }
-      },
-      "access": "unknown",
-      "summary_status": "ok",
-      "prompt_version": "2"
-    },
-    {
-      "id": "a4f4c423c542",
-      "url": "https://openai.com/index/a-thousand-fewer-paths-to-root",
-      "source": {
-        "id": "openai",
-        "name": "OpenAI"
-      },
-      "published_at": "2026-11-04T08:00:00Z",
-      "fetched_at": "2026-12-08T08:01:54Z",
-      "category": "research",
-      "tags": [
-        "linux",
-        "security",
-        "vulnerability"
-      ],
-      "title": {
-        "vi": "OpenAI tạo hệ thống AI tự động tìm và vá lỗi hệ điều hành Linux",
-        "en": ""
-      },
-      "summary": {
-        "what_new": {
-          "vi": "OpenAI phát triển một hệ thống tự động tìm kiếm, khai thác và tạo bản vá lỗi bảo mật trên nhân Linux bằng mô hình AI mới.",
-          "en": ""
-        },
-        "what_changed": {
-          "vi": "Thay vì điều tra thủ công từng lỗi mất nhiều thời gian, hệ thống này giúp quy trình tìm lỗi, kiểm tra và làm bản vá diễn ra tự động với quy mô lớn.",
-          "en": ""
-        },
-        "who_can_use": {
-          "vi": "Đây là nguyên mẫu thử nghiệm nội bộ dành cho nghiên cứu bảo mật và đối tác, chưa phát hành cho công chúng và bài chưa nói giá.",
-          "en": ""
-        }
-      },
-      "access": "none",
-      "summary_status": "ok",
-      "prompt_version": "2"
-    },
-    {
-      "id": "75679f5aa60b",
-      "url": "https://openai.com/index/daybreak-red-aws-govcloud",
-      "source": {
-        "id": "openai",
-        "name": "OpenAI"
-      },
-      "published_at": "2026-11-04T07:00:00Z",
-      "fetched_at": "2026-12-08T08:01:54Z",
-      "category": "product",
-      "tags": [
-        "aws-govcloud",
-        "gpt-5-6-cyber",
-        "cybersecurity"
-      ],
-      "title": {
-        "vi": "GPT-5.6 Cyber có mặt trên AWS GovCloud",
-        "en": ""
-      },
-      "summary": {
-        "what_new": {
-          "vi": "OpenAI đưa mô hình GPT-5.6 Cyber vào AWS GovCloud (US-East) qua nền tảng Daybreak Red trên Amazon Bedrock.",
-          "en": ""
-        },
-        "what_changed": {
-          "vi": "Giúp đội ngũ an ninh chính phủ nghiên cứu lỗ hổng, kiểm tra bảo mật và tìm cách khắc phục ngay trong môi trường AWS quen thuộc.",
-          "en": ""
-        },
-        "who_can_use": {
-          "vi": "Dành cho khách hàng chính phủ và chuyên gia bảo mật đã được duyệt qua AWS và OpenAI; bài chưa nói giá.",
-          "en": ""
-        }
-      },
-      "access": "unknown",
       "summary_status": "ok",
       "prompt_version": "2"
     }
