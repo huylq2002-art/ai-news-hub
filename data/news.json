@@ -1,7 +1,266 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-15T16:26:35Z",
+  "generated_at": "2026-12-16T10:05:39Z",
   "items": [
+    {
+      "id": "c89a305ded37",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "source": {
+        "id": "deepmind",
+        "name": "Google DeepMind"
+      },
+      "published_at": "2026-12-15T18:01:30Z",
+      "fetched_at": "2026-12-16T10:05:39Z",
+      "category": "model_release",
+      "tags": [
+        "lyria-4",
+        "google-deepmind",
+        "music-generation"
+      ],
+      "title": {
+        "vi": "Google giới thiệu Lyria 4: Mô hình tạo nhạc AI hỗ trợ chỉnh sửa chi tiết",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Google ra mắt Lyria 4, mô hình âm nhạc AI mới có khả năng lên kế hoạch bài hát trước khi tạo và cho phép chỉnh sửa từng phần, từng nhạc cụ.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Khác với các AI cũ chỉ tạo ra một đoạn nhạc cố định từ câu lệnh, Lyria 4 cho phép bạn dùng bản thu âm của mình làm gốc và sửa đổi linh hoạt.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Dành cho người dùng Google AI Ultra, lập trình viên qua Gemini API và Google AI Studio, hoặc tại Google Flow Music; bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "partial",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "0eed3d618a97",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "source": {
+        "id": "huggingface",
+        "name": "Hugging Face"
+      },
+      "published_at": "2026-12-15T18:00:53Z",
+      "fetched_at": "2026-12-16T10:05:39Z",
+      "category": "open_source",
+      "tags": [
+        "tabular-data",
+        "nvidia",
+        "open-source"
+      ],
+      "title": {
+        "vi": "NVIDIA ra mắt mô hình AI dự đoán bảng dữ liệu Kumo-Labs TLP",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "NVIDIA và Kumo-Labs phát hành Kumo-Labs Tabular Language Prediction (TLP), mô hình đa phương thức kết hợp AI ngôn ngữ với bảng dữ liệu lớn.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Mô hình giúp AI xử lý các bảng dữ liệu khổng lồ vượt quá giới hạn chữ cái thông thường nhờ kết hợp nền tảng bảng và mô hình ngôn ngữ lớn.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Mô hình nghiên cứu mã nguồn mở trên Hugging Face và GitHub cho mục đích thương mại theo giấy phép OpenMDW-1.1; bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "free",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "3234257a61f6",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-12-15T18:00:00Z",
+      "fetched_at": "2026-12-16T10:05:39Z",
+      "category": "research",
+      "tags": [
+        "superintelligence",
+        "ai-ethics",
+        "decision-making"
+      ],
+      "title": {
+        "vi": "Giới hạn kinh tế của việc ủy quyền quyết định cho AI siêu thông minh",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Bài viết bàn về những giới hạn kinh tế và chi phí giao tiếp khi con người muốn dùng AI siêu thông minh làm cố vấn ra quyết định.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Dù AI có thể đưa ra lời khuyên rất thông minh và nhanh chóng, việc nhận chỉ dẫn liên tục sẽ tốn nhiều thời gian và gây quá tải tinh thần cho con người.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Bài viết dành cho mọi người để suy ngẫm về cách tương lai dùng AI; bài chưa nói giá hay nền tảng thử nghiệm.",
+          "en": ""
+        }
+      },
+      "access": "none",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "4474ad40f155",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-12-15T18:00:00Z",
+      "fetched_at": "2026-12-16T10:05:39Z",
+      "category": "research",
+      "tags": [
+        "ai-security",
+        "vulnerability",
+        "exploit"
+      ],
+      "title": {
+        "vi": "Kỹ thuật tấn công mới dùng AI khai thác lỗi bảo mật",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "OpenAI giới thiệu kỹ thuật lập trình máy kỳ lạ động (dynamic weird machine programming), nơi mô hình AI tự tùy chỉnh mã độc và cách tấn công dựa trên mục tiêu thực tế.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "AI giúp tùy chỉnh mã độc theo trạng thái thực tế của mục tiêu, giúp khai thác lỗi thành công trong mọi thử nghiệm thay vì mất nhiều tuần viết thủ công.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Bài viết không hướng dẫn người dùng cuối sử dụng hay cung cấp công cụ này, mà cảnh báo đội ngũ phòng thủ tích hợp kiểm thử AI; bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "none",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "cfa097ca476c",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "source": {
+        "id": "google-ai",
+        "name": "Google AI"
+      },
+      "published_at": "2026-12-15T18:00:00Z",
+      "fetched_at": "2026-12-16T10:05:39Z",
+      "category": "product",
+      "tags": [
+        "google-flow",
+        "video-generation",
+        "ai-agent"
+      ],
+      "title": {
+        "vi": "Google Flow nâng cấp trợ lý sáng tạo video đa khung hình",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Google giới thiệu trợ lý AI mới trong Google Flow, hỗ trợ lên kế hoạch, tạo, chấm điểm và chỉnh sửa video dài tới 60 giây ngay trong một khung chat.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Giúp người dùng làm việc qua nhiều bước như tạo hình ảnh, thêm giọng đọc, đồng bộ nhạc và chỉnh sửa mục tiêu mà không cần làm lại từ đầu.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Dành cho thuê bao Google AI Ultra trên nền tảng web máy tính từ hôm nay; bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "partial",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "c082269cff0e",
+      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "source": {
+        "id": "deepmind",
+        "name": "Google DeepMind"
+      },
+      "published_at": "2026-12-15T17:53:30Z",
+      "fetched_at": "2026-12-16T10:05:39Z",
+      "category": "research",
+      "tags": [
+        "gemini",
+        "antigravity",
+        "science"
+      ],
+      "title": {
+        "vi": "Gemini 4 và Antigravity giúp các nhà khoa học tăng tốc nghiên cứu",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Google DeepMind chia sẻ các nghiên cứu tình huống mới khi dùng mô hình Gemini trong nền tảng tác tử AI Antigravity để giải quyết các bài toán khoa học lớn.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Giúp các nhà khoa học giải quyết vật lý lượng tử, cải thiện dự đoán cấu trúc protein của AlphaFold và thiết kế enzyme hiệu quả hơn trước.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Hơn 10.000 nhà nghiên cứu đang tham gia chương trình thí điểm truy cập miễn phí; bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "partial",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "4655025a1918",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "source": {
+        "id": "google-ai",
+        "name": "Google AI"
+      },
+      "published_at": "2026-12-15T17:30:00Z",
+      "fetched_at": "2026-12-16T10:05:39Z",
+      "category": "research",
+      "tags": [
+        "gemini",
+        "antigravity",
+        "alphafold"
+      ],
+      "title": {
+        "vi": "Google dùng mô hình Gemini giúp các nhà khoa học tăng tốc nghiên cứu",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Google giới thiệu các trường hợp nghiên cứu mới khi dùng mô hình Gemini trong nền tảng tác tử AI (AI agent platform) Antigravity để giải quyết các bài toán khoa học lớn.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Giúp các nhà khoa học tự động hóa việc viết mã, chạy mô phỏng, giải quyết vật lý lượng tử, dự đoán cấu trúc protein khó và thiết kế enzyme chính xác hơn.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Hơn 10.000 nhà nghiên cứu đang dùng thử qua chương trình thí điểm miễn phí; bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "partial",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
     {
       "id": "ba2aeecae33d",
       "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
@@ -10,29 +269,34 @@
         "name": "Hugging Face"
       },
       "published_at": "2026-12-15T15:47:52Z",
-      "fetched_at": "2026-12-15T16:26:35Z",
-      "category": "other",
-      "tags": [],
+      "fetched_at": "2026-12-16T10:05:39Z",
+      "category": "model_release",
+      "tags": [
+        "robotics",
+        "edge-ai",
+        "hugging-face"
+      ],
       "title": {
-        "vi": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+        "vi": "Ash-Droid: Điều khiển cánh tay robot từ Jetson 8GB với kỹ năng học qua mô phỏng",
         "en": ""
       },
       "summary": {
         "what_new": {
-          "vi": "",
+          "vi": "Hugging Face giới thiệu mô hình Ash-Droid (1,51 tỷ tham số), giúp điều khiển cánh tay robot SO-101 trực tiếp trên bo mạch Jetson Orin Nano Super (8 GB).",
           "en": ""
         },
         "what_changed": {
-          "vi": "",
+          "vi": "Ash-Droid nhỏ hơn 58% và chạy nhanh hơn 1,7 lần so với mô hình gốc π0.5, cho phép robot tự hành động mà không cần máy chủ đám mây hay GPU cồng kềnh.",
           "en": ""
         },
         "who_can_use": {
-          "vi": "",
+          "vi": "Hai mô hình nền tảng Ash-Droid và Ash-Libero đã có trên Hugging Face cho những ai quan tâm, nhưng các bản kiểm tra cho SO-101 chưa được phát hành, bài chưa nói giá.",
           "en": ""
         }
       },
-      "access": "unknown",
-      "summary_status": "fallback"
+      "access": "partial",
+      "summary_status": "ok",
+      "prompt_version": "2"
     },
     {
       "id": "7b1a45eb0a6a",
@@ -146,6 +410,80 @@
       "prompt_version": "2"
     },
     {
+      "id": "ff2380d1c077",
+      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "source": {
+        "id": "deepmind",
+        "name": "Google DeepMind"
+      },
+      "published_at": "2026-12-15T09:55:26Z",
+      "fetched_at": "2026-12-16T10:05:39Z",
+      "category": "model_release",
+      "tags": [
+        "gemini-decision-2",
+        "google-ai-studio",
+        "decision-model"
+      ],
+      "title": {
+        "vi": "Google ra mắt mô hình Gemini Decision 2 xử lý quyết định nhanh",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Google ra mắt Gemini Decision 2, mô hình AI chuyên đưa ra quyết định thay vì viết chữ từng từ một.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Mô hình này chạy nhanh hơn, phản hồi tốt hơn với dữ liệu dài và có giá 0,10 USD cho mỗi 1 triệu token đầu vào.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Bạn có thể dùng thử miễn phí trong Google AI Studio hoặc qua Gemini API và Gemini cho doanh nghiệp.",
+          "en": ""
+        }
+      },
+      "access": "partial",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "b998739adf02",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-12-15T08:00:00Z",
+      "fetched_at": "2026-12-16T10:05:39Z",
+      "category": "product",
+      "tags": [
+        "code-review",
+        "ai",
+        "e-commerce"
+      ],
+      "title": {
+        "vi": "Sàn thương mại Meesho dùng AI kiểm duyệt mã nguồn tự động",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Meesho xây dựng hệ thống mReview bằng GPT-6.1 Sol và Codex SDK để tự động kiểm tra lỗi, bảo mật và hiệu năng mã nguồn.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Hệ thống giúp đọc cả code xung quanh, lọc bỏ cảnh báo giả và tự động duyệt các yêu cầu chỉnh sửa mã nguồn rủi ro thấp.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Hệ thống này dành cho đội ngũ kỹ sư của Meesho; bài chưa nói giá và chưa nói rõ cách dùng cho công chúng.",
+          "en": ""
+        }
+      },
+      "access": "none",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
       "id": "6276ecf02783",
       "url": "https://openai.com/index/enterprise-ai-in-2027",
       "source": {
@@ -216,6 +554,117 @@
         }
       },
       "access": "free",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "1c1029e3ac6a",
+      "url": "https://huggingface.co/blog/diffusersjs",
+      "source": {
+        "id": "huggingface",
+        "name": "Hugging Face"
+      },
+      "published_at": "2026-12-15T00:00:00Z",
+      "fetched_at": "2026-12-16T10:05:39Z",
+      "category": "open_source",
+      "tags": [
+        "diffusers-js",
+        "webgpu",
+        "javascript"
+      ],
+      "title": {
+        "vi": "Ra mắt Diffusers.js: Tạo ảnh, video và nhạc trực tiếp trên trình duyệt",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Hugging Face phát hành Diffusers.js, thư viện JavaScript cho phép chạy các mô hình khuếch tán (tạo ảnh, video, nhạc) ngay trên trình duyệt mà không cần máy chủ.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Giúp chạy các mô hình AI lớn trực tiếp trên GPU cá nhân qua WebGPU mà không cần chuyển đổi định dạng phức tạp hay gửi dữ liệu qua API.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Dành cho lập trình viên và sinh viên, mã nguồn mở trên GitHub, cài đặt qua npm hoặc CDN và bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "free",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "497001d711c5",
+      "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+      "source": {
+        "id": "anthropic",
+        "name": "Anthropic"
+      },
+      "published_at": "2026-12-15T00:00:00Z",
+      "fetched_at": "2026-12-16T10:05:39Z",
+      "category": "policy",
+      "tags": [
+        "ai-safety",
+        "policy",
+        "independent-evaluation"
+      ],
+      "title": {
+        "vi": "Anthropic đề xuất luật đưa chuyên gia độc lập vào công ty AI",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Anthropic đề xuất bảy nguyên tắc cho luật bắt buộc đưa các tổ chức xác minh độc lập (IVOs) vào làm việc bên trong các công ty phát triển AI tiên tiến.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Giúp chính phủ có bằng chứng thực tế từ chuyên gia độc lập để quản lý rủi ro từ các mô hình AI mạnh thay vì chỉ nghe cam kết từ các nhà phát triển.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Dành cho các nhà làm luật và cơ quan chính phủ để tham khảo xây dựng luật trong tương lai; bài chưa nói giá và chưa áp dụng cho người dùng phổ thông.",
+          "en": ""
+        }
+      },
+      "access": "none",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "12a1b36de72c",
+      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "source": {
+        "id": "anthropic",
+        "name": "Anthropic"
+      },
+      "published_at": "2026-12-15T00:00:00Z",
+      "fetched_at": "2026-12-16T10:05:39Z",
+      "category": "policy",
+      "tags": [
+        "anthropic",
+        "openai",
+        "meta"
+      ],
+      "title": {
+        "vi": "Anthropic, OpenAI và Meta triệt phá mạng lưới lừa đảo tuyển binh",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Anthropic, OpenAI và Meta vừa phối hợp phát hiện và chặn một mạng lưới dùng AI cùng mạng xã hội để lừa tuyển người nước ngoài cho quân đội Nga.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Sự phối hợp này giúp các nền tảng vạch trần cách kẻ xấu dùng AI làm phần mềm quản lý, viết kịch bản lừa đảo và tạo ứng dụng theo dõi tân binh.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Báo cáo này dành cho công chúng, nhà nghiên cứu và các chính phủ tham khảo; bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "none",
       "summary_status": "ok",
       "prompt_version": "2"
     },
@@ -6946,450 +7395,6 @@
         },
         "who_can_use": {
           "vi": "Dành cho khách hàng và nhân viên của Singapore Airlines qua các ứng dụng dịch vụ của hãng, bài chưa nói giá.",
-          "en": ""
-        }
-      },
-      "access": "unknown",
-      "summary_status": "ok",
-      "prompt_version": "2"
-    },
-    {
-      "id": "3588ceed4155",
-      "url": "https://openai.com/index/ai-effect-on-freelance-work",
-      "source": {
-        "id": "openai",
-        "name": "OpenAI"
-      },
-      "published_at": "2026-11-10T07:00:00Z",
-      "fetched_at": "2026-12-10T11:07:23Z",
-      "category": "research",
-      "tags": [
-        "openai",
-        "upwork",
-        "freelance"
-      ],
-      "title": {
-        "vi": "Nghiên cứu mới của OpenAI và Upwork về tác động của AI đến việc làm tự do",
-        "en": ""
-      },
-      "summary": {
-        "what_new": {
-          "vi": "OpenAI và Upwork công bố nghiên cứu mới cho thấy nhu cầu thuê nhân sự tự do (freelance) đang thay đổi và các dự án AI có ngân sách lớn hơn.",
-          "en": ""
-        },
-        "what_changed": {
-          "vi": "Các dự án liên quan đến AI thường kết hợp nhiều kỹ năng ít khi đi cùng nhau trước đây, giúp mở rộng phạm vi công việc và tăng số giờ làm việc.",
-          "en": ""
-        },
-        "who_can_use": {
-          "vi": "Nghiên cứu này dành cho những ai muốn tìm hiểu xu hướng thị trường việc làm AI; bài chưa nói giá và chưa nói rõ cách dùng cụ thể.",
-          "en": ""
-        }
-      },
-      "access": "none",
-      "summary_status": "ok",
-      "prompt_version": "2"
-    },
-    {
-      "id": "1ff74ee2cb10",
-      "url": "https://openai.com/index/cogent-security",
-      "source": {
-        "id": "openai",
-        "name": "OpenAI"
-      },
-      "published_at": "2026-11-10T00:00:00Z",
-      "fetched_at": "2026-12-10T11:07:23Z",
-      "category": "product",
-      "tags": [
-        "cybersecurity",
-        "ai-agents",
-        "openai"
-      ],
-      "title": {
-        "vi": "Cogent và OpenAI hợp tác xây dựng hệ thống phòng thủ mạng tự động",
-        "en": ""
-      },
-      "summary": {
-        "what_new": {
-          "vi": "Cogent ra mắt \"Cyber Defense Factories\" sử dụng các mô hình OpenAI để tự động tìm kiếm, điều tra và khắc phục lỗ hổng bảo mật cho doanh nghiệp.",
-          "en": ""
-        },
-        "what_changed": {
-          "vi": "Hệ thống giúp tự động hóa toàn bộ quy trình từ điều tra đến vá lỗi an toàn, giảm 75% thời gian xử lý và tăng gấp 5 lần năng lực sàng lọc lỗ hổng.",
-          "en": ""
-        },
-        "who_can_use": {
-          "vi": "Dành cho các doanh nghiệp và khách hàng của Cogent để tăng cường bảo mật hệ thống; bài chưa nói giá.",
-          "en": ""
-        }
-      },
-      "access": "unknown",
-      "summary_status": "ok",
-      "prompt_version": "2"
-    },
-    {
-      "id": "724fae925148",
-      "url": "https://huggingface.co/blog/hub-gcp-marketplace",
-      "source": {
-        "id": "huggingface",
-        "name": "Hugging Face"
-      },
-      "published_at": "2026-11-10T00:00:00Z",
-      "fetched_at": "2026-12-10T11:07:23Z",
-      "category": "product",
-      "tags": [
-        "hugging-face",
-        "google-cloud",
-        "billing"
-      ],
-      "title": {
-        "vi": "Thanh toán Hugging Face qua tài khoản Google Cloud",
-        "en": ""
-      },
-      "summary": {
-        "what_new": {
-          "vi": "Hugging Face cho phép người dùng liên kết tài khoản tổ chức với Google Cloud để gộp chung chi phí vào hóa đơn Google Cloud.",
-          "en": ""
-        },
-        "what_changed": {
-          "vi": "Giúp doanh nghiệp tránh mất thời gian tạo thẻ tín dụng mới hay thêm nhà cung cấp thanh toán, mọi chi phí đều nằm chung một hóa đơn.",
-          "en": ""
-        },
-        "who_can_use": {
-          "vi": "Dành cho quản trị viên tổ chức trên Hugging Face. Bạn có thể bắt đầu bằng cách đăng ký trên Google Cloud Marketplace và bài chưa nói giá.",
-          "en": ""
-        }
-      },
-      "access": "unknown",
-      "summary_status": "ok",
-      "prompt_version": "2"
-    },
-    {
-      "id": "3229de0d9192",
-      "url": "https://huggingface.co/blog/decision",
-      "source": {
-        "id": "huggingface",
-        "name": "Hugging Face"
-      },
-      "published_at": "2026-11-10T00:00:00Z",
-      "fetched_at": "2026-12-10T11:07:23Z",
-      "category": "model_release",
-      "tags": [
-        "decision-models",
-        "hugging-face",
-        "transformers"
-      ],
-      "title": {
-        "vi": "Mô hình quyết định trên Hugging Face giúp chọn lựa thay vì viết chữ",
-        "en": ""
-      },
-      "summary": {
-        "what_new": {
-          "vi": "Hugging Face giới thiệu mô hình quyết định (decision model), chuyên đánh giá các lựa chọn có sẵn và trả về xác suất thay vì viết văn bản.",
-          "en": ""
-        },
-        "what_changed": {
-          "vi": "Khác với mô hình ngôn ngữ lớn thường viết chữ từng từ, mô hình này giúp ứng dụng chọn đáp án chính xác và tránh lỗi định dạng JSON.",
-          "en": ""
-        },
-        "who_can_use": {
-          "vi": "Học sinh và nhà phát triển có thể thử nghiệm qua thư viện Transformers của Hugging Face, bài chưa nói giá.",
-          "en": ""
-        }
-      },
-      "access": "unknown",
-      "summary_status": "ok",
-      "prompt_version": "2"
-    },
-    {
-      "id": "85a32fe1244f",
-      "url": "https://www.anthropic.com/news/roadshow-launch",
-      "source": {
-        "id": "anthropic",
-        "name": "Anthropic"
-      },
-      "published_at": "2026-11-10T00:00:00Z",
-      "fetched_at": "2026-12-10T11:07:23Z",
-      "category": "policy",
-      "tags": [
-        "anthropic",
-        "ipo",
-        "nasdaq"
-      ],
-      "title": {
-        "vi": "Anthropic chuẩn bị phát hành cổ phiếu lần đầu ra công chúng (IPO)",
-        "en": ""
-      },
-      "summary": {
-        "what_new": {
-          "vi": "Anthropic vừa khởi động đợt chào bán cổ phiếu lần đầu ra công chúng (IPO) với 825 triệu cổ phiếu phổ thông loại A.",
-          "en": ""
-        },
-        "what_changed": {
-          "vi": "Động thái này giúp công ty niêm yết cổ phiếu lên sàn giao dịch Nasdaq Global Select Market dưới mã giao dịch \"ANT\".",
-          "en": ""
-        },
-        "who_can_use": {
-          "vi": "Dành cho các nhà đầu tư theo quy định pháp luật tài chính, bài chưa nói giá.",
-          "en": ""
-        }
-      },
-      "access": "none",
-      "summary_status": "ok",
-      "prompt_version": "2"
-    },
-    {
-      "id": "a98763b80c84",
-      "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
-      "source": {
-        "id": "deepmind",
-        "name": "Google DeepMind"
-      },
-      "published_at": "2026-11-09T19:51:47Z",
-      "fetched_at": "2026-12-08T08:01:54Z",
-      "category": "model_release",
-      "tags": [
-        "robotics",
-        "gemini",
-        "ai"
-      ],
-      "title": {
-        "vi": "Google ra mắt mô hình Gemini Robotics 2.5 giúp robot khéo léo hơn",
-        "en": ""
-      },
-      "summary": {
-        "what_new": {
-          "vi": "Google giới thiệu Gemini Robotics 2.5, mô hình trí tuệ nhân tạo (AI hiểu hình ảnh, ngôn ngữ và điều khiển hành động) giúp robot học kỹ năng nhanh và khéo léo hơn.",
-          "en": ""
-        },
-        "what_changed": {
-          "vi": "Mô hình mới đạt tỷ lệ thành công cao hơn từ 30% đến 100% và hoàn thành việc nhanh hơn 20% đến 30% so với các bản trước, giúp robot làm việc nhà máy đáng tin cậy hơn.",
-          "en": ""
-        },
-        "who_can_use": {
-          "vi": "Mô hình này đang được triển khai cho các đối tác robot của hãng, bài chưa nói giá.",
-          "en": ""
-        }
-      },
-      "access": "unknown",
-      "summary_status": "ok",
-      "prompt_version": "2"
-    },
-    {
-      "id": "9c331579e229",
-      "url": "https://openai.com/index/chatgpt-enterprise-aws-marketplace",
-      "source": {
-        "id": "openai",
-        "name": "OpenAI"
-      },
-      "published_at": "2026-11-09T19:00:00Z",
-      "fetched_at": "2026-12-08T08:01:54Z",
-      "category": "product",
-      "tags": [
-        "chatgpt-enterprise",
-        "aws-marketplace",
-        "openai"
-      ],
-      "title": {
-        "vi": "ChatGPT Enterprise đã có mặt trên AWS Marketplace",
-        "en": ""
-      },
-      "summary": {
-        "what_new": {
-          "vi": "ChatGPT Enterprise giờ đây đã được bán trên AWS Marketplace, giúp doanh nghiệp dễ dàng tìm kiếm và thanh toán.",
-          "en": ""
-        },
-        "what_changed": {
-          "vi": "Giúp các tổ chức dùng chung khoản chi tiêu AWS sẵn có để mua và quản lý ChatGPT Enterprise tiện lợi hơn trước.",
-          "en": ""
-        },
-        "who_can_use": {
-          "vi": "Dành cho các tổ chức và khách hàng AWS; bài chưa nói giá, bạn cần liên hệ nhóm tài khoản OpenAI hoặc AWS để bắt đầu.",
-          "en": ""
-        }
-      },
-      "access": "unknown",
-      "summary_status": "ok",
-      "prompt_version": "2"
-    },
-    {
-      "id": "f37b680abcf7",
-      "url": "https://openai.com/index/control-room",
-      "source": {
-        "id": "openai",
-        "name": "OpenAI"
-      },
-      "published_at": "2026-11-09T13:00:00Z",
-      "fetched_at": "2026-12-08T08:01:54Z",
-      "category": "product",
-      "tags": [
-        "openai",
-        "ai-safety",
-        "infrastructure"
-      ],
-      "title": {
-        "vi": "OpenAI ra mắt Control Room: Hệ thống giám sát và dừng AI",
-        "en": ""
-      },
-      "summary": {
-        "what_new": {
-          "vi": "OpenAI giới thiệu Control Room, hệ thống trung tâm nhằm theo dõi và dừng nhanh các tác vụ nghiên cứu AI khi có vấn đề về an toàn.",
-          "en": ""
-        },
-        "what_changed": {
-          "vi": "Hệ thống giúp dừng đầu ra của mô hình AI trong vòng 35 giây kể từ khi có quyết định can thiệp và tự động ngắt kết nối nếu hệ thống gặp sự cố.",
-          "en": ""
-        },
-        "who_can_use": {
-          "vi": "Hệ thống này được OpenAI triển khai nội bộ cho hạ tầng nghiên cứu của họ; bài chưa nói giá và chưa mở cho công chúng sử dụng.",
-          "en": ""
-        }
-      },
-      "access": "none",
-      "summary_status": "ok",
-      "prompt_version": "2"
-    },
-    {
-      "id": "7b1451fc786c",
-      "url": "https://huggingface.co/blog/amazon/higher-order-pruning-experts",
-      "source": {
-        "id": "huggingface",
-        "name": "Hugging Face"
-      },
-      "published_at": "2026-11-09T12:34:29Z",
-      "fetched_at": "2026-12-08T08:01:54Z",
-      "category": "research",
-      "tags": [
-        "mixture-of-experts",
-        "model-pruning",
-        "llm-optimization"
-      ],
-      "title": {
-        "vi": "Giới thiệu phương pháp HOPE giúp thu gọn mô hình MoE",
-        "en": ""
-      },
-      "summary": {
-        "what_new": {
-          "vi": "Bài viết giới thiệu HOPE (Higher-Order Pruning of Experts), một phương pháp mới giúp cắt tỉa các chuyên gia trong mô hình Mixture-of-Experts.",
-          "en": ""
-        },
-        "what_changed": {
-          "vi": "Phương pháp này tính toán cả sự tương tác giữa các chuyên gia thay vì chỉ đánh giá từng chuyên gia riêng lẻ, giúp đạt kết quả tốt hơn.",
-          "en": ""
-        },
-        "who_can_use": {
-          "vi": "Phương pháp này dành cho nhà nghiên cứu và lập trình viên muốn tối ưu mô hình, bài chưa nói giá và chưa nói rõ nơi sử dụng.",
-          "en": ""
-        }
-      },
-      "access": "unknown",
-      "summary_status": "ok",
-      "prompt_version": "2"
-    },
-    {
-      "id": "23b94c697622",
-      "url": "https://openai.com/index/coderabbit-codex-daybreak",
-      "source": {
-        "id": "openai",
-        "name": "OpenAI"
-      },
-      "published_at": "2026-11-09T08:00:00Z",
-      "fetched_at": "2026-12-08T08:01:54Z",
-      "category": "product",
-      "tags": [
-        "coderabbit",
-        "openai",
-        "ai-coding"
-      ],
-      "title": {
-        "vi": "CodeRabbit dùng mô hình OpenAI để tăng 20 lần lượng phần mềm",
-        "en": ""
-      },
-      "summary": {
-        "what_new": {
-          "vi": "CodeRabbit công bố nền tảng quản trị và bảo mật dùng AI để kiểm tra, vá lỗi và xác thực mã nguồn do tác nhân AI tạo ra.",
-          "en": ""
-        },
-        "what_changed": {
-          "vi": "Giúp CodeRabbit xuất xưởng phần mềm gấp 20 lần với cùng một đội ngũ kỹ sư và dùng nhiều tác nhân AI hơn nhờ chi phí mô hình tốt hơn.",
-          "en": ""
-        },
-        "who_can_use": {
-          "vi": "Dành cho các tổ chức và dự án mã nguồn mở với hơn 20.000 đơn vị đang sử dụng; bài chưa nói giá cụ thể.",
-          "en": ""
-        }
-      },
-      "access": "unknown",
-      "summary_status": "ok",
-      "prompt_version": "2"
-    },
-    {
-      "id": "932fe34bad72",
-      "url": "https://openai.com/index/kuken",
-      "source": {
-        "id": "openai",
-        "name": "OpenAI"
-      },
-      "published_at": "2026-11-09T08:00:00Z",
-      "fetched_at": "2026-12-08T08:01:54Z",
-      "category": "product",
-      "tags": [
-        "openai-api",
-        "manufacturing",
-        "ai-search"
-      ],
-      "title": {
-        "vi": "Kuken Industries dùng AI của OpenAI để tìm bản vẽ cũ trong vài phút",
-        "en": ""
-      },
-      "summary": {
-        "what_new": {
-          "vi": "Kuken Industries đã phối hợp với công ty AI Recursive tạo ra một ứng dụng tìm kiếm bản vẽ tích hợp OpenAI API.",
-          "en": ""
-        },
-        "what_changed": {
-          "vi": "Ứng dụng này giúp kỹ sư tìm bản vẽ trong 4,5 phút thay vì gần một giờ như trước, giảm 90% thời gian tìm kiếm mỗi năm và hạn chế in ấn.",
-          "en": ""
-        },
-        "who_can_use": {
-          "vi": "Công cụ này dành riêng cho các kỹ sư của Kuken Industries để tra cứu kho lưu trữ 70 năm; bài chưa nói giá và không áp dụng cho người dùng phổ thông.",
-          "en": ""
-        }
-      },
-      "access": "none",
-      "summary_status": "ok",
-      "prompt_version": "2"
-    },
-    {
-      "id": "041eb172e023",
-      "url": "https://openai.com/ads/customers/vistaprint",
-      "source": {
-        "id": "openai",
-        "name": "OpenAI"
-      },
-      "published_at": "2026-11-09T00:00:00Z",
-      "fetched_at": "2026-12-08T08:01:54Z",
-      "category": "product",
-      "tags": [
-        "chatgpt-ads",
-        "vistaprint",
-        "digital-marketing"
-      ],
-      "title": {
-        "vi": "VistaPrint dùng quảng cáo ChatGPT để tiếp cận chủ doanh nghiệp nhỏ",
-        "en": ""
-      },
-      "summary": {
-        "what_new": {
-          "vi": "Bài viết chia sẻ cách VistaPrint sử dụng ChatGPT Ads để tiếp cận các chủ doanh nghiệp nhỏ ngay từ khi họ đang định hình ý tưởng quảng bá.",
-          "en": ""
-        },
-        "what_changed": {
-          "vi": "Cách làm này giúp VistaPrint tiếp cận khách hàng mới khi họ chưa biết rõ cần mua sản phẩm in ấn gì, mang lại hiệu quả chi phí tốt hơn so với quảng cáo cũ.",
-          "en": ""
-        },
-        "who_can_use": {
-          "vi": "Dành cho các doanh nghiệp thương mại điện tử muốn quảng cáo trên ChatGPT; bài viết không nói giá hay hướng dẫn cụ thể cho sinh viên trải nghiệm.",
           "en": ""
         }
       },
