@@ -1,7 +1,303 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-16T10:05:39Z",
+  "generated_at": "2026-12-17T03:03:28Z",
   "items": [
+    {
+      "id": "1b0d3f6ab7d7",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "source": {
+        "id": "deepmind",
+        "name": "Google DeepMind"
+      },
+      "published_at": "2026-12-16T20:03:38Z",
+      "fetched_at": "2026-12-17T03:03:28Z",
+      "category": "model_release",
+      "tags": [
+        "gemini-live",
+        "ai-voice",
+        "google-deepmind"
+      ],
+      "title": {
+        "vi": "Google ra mắt Gemini Live 1 và Gemini Live Duplex 1",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Google giới thiệu Gemini Live 1 và Gemini Live Duplex 1 để hỗ trợ hội thoại âm thanh và video theo thời gian thực với giọng nói tự nhiên hơn.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Giúp trò chuyện liền mạch hơn nhờ khả năng nghe, nhìn và nói cùng lúc thay vì phải đợi lượt nói từng bên như trước, bài chưa nói giá.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Bạn có thể dùng Gemini Live 1 trên ứng dụng Gemini di động; cả hai mô hình đều có sẵn trên Google AI Studio và qua Live Interactions API.",
+          "en": ""
+        }
+      },
+      "access": "partial",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "486cd75f8f63",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "source": {
+        "id": "deepmind",
+        "name": "Google DeepMind"
+      },
+      "published_at": "2026-12-16T16:00:35Z",
+      "fetched_at": "2026-12-17T03:03:28Z",
+      "category": "model_release",
+      "tags": [
+        "gemini-titanium",
+        "cybersecurity",
+        "google-deepmind"
+      ],
+      "title": {
+        "vi": "Google ra mắt Gemini Titanium: Mô hình AI chuyên bảo mật mạng",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Google ra mắt Gemini Titanium, mô hình AI tiên tiến chuyên về phòng thủ và bảo mật không gian mạng.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Mô hình này giúp xử lý các quy trình kiểm tra bảo mật phức tạp, tìm lỗi phần mềm và vá lỗi tốt hơn các bản cũ.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Dành cho đối tác được phê duyệt qua tầng Fairwind Beacon; bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "partial",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "49d14c1f92e5",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "source": {
+        "id": "google-ai",
+        "name": "Google AI"
+      },
+      "published_at": "2026-12-16T16:00:00Z",
+      "fetched_at": "2026-12-17T03:03:28Z",
+      "category": "model_release",
+      "tags": [
+        "gemini-titanium",
+        "cybersecurity",
+        "google"
+      ],
+      "title": {
+        "vi": "Google ra mắt Gemini Titanium: Mô hình AI chuyên bảo mật mạng",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Google giới thiệu Gemini Titanium, mô hình an ninh mạng tiên tiến giúp tìm lỗi, vá lỗ hổng và kiểm tra bảo mật (pentesting).",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Giúp tìm nhiều lỗi ẩn hơn, vá lỗi tốt hơn và xử lý các cuộc kiểm tra bảo mật phức tạp nhanh hơn các mô hình thông thường.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Mô hình dành cho đối tác đã được phê duyệt qua tầng Fairwind Beacon với quy trình kiểm duyệt chặt chẽ; bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "none",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "19e31c1d63ba",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "source": {
+        "id": "huggingface",
+        "name": "Hugging Face"
+      },
+      "published_at": "2026-12-16T12:20:44Z",
+      "fetched_at": "2026-12-17T03:03:28Z",
+      "category": "policy",
+      "tags": [
+        "open-source",
+        "ai-security",
+        "policy"
+      ],
+      "title": {
+        "vi": "Hugging Face ra mắt chuỗi bản ghi nhớ về an toàn AI",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Hugging Face ra mắt chuỗi bản ghi nhớ (memo series) nhằm cung cấp giải thích, góc nhìn mã nguồn mở (mã phần mềm được chia sẻ công khai) và đề xuất chính sách về AI.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Việc này giúp đưa góc nhìn từ cộng đồng mã nguồn mở đến các nhà hoạch định chính sách, so sánh lợi ích và rủi ro giữa mô hình mở và đóng về mặt an ninh mạng.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Dành cho nhà nghiên cứu, nhà hoạch định chính sách và cộng đồng; bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "bab42aca1526",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-12-16T00:00:00Z",
+      "fetched_at": "2026-12-17T03:03:28Z",
+      "category": "product",
+      "tags": [
+        "openai",
+        "deutsche-telekom",
+        "ai-assistant"
+      ],
+      "title": {
+        "vi": "Deutsche Telekom ra mắt trợ lý Magenta AI dịch trực tiếp cuộc gọi",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Deutsche Telekom ra mắt trợ lý Magenta AI Assistant, dùng mô hình OpenAI và Codex để dịch lời nói theo thời gian thực ngay trong cuộc gọi di động.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Khách hàng có thể dịch ngôn ngữ trực tiếp qua mạng viễn thông mà không cần cài thêm ứng dụng, máy điện thoại đặc biệt hay mất nhiều thời gian chờ đợi.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Dịch vụ dành cho khách hàng viễn thông của Deutsche Telekom từ tháng 12 năm 2026; bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "4c652b419848",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-12-16T00:00:00Z",
+      "fetched_at": "2026-12-17T03:03:28Z",
+      "category": "product",
+      "tags": [
+        "openai",
+        "daybreak",
+        "cybersecurity"
+      ],
+      "title": {
+        "vi": "Brex thử nghiệm công cụ bảo mật Daybreak của OpenAI",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Brex đang thử nghiệm Daybreak, bộ công cụ an ninh mạng của OpenAI, để đẩy nhanh quá trình đánh giá bảo mật mã nguồn.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Công cụ này giúp kỹ sư giảm cảnh báo giả, lọc đúng vấn đề quan trọng và tiết kiệm thời gian để xử lý các điều tra phức tạp hơn.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Dành cho doanh nghiệp như Brex với các tiêu chuẩn kiểm soát dữ liệu khắt khe, bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "none",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "f258e33b5eb5",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "source": {
+        "id": "huggingface",
+        "name": "Hugging Face"
+      },
+      "published_at": "2026-12-16T00:00:00Z",
+      "fetched_at": "2026-12-17T03:03:28Z",
+      "category": "open_source",
+      "tags": [
+        "tokenizers",
+        "hugging-face",
+        "open-source"
+      ],
+      "title": {
+        "vi": "Hugging Face phát hành thư viện tokenizers v1.0.0",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Hugging Face công bố phiên bản tokenizers v1.0.0, nhanh hơn đến 50 lần so với bản 0.23 trước đó.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Bản mới giúp xử lý văn bản nhanh hơn nhiều, tốn ít bộ nhớ hơn và hỗ trợ chạy trực tiếp trên trình duyệt web nhờ WebAssembly.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Học sinh và lập trình viên có thể dùng miễn phí mã nguồn mở này qua Python, Rust hoặc JavaScript; bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "free",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "03613f4deef3",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "source": {
+        "id": "anthropic",
+        "name": "Anthropic"
+      },
+      "published_at": "2026-12-16T00:00:00Z",
+      "fetched_at": "2026-12-17T03:03:28Z",
+      "category": "open_source",
+      "tags": [
+        "model-hardware-standard",
+        "arm",
+        "anthropic"
+      ],
+      "title": {
+        "vi": "Anthropic và Arm chuẩn hóa phần cứng để AI điều khiển robot an toàn",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Anthropic và Arm hợp tác đưa Tiêu chuẩn Phần cứng Mô hình (MHS) lên nhiều thiết bị, giúp trợ lý AI điều khiển phần cứng an toàn từ một giao diện chung.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Giúp trợ lý AI kết nối và điều khiển nhiều thiết bị hoặc cả đội ngũ robot từ các hãng khác nhau trong nhà máy, kể cả thiết bị nhỏ yếu về bộ nhớ.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "MHS hiện đang ở bản thử nghiệm nghiên cứu với các đối tác và sắp được mã nguồn mở; bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "none",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
     {
       "id": "c89a305ded37",
       "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
@@ -7103,302 +7399,6 @@
         }
       },
       "access": "partial",
-      "summary_status": "ok",
-      "prompt_version": "2"
-    },
-    {
-      "id": "c5fffc8a0cbd",
-      "url": "https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration/",
-      "source": {
-        "id": "google-ai",
-        "name": "Google AI"
-      },
-      "published_at": "2026-11-10T14:00:00Z",
-      "fetched_at": "2026-12-09T07:30:43Z",
-      "category": "product",
-      "tags": [
-        "google",
-        "adobe",
-        "partnership"
-      ],
-      "title": {
-        "vi": "Google và Adobe hợp tác tích hợp công cụ AI và tiện ích vào nhau",
-        "en": ""
-      },
-      "summary": {
-        "what_new": {
-          "vi": "Google và Adobe mở rộng hợp tác đưa công cụ Adobe Acrobat, tính năng chỉnh ảnh và AI vào Google Drive, Gmail, Gemini, Search.",
-          "en": ""
-        },
-        "what_changed": {
-          "vi": "Giúp bạn sửa PDF hoặc làm đồ họa ngay trong ứng dụng Google và Gemini mà không cần chuyển đổi qua lại giữa nhiều phần mềm.",
-          "en": ""
-        },
-        "who_can_use": {
-          "vi": "Dành cho người dùng cá nhân và doanh nghiệp sử dụng các ứng dụng Google và Adobe; bài chưa nói giá.",
-          "en": ""
-        }
-      },
-      "access": "unknown",
-      "summary_status": "ok",
-      "prompt_version": "2"
-    },
-    {
-      "id": "155d33cae726",
-      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare/",
-      "source": {
-        "id": "google-ai",
-        "name": "Google AI"
-      },
-      "published_at": "2026-11-10T13:00:00Z",
-      "fetched_at": "2026-12-09T07:30:43Z",
-      "category": "product",
-      "tags": [
-        "google-cloud",
-        "gemini",
-        "healthcare"
-      ],
-      "title": {
-        "vi": "Google Cloud ra mắt Gemini hỗ trợ y tế",
-        "en": ""
-      },
-      "summary": {
-        "what_new": {
-          "vi": "Google Cloud ra mắt Gemini cho y tế, một giải pháp AI kết nối các hệ thống dữ liệu rời rạc gồm lâm sàng, vận hành và quản lý.",
-          "en": ""
-        },
-        "what_changed": {
-          "vi": "Công cụ này giúp bác sĩ xử lý các quy trình phức tạp như tổng hợp hồ sơ bệnh án và duyệt bảo hiểm, giảm bớt gánh nặng giấy tờ hàng tuần.",
-          "en": ""
-        },
-        "who_can_use": {
-          "vi": "Giải pháp này đang ra mắt bản xem thử cùng các đối tác; bài chưa nói giá, bạn có thể tìm hiểu thêm trên blog của Cloud.",
-          "en": ""
-        }
-      },
-      "access": "unknown",
-      "summary_status": "ok",
-      "prompt_version": "2"
-    },
-    {
-      "id": "428ac4b42c0b",
-      "url": "https://deepmind.google/blog/introducing-alphaproof-code/",
-      "source": {
-        "id": "deepmind",
-        "name": "Google DeepMind"
-      },
-      "published_at": "2026-11-10T12:02:28Z",
-      "fetched_at": "2026-12-09T07:30:43Z",
-      "category": "research",
-      "tags": [
-        "alphaproof-code",
-        "formal-verification",
-        "signal-protocol"
-      ],
-      "title": {
-        "vi": "AlphaProof Code: AI giúp kiểm tra độ an toàn của mã nguồn mã hóa",
-        "en": ""
-      },
-      "summary": {
-        "what_new": {
-          "vi": "Google DeepMind giới thiệu AlphaProof Code, một hệ thống AI (agentic framework) dùng để kiểm tra toán học độ an toàn của mã nguồn.",
-          "en": ""
-        },
-        "what_changed": {
-          "vi": "Hệ thống giúp tự động chứng minh mã chạy đúng không lỗi trong thời gian ngắn hơn nhiều so với phương pháp thủ công truyền thống.",
-          "en": ""
-        },
-        "who_can_use": {
-          "vi": "Google DeepMind đã mã nguồn mở (open source) các tài liệu xác thực cho cộng đồng; bài chưa nói giá.",
-          "en": ""
-        }
-      },
-      "access": "free",
-      "summary_status": "ok",
-      "prompt_version": "2"
-    },
-    {
-      "id": "46ecb159c153",
-      "url": "https://openai.com/index/helping-caregivers-use-ai-in-everyday-life",
-      "source": {
-        "id": "openai",
-        "name": "OpenAI"
-      },
-      "published_at": "2026-11-10T12:00:00Z",
-      "fetched_at": "2026-12-10T11:07:23Z",
-      "category": "product",
-      "tags": [
-        "chatgpt",
-        "openai",
-        "healthcare"
-      ],
-      "title": {
-        "vi": "OpenAI tổ chức workshop ChatGPT miễn phí cho người chăm sóc bệnh nhân",
-        "en": ""
-      },
-      "summary": {
-        "what_new": {
-          "vi": "OpenAI phối hợp với các tổ chức y tế tổ chức chuỗi workshop mang tên AI Skills Jam tại 5 thành phố ở Mỹ.",
-          "en": ""
-        },
-        "what_changed": {
-          "vi": "Giúp người chăm sóc bệnh nhân tự tin dùng ChatGPT để sắp xếp lịch trình, tìm nguồn lực cộng đồng và tóm tắt tài liệu.",
-          "en": ""
-        },
-        "who_can_use": {
-          "vi": "Dành cho người chăm sóc cá nhân, gia đình và tổ chức y tế tại các sự kiện trực tiếp; bài chưa nói giá.",
-          "en": ""
-        }
-      },
-      "access": "free",
-      "summary_status": "ok",
-      "prompt_version": "2"
-    },
-    {
-      "id": "51d2fad24045",
-      "url": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
-      "source": {
-        "id": "deepmind",
-        "name": "Google DeepMind"
-      },
-      "published_at": "2026-11-10T11:13:04Z",
-      "fetched_at": "2026-12-10T11:07:23Z",
-      "category": "open_source",
-      "tags": [
-        "datasets",
-        "weather",
-        "ai"
-      ],
-      "title": {
-        "vi": "Google DeepMind mở dữ liệu thời tiết SatWeave và PARDIG",
-        "en": ""
-      },
-      "summary": {
-        "what_new": {
-          "vi": "Google DeepMind phát hành hai bộ dữ liệu nền tảng SatWeave và PARDIG để hỗ trợ nghiên cứu thời tiết và khí hậu.",
-          "en": ""
-        },
-        "what_changed": {
-          "vi": "SatWeave cung cấp ảnh vệ tinh cập nhật hàng giờ giúp mô hình dự báo linh hoạt hơn, còn PARDIG giúp dự đoán lượng mưa chính xác ở mọi nơi trên Trái Đất.",
-          "en": ""
-        },
-        "who_can_use": {
-          "vi": "Các nhà nghiên cứu và lập trình viên có thể dùng miễn phí trên Google Cloud Storage và Google Earth Engine, bài chưa nói giá.",
-          "en": ""
-        }
-      },
-      "access": "free",
-      "summary_status": "ok",
-      "prompt_version": "2"
-    },
-    {
-      "id": "5ca4dc7b6d88",
-      "url": "https://openai.com/index/introducing-businesses-chatgpt",
-      "source": {
-        "id": "openai",
-        "name": "OpenAI"
-      },
-      "published_at": "2026-11-10T10:00:00Z",
-      "fetched_at": "2026-12-10T11:07:23Z",
-      "category": "product",
-      "tags": [
-        "chatgpt",
-        "business-hub",
-        "business-agent"
-      ],
-      "title": {
-        "vi": "OpenAI ra mắt tính năng Businesses trong ChatGPT cho doanh nghiệp",
-        "en": ""
-      },
-      "summary": {
-        "what_new": {
-          "vi": "OpenAI giới thiệu Businesses trong ChatGPT và Business Hub giúp doanh nghiệp cập nhật thông tin và tạo trợ lý ảo trả lời khách hàng.",
-          "en": ""
-        },
-        "what_changed": {
-          "vi": "Giúp doanh nghiệp kết nối trực tiếp với người dùng ChatGPT khi họ tìm kiếm sản phẩm, đồng thời cung cấp thống kê tương tác bảo mật.",
-          "en": ""
-        },
-        "who_can_use": {
-          "vi": "Dành cho các doanh nghiệp thương mại điện tử và dịch vụ trực tuyến đủ điều kiện tại Mỹ và quốc tế; bài chưa nói giá.",
-          "en": ""
-        }
-      },
-      "access": "unknown",
-      "summary_status": "ok",
-      "prompt_version": "2"
-    },
-    {
-      "id": "01a8528fa117",
-      "url": "https://openai.com/index/closing-ai-guidance-gap-education",
-      "source": {
-        "id": "openai",
-        "name": "OpenAI"
-      },
-      "published_at": "2026-11-10T09:00:00Z",
-      "fetched_at": "2026-12-10T11:07:23Z",
-      "category": "research",
-      "tags": [
-        "education",
-        "ai-literacy",
-        "openai"
-      ],
-      "title": {
-        "vi": "OpenAI công bố báo cáo mới về hướng dẫn sử dụng AI trong giáo dục",
-        "en": ""
-      },
-      "summary": {
-        "what_new": {
-          "vi": "OpenAI công bố báo cáo mới từ nghiên cứu của ThinkYoung và các mối quan hệ đối tác giáo dục tại khu vực EMEA.",
-          "en": ""
-        },
-        "what_changed": {
-          "vi": "Báo cáo giúp các chính phủ và trường học hiểu rõ cách hỗ trợ giáo viên và thu hẹp khoảng cách hướng dẫn AI cho học sinh.",
-          "en": ""
-        },
-        "who_can_use": {
-          "vi": "Dành cho các nhà quản lý giáo dục, chính phủ và trường học; bài chưa nói giá.",
-          "en": ""
-        }
-      },
-      "access": "unknown",
-      "summary_status": "ok",
-      "prompt_version": "2"
-    },
-    {
-      "id": "4e3e5904c85a",
-      "url": "https://openai.com/index/singapore-airlines-travel-work",
-      "source": {
-        "id": "openai",
-        "name": "OpenAI"
-      },
-      "published_at": "2026-11-10T08:00:00Z",
-      "fetched_at": "2026-12-10T11:07:23Z",
-      "category": "product",
-      "tags": [
-        "openai",
-        "customer-service",
-        "travel"
-      ],
-      "title": {
-        "vi": "Singapore Airlines ứng dụng công nghệ OpenAI nâng cấp dịch vụ",
-        "en": ""
-      },
-      "summary": {
-        "what_new": {
-          "vi": "Hãng hàng không Singapore Airlines dùng công nghệ và API của OpenAI để nâng cấp chatbot Kris, tính năng gợi ý chuyến bay và công cụ nội bộ.",
-          "en": ""
-        },
-        "what_changed": {
-          "vi": "Thay vì dùng hệ thống cũ phải viết trước mọi kịch bản, AI giúp chatbot hiểu ngôn ngữ tự nhiên, tăng gấp đôi mức độ hài lòng của khách hàng.",
-          "en": ""
-        },
-        "who_can_use": {
-          "vi": "Dành cho khách hàng và nhân viên của Singapore Airlines qua các ứng dụng dịch vụ của hãng, bài chưa nói giá.",
-          "en": ""
-        }
-      },
-      "access": "unknown",
       "summary_status": "ok",
       "prompt_version": "2"
     }
