@@ -1,7 +1,377 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-18T01:57:36Z",
+  "generated_at": "2026-12-19T01:55:17Z",
   "items": [
+    {
+      "id": "2311d667b147",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "source": {
+        "id": "google-ai",
+        "name": "Google AI"
+      },
+      "published_at": "2026-12-18T16:00:00Z",
+      "fetched_at": "2026-12-19T01:55:17Z",
+      "category": "model_release",
+      "tags": [
+        "google",
+        "gemini",
+        "ai-research"
+      ],
+      "title": {
+        "vi": "Tổng kết năm 2026 của Google: Các đột phá nghiên cứu AI",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Google công bố nhiều mô hình Gemini mới, mô hình thế giới Genie 4, chip TPU thế hệ thứ 8 và máy tính lượng tử cho MIT.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Giúp người dùng tối ưu chi phí và tốc độ, hỗ trợ robot khéo léo hơn và tăng tốc nghiên cứu khoa học.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Một số mô hình mở nguồn như Gemma 4 phục vụ nhà phát triển, còn Gemini Titanium triển khai cho đối tác qua Fairwind Beacon.",
+          "en": ""
+        }
+      },
+      "access": "partial",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "7937d54a3be5",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-12-18T11:30:00Z",
+      "fetched_at": "2026-12-19T01:55:17Z",
+      "category": "research",
+      "tags": [
+        "ai-agents",
+        "research-oversight",
+        "openai"
+      ],
+      "title": {
+        "vi": "Nghiên cứu của OpenAI về sự kiểm soát của con người với AI",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "OpenAI công bố báo cáo về việc các trợ lý AI tự đưa ra quyết định thiết kế nghiên cứu và mức độ con người giám sát chúng.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Giúp đo lường tần suất AI tự quyết định thay vì chỉ thực hiện thí nghiệm, đồng thời đánh giá mức độ hiểu biết của nhà nghiên cứu về AI.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Dành cho nội bộ nhân sự và nhà nghiên cứu tại OpenAI; bài chưa nói giá và không phát hành cho công chúng.",
+          "en": ""
+        }
+      },
+      "access": "none",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "d7e1ba763c15",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-12-18T08:00:00Z",
+      "fetched_at": "2026-12-19T01:55:17Z",
+      "category": "product",
+      "tags": [
+        "intelligent-ui",
+        "chatgpt",
+        "ui-rendering"
+      ],
+      "title": {
+        "vi": "OpenAI ra mắt hệ thống Intelligent UI giúp ChatGPT tạo giao diện riêng",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "OpenAI giới thiệu Intelligent UI, hệ thống cho phép ChatGPT tạo giao diện người dùng tùy chỉnh cho từng câu trả lời thay vì chỉ dùng văn bản Markdown.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Hệ thống này giúp câu trả lời trực quan, tương tác tốt hơn và chạy nhanh trên mọi nền tảng mà không bị chậm hay lỗi như khi dùng HTML thông thường.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Dành cho người dùng ChatGPT, nhưng bài chưa nói rõ chi tiết giá cả hay cách dùng cụ thể cho từng đối tượng.",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "3aeade938fba",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-12-18T08:00:00Z",
+      "fetched_at": "2026-12-19T01:55:17Z",
+      "category": "model_release",
+      "tags": [
+        "gpt-live-1-2",
+        "openai",
+        "full-duplex-video"
+      ],
+      "title": {
+        "vi": "OpenAI ra mắt GPT-Live-1.2 hỗ trợ video và giọng nói thời gian thực",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "OpenAI ra mắt GPT-Live-1.2, mẫu giọng nói thông minh nhất với khả năng hỗ trợ video và chia sẻ màn hình trực tiếp cùng lúc.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Mô hình này giúp người dùng vừa nói chuyện vừa truyền video trực tiếp để nhận hướng dẫn từng bước, dịch văn bản hoặc sửa lỗi thiết bị theo thời gian thực.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Người dùng Plus, Pro, Business và Enterprise có sẵn tính năng này trên iOS và Android; bản Free dùng GPT-Live-1.2 Quip, bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "partial",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "e86c773126ef",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "source": {
+        "id": "huggingface",
+        "name": "Hugging Face"
+      },
+      "published_at": "2026-12-18T05:00:13Z",
+      "fetched_at": "2026-12-19T01:55:17Z",
+      "category": "research",
+      "tags": [
+        "nvidia",
+        "asr",
+        "arabic"
+      ],
+      "title": {
+        "vi": "Dùng lệnh tiếng Arab giúp mô hình Nemotron 3.5 Transcribe tốt hơn",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Bài viết thử nghiệm mô hình AI NVIDIA Nemotron 3.5 Transcribe khi dùng câu lệnh bằng tiếng Anh so với tiếng Arab.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Dùng lệnh tiếng Arab giúp giảm lỗi phiên âm tiếng Arab rõ rệt và hạn chế tình trạng mô hình viết nhầm sang chữ Tamil hay các chữ khác.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Dành cho nhà nghiên cứu và lập trình viên thử nghiệm trên bộ dữ liệu SADA; bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "82e2ef08ecd1",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-12-18T00:00:00Z",
+      "fetched_at": "2026-12-19T01:55:17Z",
+      "category": "product",
+      "tags": [
+        "chatgpt",
+        "codex",
+        "automation"
+      ],
+      "title": {
+        "vi": "Công ty Abundance Wealth Counselors ứng dụng AI để làm việc",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Công ty Abundance Wealth Counselors dùng ChatGPT, Codex và trợ lý dot (Cayde) để tự động hóa thủ tục giấy tờ.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Cách này giúp rút ngắn thời gian làm việc hàng giờ xuống còn vài phút và tự động phát hiện lỗi trong tài liệu.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Công cụ này dành cho doanh nghiệp và nhân sự trong công ty; bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "d0c14dbf5a76",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-12-18T00:00:00Z",
+      "fetched_at": "2026-12-19T01:55:17Z",
+      "category": "product",
+      "tags": [
+        "code-review",
+        "gpt-6",
+        "qodo"
+      ],
+      "title": {
+        "vi": "Qodo nâng cấp AI giúp review code nhanh hơn và chính xác hơn",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Qodo công bố kết quả dùng các mô hình GPT-5.6 và GPT-6, giúp tăng tốc độ review code, giảm token và phát hiện nhiều lỗi thực tế hơn.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "GPT-5.6 nhanh gấp 1.5 lần và tốn ít token hơn GPT-5.5, trong khi dòng GPT-6 giúp tăng 20% lượng lỗi mà lập trình viên thực sự xử lý.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Dành cho khách hàng doanh nghiệp qua nền tảng Qodo và plugin Qodo cho Codex; bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "73dd2a7b8870",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-12-18T00:00:00Z",
+      "fetched_at": "2026-12-19T01:55:17Z",
+      "category": "product",
+      "tags": [
+        "chatgpt",
+        "marketing",
+        "openai"
+      ],
+      "title": {
+        "vi": "OpenAI giới thiệu tính năng ChatGPT for Marketing",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "OpenAI ra mắt plugin ChatGPT for Marketing giúp kết nối ChatGPT với các công cụ làm việc và dữ liệu chiến dịch.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Giúp các nhóm nhỏ lên kế hoạch, tạo và đo lường chiến dịch dễ dàng hơn bằng cách tự động áp dụng tài liệu và hướng dẫn thương hiệu sẵn có.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Dành cho người dùng cài đặt plugin này trong ChatGPT và kết nối công cụ; tính khả dụng tùy thuộc vào gói dịch vụ và bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "d89c0cd582d7",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-12-18T00:00:00Z",
+      "fetched_at": "2026-12-19T01:55:17Z",
+      "category": "research",
+      "tags": [
+        "openai",
+        "etched",
+        "hardware"
+      ],
+      "title": {
+        "vi": "OpenAI và Etched tối ưu hóa tốc độ AI",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "OpenAI và Etched hợp tác giúp AI tự động tạo và tối ưu hóa phần mềm suy luận cho phần cứng mới chỉ trong vài giờ.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Giúp tăng tốc độ xử lý dữ liệu đầu vào và tạo văn bản trên phần cứng Etched vượt mức kỹ sư làm thủ công, bài chưa nói giá.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Đây là kết quả nghiên cứu hợp tác giữa OpenAI và Etched, bài chưa nói rõ đối tượng phổ thông có dùng được không.",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "2bce7c1a0227",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "source": {
+        "id": "huggingface",
+        "name": "Hugging Face"
+      },
+      "published_at": "2026-12-18T00:00:00Z",
+      "fetched_at": "2026-12-19T01:55:17Z",
+      "category": "model_release",
+      "tags": [
+        "qwen4",
+        "lora",
+        "coding-agent"
+      ],
+      "title": {
+        "vi": "Bộ chuyển đổi Qwen4-35B-A3B-pi-adapted giúp lập trình hiệu quả hơn",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Bài viết ra mắt Qwen4-35B-A3B-pi-adapted, bộ chuyển đổi LoRA dùng một trọng số cho mọi mức độ tư duy trong tác vụ lập trình của agent.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Giúp mô hình dùng ít token đầu ra hơn nhưng vẫn đạt độ chính xác cao khi giải quyết các bài toán lập trình khó so với bản gốc.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Bạn có thể tải bộ chuyển đổi hoặc chạy GGUF cục bộ bằng llama.cpp, bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "free",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
     {
       "id": "59f1bf3e6f68",
       "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
@@ -2918,6 +3288,43 @@
         },
         "who_can_use": {
           "vi": "Mọi người có thể dùng thử miễn phí hoặc có trả phí trên ứng dụng Gemini, Google AI Studio, Adobe, Figma và nhiều nền tảng khác; bài chưa nói giá cụ thể.",
+          "en": ""
+        }
+      },
+      "access": "partial",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "d0e0c3863b68",
+      "url": "https://deepmind.google/blog/introducing-gemini-helium/",
+      "source": {
+        "id": "deepmind",
+        "name": "Google DeepMind"
+      },
+      "published_at": "2026-12-08T14:20:38Z",
+      "fetched_at": "2026-12-19T01:55:17Z",
+      "category": "model_release",
+      "tags": [
+        "gemini",
+        "google",
+        "ai-model"
+      ],
+      "title": {
+        "vi": "Google ra mắt Gemini Helium: Nhanh hơn, rẻ hơn và thông minh hơn",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Google ra mắt mô hình AI Gemini Helium, tối ưu cho tốc độ, hiệu quả chi phí và các tác vụ phức tạp.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Helium mạnh hơn Gemini Hydrogen nhưng có độ trễ và chi phí thấp hơn, đồng thời chạy nhanh hơn và tiết kiệm token hơn.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Dành cho nhà phát triển, doanh nghiệp và người dùng qua Gemini API, Google AI Studio, ứng dụng Gemini và các gói trả phí với giá 1,50 USD/triệu token đầu vào.",
           "en": ""
         }
       },
@@ -6992,413 +7399,6 @@
         }
       },
       "access": "free",
-      "summary_status": "ok",
-      "prompt_version": "2"
-    },
-    {
-      "id": "5bf4951adbe9",
-      "url": "https://openai.com/index/introducing-chatgpt-wallet",
-      "source": {
-        "id": "openai",
-        "name": "OpenAI"
-      },
-      "published_at": "2026-11-13T15:00:00Z",
-      "fetched_at": "2026-12-07T14:15:09Z",
-      "category": "product",
-      "tags": [
-        "chatgpt-wallet",
-        "agentic-commerce",
-        "openai"
-      ],
-      "title": {
-        "vi": "OpenAI giới thiệu ChatGPT Wallet giúp trợ lý AI thanh toán an toàn",
-        "en": ""
-      },
-      "summary": {
-        "what_new": {
-          "vi": "OpenAI ra mắt ChatGPT Wallet, cho phép trợ lý AI thanh toán mua hàng thay người dùng mà không cần lộ thông tin thẻ thực tế.",
-          "en": ""
-        },
-        "what_changed": {
-          "vi": "Giúp người dùng hoàn tất mua sắm ngay trong ChatGPT và phê duyệt từng giao dịch bằng sinh trắc học như Face ID hoặc vân tay.",
-          "en": ""
-        },
-        "who_can_use": {
-          "vi": "Tính năng này ban đầu dành cho thuê bao ChatGPT Pro tại Mỹ; bài chưa nói giá.",
-          "en": ""
-        }
-      },
-      "access": "partial",
-      "summary_status": "ok",
-      "prompt_version": "2"
-    },
-    {
-      "id": "d1318183fe17",
-      "url": "https://openai.com/business/customer-stories/shield",
-      "source": {
-        "id": "openai",
-        "name": "OpenAI"
-      },
-      "published_at": "2026-11-13T08:00:00Z",
-      "fetched_at": "2026-12-07T14:15:09Z",
-      "category": "product",
-      "tags": [
-        "openai",
-        "gpt-6-astra",
-        "it-support"
-      ],
-      "title": {
-        "vi": "Shield dùng OpenAI GPT-6 Astra giúp kỹ thuật viên tự động hóa hệ thống cũ",
-        "en": ""
-      },
-      "summary": {
-        "what_new": {
-          "vi": "Shield tích hợp mô hình GPT-6 Astra vào nền tảng Forge để các tác nhân AI tự động điều hướng các cổng thông tin và trang web cũ.",
-          "en": ""
-        },
-        "what_changed": {
-          "vi": "AI có thể tự đăng nhập và thao tác trên giao diện cũ mà không cần lập trình kết nối (API), nhanh hơn 35-40% so với mô hình trước.",
-          "en": ""
-        },
-        "who_can_use": {
-          "vi": "Dành cho các nhà cung cấp dịch vụ công nghệ thông tin sử dụng nền tảng Shield; bài chưa nói giá và cách dùng cho cá nhân.",
-          "en": ""
-        }
-      },
-      "access": "unknown",
-      "summary_status": "ok",
-      "prompt_version": "2"
-    },
-    {
-      "id": "5b0f73df89a6",
-      "url": "https://openai.com/business/customer-stories/amplitude",
-      "source": {
-        "id": "openai",
-        "name": "OpenAI"
-      },
-      "published_at": "2026-11-12T20:00:00Z",
-      "fetched_at": "2026-12-07T14:15:09Z",
-      "category": "product",
-      "tags": [
-        "amplitude",
-        "openai",
-        "product-agent"
-      ],
-      "title": {
-        "vi": "Amplitude dùng AI của OpenAI để tạo ra trợ lý Wave nâng cấp sản phẩm",
-        "en": ""
-      },
-      "summary": {
-        "what_new": {
-          "vi": "Amplitude ra mắt Wave, trợ lý sản phẩm chủ động dùng các mô hình OpenAI như GPT-6.1 Sol, GPT-6 Luna và GPT-Image-2.5 Flare.",
-          "en": ""
-        },
-        "what_changed": {
-          "vi": "Giúp các nhóm rút ngắn thời gian cải tiến sản phẩm từ khoảng một tháng xuống còn 1 đến 2 ngày, đồng thời tự động hóa việc phân tích và lập kế hoạch.",
-          "en": ""
-        },
-        "who_can_use": {
-          "vi": "Khách hàng các ngành đang dùng Wave bản thử nghiệm (beta); bài chưa nói giá.",
-          "en": ""
-        }
-      },
-      "access": "partial",
-      "summary_status": "ok",
-      "prompt_version": "2"
-    },
-    {
-      "id": "a88bddb17214",
-      "url": "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite",
-      "source": {
-        "id": "huggingface",
-        "name": "Hugging Face"
-      },
-      "published_at": "2026-11-12T19:07:35Z",
-      "fetched_at": "2026-12-07T14:15:09Z",
-      "category": "model_release",
-      "tags": [
-        "llmon",
-        "granite",
-        "markup-language"
-      ],
-      "title": {
-        "vi": "Giới thiệu LLMON và các mô hình Granite mới hỗ trợ ngôn ngữ này",
-        "en": ""
-      },
-      "summary": {
-        "what_new": {
-          "vi": "Bài viết ra mắt LLMON, ngôn ngữ đánh dấu dành riêng cho mô hình ngôn ngữ (AI hiểu và viết chữ), cùng hai mô hình thử nghiệm granite-4.1-3b-LLMON-preview và granite-4.1-8b-LLMON-preview.",
-          "en": ""
-        },
-        "what_changed": {
-          "vi": "LLMON giúp phân định rõ ràng giữa lệnh và dữ liệu bằng thẻ đặc biệt thay vì dùng định dạng JSON. Nhờ đó, AI ít bị tấn công đánh cắp dữ liệu và xử lý chính xác hơn mà không cần đoán cấu trúc.",
-          "en": ""
-        },
-        "who_can_use": {
-          "vi": "Học sinh và nhà phát triển có thể thử nghiệm qua GitHub, kho công cụ LLMON và ứng dụng Mellea. Bài viết chưa nói giá.",
-          "en": ""
-        }
-      },
-      "access": "unknown",
-      "summary_status": "ok",
-      "prompt_version": "2"
-    },
-    {
-      "id": "4bad5afe01a1",
-      "url": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
-      "source": {
-        "id": "deepmind",
-        "name": "Google DeepMind"
-      },
-      "published_at": "2026-11-12T18:00:50Z",
-      "fetched_at": "2026-12-07T14:15:09Z",
-      "category": "model_release",
-      "tags": [
-        "gemini",
-        "google",
-        "ai-model"
-      ],
-      "title": {
-        "vi": "Google ra mắt Gemini 4 Hydrogen: Mô hình AI nhanh, tối ưu cho lập trình",
-        "en": ""
-      },
-      "summary": {
-        "what_new": {
-          "vi": "Google giới thiệu mô hình Gemini 4 Hydrogen, tập trung vào tốc độ và hiệu suất cao cho việc lập trình và tác vụ tự động (agentic workflows).",
-          "en": ""
-        },
-        "what_changed": {
-          "vi": "Mô hình này giúp xử lý công việc hằng ngày nhanh hơn, giảm lỗi và chạy mượt mà trên nhiều cấp độ tư duy từ thấp đến cao.",
-          "en": ""
-        },
-        "who_can_use": {
-          "vi": "Dành cho mọi người qua Google AI Studio, Gemini API, ứng dụng Gemini, Google Search và các gói trả phí. Giá là 1,50 USD/triệu token đầu vào và 7,50 USD/triệu token đầu ra.",
-          "en": ""
-        }
-      },
-      "access": "partial",
-      "summary_status": "ok",
-      "prompt_version": "2"
-    },
-    {
-      "id": "459a57b4750a",
-      "url": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
-      "source": {
-        "id": "google-ai",
-        "name": "Google AI"
-      },
-      "published_at": "2026-11-12T18:00:00Z",
-      "fetched_at": "2026-12-07T14:15:09Z",
-      "category": "model_release",
-      "tags": [
-        "google-search",
-        "gemini-4-hydrogen",
-        "ai-model"
-      ],
-      "title": {
-        "vi": "Google Search nâng cấp lớn với mô hình Gemini 4 Hydrogen",
-        "en": ""
-      },
-      "summary": {
-        "what_new": {
-          "vi": "Google ra mắt Gemini 4 Hydrogen, bản nâng cấp mô hình lớn nhất từ trước đến nay cho Google Search.",
-          "en": ""
-        },
-        "what_changed": {
-          "vi": "Giúp tìm kiếm hiểu rõ ý định phức tạp, trả kết quả trực quan hơn với hình ảnh, bảng so sánh và kết nối nhiều trang web hữu ích.",
-          "en": ""
-        },
-        "who_can_use": {
-          "vi": "Mọi người dùng trên toàn cầu có thể trải nghiệm ngay trong Google Search; bài chưa nói giá.",
-          "en": ""
-        }
-      },
-      "access": "free",
-      "summary_status": "ok",
-      "prompt_version": "2"
-    },
-    {
-      "id": "90d79223706e",
-      "url": "https://openai.com/business/customer-stories/gondola",
-      "source": {
-        "id": "openai",
-        "name": "OpenAI"
-      },
-      "published_at": "2026-11-12T12:00:00Z",
-      "fetched_at": "2026-12-07T14:15:09Z",
-      "category": "product",
-      "tags": [
-        "codex",
-        "chatgpt",
-        "openai"
-      ],
-      "title": {
-        "vi": "Startup Gondola tăng doanh thu nhờ dùng Codex và ChatGPT",
-        "en": ""
-      },
-      "summary": {
-        "what_new": {
-          "vi": "Nền tảng Gondola dùng Codex để tự tạo nguyên mẫu phần mềm và ChatGPT để tự động hóa việc làm hằng ngày.",
-          "en": ""
-        },
-        "what_changed": {
-          "vi": "Giúp đội ngũ tự làm ra sản phẩm mà không phải chờ kỹ sư, tiết kiệm thời gian và tăng năng suất mà không cần tuyển thêm người.",
-          "en": ""
-        },
-        "who_can_use": {
-          "vi": "Dành cho đội ngũ Gondola và các doanh nghiệp trong công việc thực tế, bài chưa nói giá.",
-          "en": ""
-        }
-      },
-      "access": "unknown",
-      "summary_status": "ok",
-      "prompt_version": "2"
-    },
-    {
-      "id": "0990939c7d6e",
-      "url": "https://openai.com/business/customer-stories/holidays-extras-codex",
-      "source": {
-        "id": "openai",
-        "name": "OpenAI"
-      },
-      "published_at": "2026-11-12T09:30:00Z",
-      "fetched_at": "2026-12-07T14:15:09Z",
-      "category": "product",
-      "tags": [
-        "codex",
-        "chatgpt-enterprise",
-        "ai-app-development"
-      ],
-      "title": {
-        "vi": "Holiday Extras dùng Codex để làm lại ứng dụng du lịch",
-        "en": ""
-      },
-      "summary": {
-        "what_new": {
-          "vi": "Công ty Holiday Extras dùng công cụ Codex để viết lại ứng dụng di động, tạo hệ thống tự động hóa và cải tiến nội bộ.",
-          "en": ""
-        },
-        "what_changed": {
-          "vi": "Việc này giúp làm xong ứng dụng trong 2 tuần thay vì 6 tháng, tăng tỷ lệ đặt tour và giảm lỗi, đồng thời cho ra mắt tính năng hàng tuần.",
-          "en": ""
-        },
-        "who_can_use": {
-          "vi": "Dành cho nhân viên của công ty Holiday Extras thông qua ChatGPT Enterprise; bài chưa nói giá hay cách dùng cho người ngoài.",
-          "en": ""
-        }
-      },
-      "access": "unknown",
-      "summary_status": "ok",
-      "prompt_version": "2"
-    },
-    {
-      "id": "b06379671ede",
-      "url": "https://openai.com/index/children-first-declaration",
-      "source": {
-        "id": "openai",
-        "name": "OpenAI"
-      },
-      "published_at": "2026-11-12T00:00:00Z",
-      "fetched_at": "2026-12-07T14:15:09Z",
-      "category": "policy",
-      "tags": [
-        "ai-safety",
-        "children",
-        "openai"
-      ],
-      "title": {
-        "vi": "OpenAI cam kết 2 triệu USD nghiên cứu an toàn AI cho trẻ em",
-        "en": ""
-      },
-      "summary": {
-        "what_new": {
-          "vi": "OpenAI cam kết tài trợ 2 triệu USD cho mạng lưới nghiên cứu khoa học thuộc Liên minh vì Quyền trẻ em và Bảo vệ trong Kỷ nguyên AI.",
-          "en": ""
-        },
-        "what_changed": {
-          "vi": "Giúp phát triển các công cụ đo lường rủi ro và cơ hội của AI đối với trẻ em, từ đó tạo ra các sản phẩm và chính sách an toàn hơn.",
-          "en": ""
-        },
-        "who_can_use": {
-          "vi": "Dành cho các nhóm nghiên cứu khoa học và nhà hoạch định chính sách; bài chưa nói giá.",
-          "en": ""
-        }
-      },
-      "access": "none",
-      "summary_status": "ok",
-      "prompt_version": "2"
-    },
-    {
-      "id": "a045ec708b22",
-      "url": "https://openai.com/ads/blog/chatgpt-ads-increases-its-market-presence",
-      "source": {
-        "id": "openai",
-        "name": "OpenAI"
-      },
-      "published_at": "2026-11-12T00:00:00Z",
-      "fetched_at": "2026-12-07T14:15:09Z",
-      "category": "product",
-      "tags": [
-        "chatgpt-ads",
-        "openai",
-        "advertising"
-      ],
-      "title": {
-        "vi": "ChatGPT Ads mở rộng thị trường sang 44 quốc gia",
-        "en": ""
-      },
-      "summary": {
-        "what_new": {
-          "vi": "OpenAI hợp tác với Aleph làm đại lý độc quyền bán ChatGPT Ads tại 44 quốc gia thuộc Mỹ Latinh, Châu Âu, Trung Đông, Châu Phi và Châu Á - Thái Bình Dương.",
-          "en": ""
-        },
-        "what_changed": {
-          "vi": "Giúp các thương hiệu và cơ quan quảng cáo tại các thị trường này dễ dàng thanh toán bằng nội tệ, có hóa đơn địa phương và được hỗ trợ trực tiếp.",
-          "en": ""
-        },
-        "who_can_use": {
-          "vi": "Dành cho các thương hiệu và nhà quảng cáo tại 44 nước nói trên qua đội ngũ của Aleph hoặc tự phục vụ qua Ads Manager; bài chưa nói giá.",
-          "en": ""
-        }
-      },
-      "access": "unknown",
-      "summary_status": "ok",
-      "prompt_version": "2"
-    },
-    {
-      "id": "f28f90d2895a",
-      "url": "https://openai.com/index/gilbert-tobin-sam-nickless",
-      "source": {
-        "id": "openai",
-        "name": "OpenAI"
-      },
-      "published_at": "2026-11-12T00:00:00Z",
-      "fetched_at": "2026-12-07T14:15:09Z",
-      "category": "product",
-      "tags": [
-        "chatgpt-enterprise",
-        "legal",
-        "ai-transformation"
-      ],
-      "title": {
-        "vi": "Công ty luật Gilbert + Tobin ứng dụng AI vào hoạt động kinh doanh",
-        "en": ""
-      },
-      "summary": {
-        "what_new": {
-          "vi": "Hãng luật Gilbert + Tobin tại Úc đã áp dụng các công cụ ChatGPT Enterprise, ChatGPT Work và Codex vào quy trình làm việc.",
-          "en": ""
-        },
-        "what_changed": {
-          "vi": "Việc dùng AI giúp giải phóng nhân sự khỏi các việc lặp lại để tập trung vào gặp gỡ khách hàng, cố vấn và làm việc chiến lược.",
-          "en": ""
-        },
-        "who_can_use": {
-          "vi": "Công cụ này dành cho nhân viên của hãng luật Gilbert + Tobin trong môi trường bảo mật, bài chưa nói giá.",
-          "en": ""
-        }
-      },
-      "access": "unknown",
       "summary_status": "ok",
       "prompt_version": "2"
     }
