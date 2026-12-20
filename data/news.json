@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-19T01:55:17Z",
+  "generated_at": "2026-12-20T01:42:23Z",
   "items": [
     {
       "id": "2311d667b147",
@@ -369,6 +369,43 @@
         }
       },
       "access": "free",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "1e81f7a864f1",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "source": {
+        "id": "anthropic",
+        "name": "Anthropic"
+      },
+      "published_at": "2026-12-18T00:00:00Z",
+      "fetched_at": "2026-12-20T01:42:23Z",
+      "category": "policy",
+      "tags": [
+        "anthropic",
+        "claude",
+        "ai-safety"
+      ],
+      "title": {
+        "vi": "Anthropic thắt chặt kiểm soát khả năng nghiên cứu AI của Claude",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Anthropic thông báo mở rộng các biện pháp bảo vệ, bắt đầu từ mô hình Opus tiếp theo để chặn nghiên cứu về tiền huấn luyện mô hình ngôn ngữ lớn.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Việc này giúp làm chậm tốc độ cải tiến của mô hình trong việc tự nghiên cứu AI, nhằm ngăn chặn rủi ro phát triển trí tuệ nhân tạo vượt ngoài tầm kiểm soát.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Dành cho người dùng và khách hàng của Claude; bài chưa nói giá và không nêu rõ nền tảng áp dụng cụ thể.",
+          "en": ""
+        }
+      },
+      "access": "unknown",
       "summary_status": "ok",
       "prompt_version": "2"
     },
@@ -7362,43 +7399,6 @@
         }
       },
       "access": "none",
-      "summary_status": "ok",
-      "prompt_version": "2"
-    },
-    {
-      "id": "4b0fc5b701ff",
-      "url": "https://openai.com/index/our-new-blog-for-science",
-      "source": {
-        "id": "openai",
-        "name": "OpenAI"
-      },
-      "published_at": "2026-11-15T22:00:00Z",
-      "fetched_at": "2026-12-07T14:15:09Z",
-      "category": "research",
-      "tags": [
-        "science-blog",
-        "ai-research",
-        "openai"
-      ],
-      "title": {
-        "vi": "OpenAI ra mắt blog mới về khoa học và AI",
-        "en": ""
-      },
-      "summary": {
-        "what_new": {
-          "vi": "OpenAI vừa ra mắt blog khoa học mới để các nhà khoa học và nghiên cứu chia sẻ phát hiện mới khi dùng AI.",
-          "en": ""
-        },
-        "what_changed": {
-          "vi": "Blog này giúp mọi người học hỏi cách dùng AI để tính toán khoa học, phân tích dữ liệu và lên kế hoạch thí nghiệm dễ dàng hơn.",
-          "en": ""
-        },
-        "who_can_use": {
-          "vi": "Dành cho nhà nghiên cứu và học sinh quan tâm đến khoa học; bài chưa nói giá.",
-          "en": ""
-        }
-      },
-      "access": "free",
       "summary_status": "ok",
       "prompt_version": "2"
     }
