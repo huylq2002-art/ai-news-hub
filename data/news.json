@@ -1,7 +1,414 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-21T01:52:13Z",
+  "generated_at": "2026-12-22T03:42:20Z",
   "items": [
+    {
+      "id": "a1a890e0b687",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "source": {
+        "id": "huggingface",
+        "name": "Hugging Face"
+      },
+      "published_at": "2026-12-21T18:12:39Z",
+      "fetched_at": "2026-12-22T03:42:20Z",
+      "category": "model_release",
+      "tags": [
+        "lfm3",
+        "speculative-decoding",
+        "edge-ai"
+      ],
+      "title": {
+        "vi": "Tăng tốc LFM3 trên laptop và điện thoại nhờ bộ lọc DFlash2",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Hugging Face ra mắt dòng mô hình LFM3-DFlash2 gồm LFM3-1.7B-DFlash2 và LFM3-VL-2B-DFlash2 để tăng tốc chạy AI trên thiết bị cá nhân.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Công nghệ này giúp tạo văn bản nhanh hơn tới 4,5 lần trên điện thoại và 3,4 lần trên laptop so với trước, mà vẫn giữ nguyên kết quả.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Học sinh và lập trình viên có thể tải mô hình miễn phí trên Hugging Face hoặc dùng mã nguồn lfm3-metal; bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "free",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "d7185ea5b9e1",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "source": {
+        "id": "huggingface",
+        "name": "Hugging Face"
+      },
+      "published_at": "2026-12-21T17:08:49Z",
+      "fetched_at": "2026-12-22T03:42:20Z",
+      "category": "product",
+      "tags": [
+        "nvidia-isaac-sim",
+        "jetson-orin-nano",
+        "robotics"
+      ],
+      "title": {
+        "vi": "Điều khiển robot Microduck trong NVIDIA Isaac Sim bằng AI",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "NVIDIA Isaac Sim tích hợp API của robot Microduck, cho phép phát triển và thử nghiệm ứng dụng robot bằng AI địa phương như Nemotron và Cosmos trên Jetson Orin Nano.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Giúp lập trình viên dùng chung một giao diện ứng dụng cho cả robot ảo trên mô phỏng lẫn robot thật, hỗ trợ chạy thử và lặp lại các kịch bản dễ dàng.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Dành cho nhà phát triển và sinh viên có máy trạm Linux gắn GPU cùng thiết bị Jetson Orin Nano; bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "7bf8937b38a7",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "source": {
+        "id": "google-ai",
+        "name": "Google AI"
+      },
+      "published_at": "2026-12-21T16:00:00Z",
+      "fetched_at": "2026-12-22T03:42:20Z",
+      "category": "product",
+      "tags": [
+        "gemini",
+        "google-workspace",
+        "ai-tips"
+      ],
+      "title": {
+        "vi": "Google tổng hợp 70 mẹo và tính năng AI mới năm 2026",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Google chia sẻ 70 mẹo và tính năng mới cho các mô hình Gemini, Google Meet dịch 63 ngôn ngữ, Google Vids dùng Omni 1.2 Flash, và Skills trong Chrome.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Giúp người dùng làm việc nhanh hơn như dịch trực tiếp trong cuộc gọi, tạo video AI dài hơn, tự động điền bảng tính và quản lý tài liệu, email dễ dàng.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Dành cho người dùng phổ thông và sinh viên có tài khoản Google, áp dụng trên ứng dụng Gemini, Workspace và các thiết bị Pixel; bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "partial",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "6c6bf9729b70",
+      "url": "https://openai.com/index/voyager",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-12-21T14:00:00Z",
+      "fetched_at": "2026-12-22T03:42:20Z",
+      "category": "product",
+      "tags": [
+        "openai-voyager",
+        "gpt-ada",
+        "chip-design"
+      ],
+      "title": {
+        "vi": "OpenAI giới thiệu chương trình Voyager và mô hình GPT-Ada",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "OpenAI giới thiệu chương trình Voyager mang đến cho công ty và nhà nghiên cứu khả năng AI tiên tiến. Họ cũng ra mắt mô hình đầu tiên trong chương trình này là GPT-Ada.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "GPT-Ada giúp cải thiện phần mềm đã tối ưu sẵn và tự thiết kế lõi CPU RISC-V 64-bit phức tạp từ đầu với hiệu suất vượt trội so với các mô hình trước.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Chương trình dành cho các tổ chức và doanh nghiệp quan tâm bằng cách liên hệ với OpenAI, bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "none",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "161319e6b534",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-12-21T06:00:00Z",
+      "fetched_at": "2026-12-22T03:42:20Z",
+      "category": "research",
+      "tags": [
+        "gpt-ada",
+        "physics",
+        "openai-voyager"
+      ],
+      "title": {
+        "vi": "GPT-Ada giúp các nhà vật lý giải quyết bài toán lâu năm",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "OpenAI giới thiệu mô hình GPT-Ada, mô hình đầu tiên trong chương trình OpenAI Voyager, hỗ trợ các nhà vật lý nghiên cứu.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "GPT-Ada giúp tạo ra mô hình đơn giản nhất về vũ trụ giãn nở nhanh trong lý thuyết dây (M-theory) và mô phỏng hạt cơ bản theo thời gian thực.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Mô hình này dành cho các nhà vật lý trong các nghiên cứu khoa học, và bài chưa nói giá cũng như cách dùng cho công chúng.",
+          "en": ""
+        }
+      },
+      "access": "none",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "f63c4d8b71c5",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-12-21T05:44:00Z",
+      "fetched_at": "2026-12-22T03:42:20Z",
+      "category": "model_release",
+      "tags": [
+        "gpt-ada",
+        "openai",
+        "game-development"
+      ],
+      "title": {
+        "vi": "OpenAI ra mắt mô hình GPT-Ada hỗ trợ làm game",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "OpenAI giới thiệu chương trình Voyager và mô hình GPT-Ada giúp tạo ra các thế giới 3D thực tế và có thể chỉnh sửa hoàn toàn từ hình ảnh hoặc ý tưởng.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Giúp các nhà phát triển thử nghiệm nhiều ý tưởng và làm game nhanh hơn trước, tiết kiệm thời gian làm việc kỹ thuật để tập trung vào nội dung.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Dành cho các công ty và tổ chức nghiên cứu được chọn tham gia chương trình Voyager; bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "none",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "1c9692f31592",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-12-21T00:00:00Z",
+      "fetched_at": "2026-12-22T03:42:20Z",
+      "category": "model_release",
+      "tags": [
+        "hebbia",
+        "gpt-6-3",
+        "finance"
+      ],
+      "title": {
+        "vi": "Hebbia ứng dụng GPT-6.3 Astra để phân tích tài chính nhanh hơn",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Hebbia đã thử nghiệm mô hình GPT-6.3 Astra để xây dựng các trợ lý AI hỗ trợ ngân hàng và nhà đầu tư.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Mô hình mới giúp đạt được câu trả lời chính xác với số bước ít hơn 40% so với các phiên bản trước đó của OpenAI.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Dành cho nhân viên ngân hàng, nhà đầu tư, luật sư và tư vấn viên dùng công cụ Hebbia; bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "996a2b0ffaad",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-12-21T00:00:00Z",
+      "fetched_at": "2026-12-22T03:42:20Z",
+      "category": "model_release",
+      "tags": [
+        "cybersecurity",
+        "model-release",
+        "vulnerability-patching"
+      ],
+      "title": {
+        "vi": "Ra mắt mô hình AI bảo mật GPT-6.2 Cyber và GPT-6.3 Astra",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "OpenAI giới thiệu mô hình GPT-6.2 Cyber chuyên tìm kiếm lỗ hổng, viết bản vá và kiểm thử. Họ cũng mở rộng quyền dùng GPT-6.3 Astra và các mô hình khác cho khách hàng Daybreak với ít lời từ chối hơn.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Mô hình mới giúp tìm và vá lỗi phần mềm tự động hiệu quả hơn, kể cả khi không có mã nguồn hay môi trường phát triển, vượt trội hơn các phiên bản trước.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Dành cho khách hàng đăng ký Daybreak Red và Blue qua nền tảng như Amazon Bedrock; bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "partial",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "ab58cf1a1316",
+      "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+      "source": {
+        "id": "anthropic",
+        "name": "Anthropic"
+      },
+      "published_at": "2026-12-21T00:00:00Z",
+      "fetched_at": "2026-12-22T03:42:20Z",
+      "category": "research",
+      "tags": [
+        "anthropic",
+        "claude",
+        "ai-safety"
+      ],
+      "title": {
+        "vi": "Anthropic công bố phiên bản mới của bộ quy tắc ứng xử cho Claude",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Anthropic phát hành phiên bản 2 (v2) của hiến pháp cho Claude, tài liệu định hình tính cách và hành vi của mô hình trí tuệ nhân tạo (AI).",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Phiên bản này làm ngắn gọn tài liệu, thêm phần hướng dẫn Claude làm việc độc lập cùng các AI khác và đổi cách tổ chức quanh vai trò và tính cách.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Bất kỳ ai cũng có thể dùng hoặc xem tài liệu này miễn phí vì được phát hành theo giấy phép Creative Commons CC0 1.0.",
+          "en": ""
+        }
+      },
+      "access": "free",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "02568edd5c6a",
+      "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "source": {
+        "id": "anthropic",
+        "name": "Anthropic"
+      },
+      "published_at": "2026-12-21T00:00:00Z",
+      "fetched_at": "2026-12-22T03:42:20Z",
+      "category": "policy",
+      "tags": [
+        "safety",
+        "policy",
+        "recursive-self-improvement"
+      ],
+      "title": {
+        "vi": "Anthropic thử nghiệm thời gian chờ 14 ngày cho mô hình AI mới",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Anthropic thử nghiệm quy tắc chờ 14 ngày đối với Model 8 để ngăn AI tự cải tiến quá nhanh mà không kiểm soát.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Quy định này giúp tách biệt việc nghiên cứu nâng cao năng lực AI và công việc an toàn, cho phép kiểm tra kỹ lưỡng trước.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Chính sách nội bộ dành cho nhân viên Anthropic, bài chưa nói giá hay cung cấp cho công chúng.",
+          "en": ""
+        }
+      },
+      "access": "none",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "945597f48594",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "source": {
+        "id": "anthropic",
+        "name": "Anthropic"
+      },
+      "published_at": "2026-12-21T00:00:00Z",
+      "fetched_at": "2026-12-22T03:42:20Z",
+      "category": "model_release",
+      "tags": [
+        "claude",
+        "anthropic",
+        "ai-models"
+      ],
+      "title": {
+        "vi": "Anthropic ra mắt Claude Opus 5.6 và Claude Sonnet 5.6 thông minh hơn",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Anthropic vừa ra mắt hai mô hình AI thông minh hơn là Claude Opus 5.6 và Claude Sonnet 5.6, cùng tính năng Claude 3D Builds để tạo mô hình 3D.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "So với bản cũ, các mô hình này thông minh hơn trong lập trình, phân tích, thiết kế, có thị giác tốt hơn và Sonnet 5.6 trở thành mô hình mặc định mới trên gói miễn phí.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Mọi người có thể dùng Claude Sonnet 5.6 miễn phí trên claude.ai. Bài chưa nói giá cụ thể của Opus 5.6.",
+          "en": ""
+        }
+      },
+      "access": "partial",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
     {
       "id": "2311d667b147",
       "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
@@ -2848,6 +3255,43 @@
         }
       },
       "access": "none",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "2217be69bc00",
+      "url": "https://openai.com/business/learn/firmware-vulnerability-research-with-codex",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-12-10T00:00:00Z",
+      "fetched_at": "2026-12-22T03:42:20Z",
+      "category": "tutorial",
+      "tags": [
+        "codex",
+        "firmware",
+        "vulnerability"
+      ],
+      "title": {
+        "vi": "Hướng dẫn dùng Codex nghiên cứu lỗ hổng firmware",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "OpenAI công bố hướng dẫn cách dùng Codex để phân tích mã nhị phân firmware và tìm lỗ hổng trên thiết bị.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Giúp đội ngũ bảo mật kiểm tra các tệp nhị phân và lần theo đường tấn công dễ dàng hơn khi không có mã nguồn.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Dành cho các nhóm bảo mật và nhà nghiên cứu kiểm tra thiết bị họ sở hữu; bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "unknown",
       "summary_status": "ok",
       "prompt_version": "2"
     },
@@ -6955,450 +7399,6 @@
         }
       },
       "access": "free",
-      "summary_status": "ok",
-      "prompt_version": "2"
-    },
-    {
-      "id": "b1c71d07875a",
-      "url": "https://openai.com/index/strengthening-online-child-safety",
-      "source": {
-        "id": "openai",
-        "name": "OpenAI"
-      },
-      "published_at": "2026-11-16T17:00:00Z",
-      "fetched_at": "2026-12-07T14:11:00Z",
-      "category": "product",
-      "tags": [
-        "child-safety",
-        "csam",
-        "openai-api"
-      ],
-      "title": {
-        "vi": "OpenAI ra mắt công cụ phát hiện tài liệu lạm dụng trẻ em",
-        "en": ""
-      },
-      "summary": {
-        "what_new": {
-          "vi": "OpenAI ra mắt bộ phân loại hình ảnh mới để phát hiện tài liệu lạm dụng tình dục trẻ em (CSAM), bao gồm cả nội dung do AI tạo ra.",
-          "en": ""
-        },
-        "what_changed": {
-          "vi": "Công cụ mới giúp giảm 48% công sức kiểm duyệt hình ảnh và tăng gấp đôi độ chính xác so với trước đây khi tìm kiếm nội dung lạm dụng.",
-          "en": ""
-        },
-        "who_can_use": {
-          "vi": "Các tổ chức được thẩm định có thể yêu cầu truy cập miễn phí qua OpenAI API, còn bài chưa nói giá cho người dùng phổ thông.",
-          "en": ""
-        }
-      },
-      "access": "partial",
-      "summary_status": "ok",
-      "prompt_version": "2"
-    },
-    {
-      "id": "717626b76ea0",
-      "url": "https://blog.google/products-and-platforms/products/maps/ask-maps-holiday-travel-features-2026/",
-      "source": {
-        "id": "google-ai",
-        "name": "Google AI"
-      },
-      "published_at": "2026-11-16T14:00:00Z",
-      "fetched_at": "2026-12-07T14:11:00Z",
-      "category": "product",
-      "tags": [
-        "google-maps",
-        "travel",
-        "ai-assistant"
-      ],
-      "title": {
-        "vi": "Google ra mắt tính năng Ask Maps mới hỗ trợ đi lại và chuẩn bị lễ hội",
-        "en": ""
-      },
-      "summary": {
-        "what_new": {
-          "vi": "Google ra mắt các tính năng Ask Maps mới giúp tạo lịch trình chuyến đi, tìm lịch hẹn và tìm kiếm địa điểm đã lưu nhanh chóng.",
-          "en": ""
-        },
-        "what_changed": {
-          "vi": "Giúp người dùng dễ dàng lên lịch trình chi tiết theo ngày, xem thông tin giao thông thời gian thực và nhờ trợ lý gọi điện đặt lịch hẹn giúp.",
-          "en": ""
-        },
-        "who_can_use": {
-          "vi": "Tính năng mới ra mắt trên Android và iOS tại hơn 200 quốc gia, trong đó một số tính năng ra mắt trước ở Mỹ; bài chưa nói giá.",
-          "en": ""
-        }
-      },
-      "access": "free",
-      "summary_status": "ok",
-      "prompt_version": "2"
-    },
-    {
-      "id": "f891bd93f3d2",
-      "url": "https://openai.com/index/science-at-the-frontier",
-      "source": {
-        "id": "openai",
-        "name": "OpenAI"
-      },
-      "published_at": "2026-11-16T12:00:00Z",
-      "fetched_at": "2026-12-07T14:11:00Z",
-      "category": "research",
-      "tags": [
-        "chatgpt",
-        "science",
-        "research"
-      ],
-      "title": {
-        "vi": "Báo cáo mới của OpenAI về cách các nhà khoa học dùng ChatGPT",
-        "en": ""
-      },
-      "summary": {
-        "what_new": {
-          "vi": "OpenAI công bố báo cáo mới nghiên cứu hơn 580.000 tin nhắn từ 1.819 nhà khoa học dùng ChatGPT và mở rộng chương trình cho hơn 200.000 nhà nghiên cứu.",
-          "en": ""
-        },
-        "what_changed": {
-          "vi": "Giúp các nhà khoa học làm việc nhanh gấp 1,9 lần so với bình thường, từ việc đọc tài liệu, viết mã đến phân tích dữ liệu và tìm ý tưởng nghiên cứu mới.",
-          "en": ""
-        },
-        "who_can_use": {
-          "vi": "Dành cho các nhà nghiên cứu thông qua chương trình mở rộng với quyền truy cập miễn phí, bài chưa nói giá.",
-          "en": ""
-        }
-      },
-      "access": "free",
-      "summary_status": "ok",
-      "prompt_version": "2"
-    },
-    {
-      "id": "f054a54f8228",
-      "url": "https://openai.com/business/customer-stories/revolut",
-      "source": {
-        "id": "openai",
-        "name": "OpenAI"
-      },
-      "published_at": "2026-11-16T09:30:00Z",
-      "fetched_at": "2026-12-07T14:11:00Z",
-      "category": "product",
-      "tags": [
-        "openai",
-        "codex",
-        "finance"
-      ],
-      "title": {
-        "vi": "Revolut ứng dụng mô hình OpenAI để tăng tốc và bảo mật tài chính",
-        "en": ""
-      },
-      "summary": {
-        "what_new": {
-          "vi": "Revolut đã tích hợp các mô hình OpenAI và Codex vào quy trình làm việc để tự động hóa lập trình, kiểm duyệt bảo mật và rà soát tội phạm tài chính.",
-          "en": ""
-        },
-        "what_changed": {
-          "vi": "Giúp giảm 30-60% thời gian lập trình và cho phép nhân viên chuyển từ việc thực thi thủ công sang tập trung thiết kế hệ thống và giải quyết vấn đề.",
-          "en": ""
-        },
-        "who_can_use": {
-          "vi": "Dành cho nội bộ nhân sự và kỹ sư của Revolut để tối ưu hiệu suất công việc; bài chưa nói giá và không áp dụng cho người dùng phổ thông.",
-          "en": ""
-        }
-      },
-      "access": "none",
-      "summary_status": "ok",
-      "prompt_version": "2"
-    },
-    {
-      "id": "91e58e2ea930",
-      "url": "https://openai.com/index/lvmh-media-division-partnership",
-      "source": {
-        "id": "openai",
-        "name": "OpenAI"
-      },
-      "published_at": "2026-11-16T09:00:00Z",
-      "fetched_at": "2026-12-07T14:11:00Z",
-      "category": "product",
-      "tags": [
-        "lvmh",
-        "openai",
-        "chatgpt"
-      ],
-      "title": {
-        "vi": "LVMH hợp tác với OpenAI đưa báo chí lên ChatGPT",
-        "en": ""
-      },
-      "summary": {
-        "what_new": {
-          "vi": "Khối truyền thông của LVMH và OpenAI ký thỏa thuận chiến lược đưa báo chí của LVMH tiếp cận dễ hơn qua ChatGPT.",
-          "en": ""
-        },
-        "what_changed": {
-          "vi": "Giúp nhân viên dùng ChatGPT Enterprise để tra cứu tài liệu, dịch thuật và phân tích, giúp nhà báo có thêm thời gian điều tra.",
-          "en": ""
-        },
-        "who_can_use": {
-          "vi": "Dành cho đội ngũ nội bộ của khối truyền thông LVMH; bài chưa nói giá, ai có thể dùng và dùng ở đâu.",
-          "en": ""
-        }
-      },
-      "access": "unknown",
-      "summary_status": "ok",
-      "prompt_version": "2"
-    },
-    {
-      "id": "ebd9eb949639",
-      "url": "https://openai.com/index/our-first-phase-of-embedded-assessments",
-      "source": {
-        "id": "openai",
-        "name": "OpenAI"
-      },
-      "published_at": "2026-11-16T08:00:00Z",
-      "fetched_at": "2026-12-07T14:11:00Z",
-      "category": "policy",
-      "tags": [
-        "ai-safety",
-        "independent-assessment",
-        "openai"
-      ],
-      "title": {
-        "vi": "OpenAI hợp tác với các chuyên gia độc lập để đánh giá an toàn AI",
-        "en": ""
-      },
-      "summary": {
-        "what_new": {
-          "vi": "OpenAI ký thỏa thuận với bốn bên đánh giá độc lập gồm Apollo Research, METR, Transluce và Goodfire để kiểm tra hệ thống AI của họ.",
-          "en": ""
-        },
-        "what_changed": {
-          "vi": "Các chuyên gia được cấp quyền truy cập sâu vào mô hình, mã nguồn và dữ liệu nội bộ để kiểm tra tính an toàn mà trước đây chưa có.",
-          "en": ""
-        },
-        "who_can_use": {
-          "vi": "Dành cho các chuyên gia đánh giá độc lập nghiên cứu hệ thống AI, chưa nói rõ giá và không áp dụng cho người dùng phổ thông.",
-          "en": ""
-        }
-      },
-      "access": "none",
-      "summary_status": "ok",
-      "prompt_version": "2"
-    },
-    {
-      "id": "b0ded74e06b0",
-      "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
-      "source": {
-        "id": "openai",
-        "name": "OpenAI"
-      },
-      "published_at": "2026-11-16T06:00:00Z",
-      "fetched_at": "2026-12-07T14:11:00Z",
-      "category": "product",
-      "tags": [
-        "healthcare",
-        "computer-use",
-        "gpt-6"
-      ],
-      "title": {
-        "vi": "OpenAI công bố các tác nhân máy tính hỗ trợ y tế",
-        "en": ""
-      },
-      "summary": {
-        "what_new": {
-          "vi": "OpenAI giới thiệu các tác nhân máy tính (computer-use agents) giúp tự động hóa quy trình lâm sàng và hành chính, cùng kết quả đánh giá của các mô hình như GPT‑6 Astra.",
-          "en": ""
-        },
-        "what_changed": {
-          "vi": "Thay vì nhân viên y tế phải tự thủ công chuyển dữ liệu giữa các hệ thống, AI nay có thể tự nhấp chuột và gõ phím để hoàn thành các công việc lặp đi lặp lại.",
-          "en": ""
-        },
-        "who_can_use": {
-          "vi": "Y bác sĩ, nhà phát triển và tổ chức y tế có thể truy cập qua OpenAI API, ChatGPT for Healthcare và ChatGPT for Clinicians; bài chưa nói giá.",
-          "en": ""
-        }
-      },
-      "access": "unknown",
-      "summary_status": "ok",
-      "prompt_version": "2"
-    },
-    {
-      "id": "cfcc7acb02e9",
-      "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
-      "source": {
-        "id": "openai",
-        "name": "OpenAI"
-      },
-      "published_at": "2026-11-16T06:00:00Z",
-      "fetched_at": "2026-12-07T14:11:00Z",
-      "category": "product",
-      "tags": [
-        "chatgpt",
-        "healthcare",
-        "ai-agents"
-      ],
-      "title": {
-        "vi": "ChatGPT cho Y tế ra mắt tính năng tự điều khiển máy tính và tìm kiếm y khoa",
-        "en": ""
-      },
-      "summary": {
-        "what_new": {
-          "vi": "OpenAI giới thiệu các tác nhân AI tự điều khiển máy tính, tính năng tìm kiếm y khoa cải tiến, cấu hình mô hình y tế mới và hơn 20 plugin bổ trợ.",
-          "en": ""
-        },
-        "what_changed": {
-          "vi": "Giúp nhân viên y tế kết nối các phần mềm rời rạc, tìm kiếm chứng cứ y khoa chính xác và tự động hóa các tác vụ phức tạp trong hệ thống hiện có.",
-          "en": ""
-        },
-        "who_can_use": {
-          "vi": "Dành cho các tổ chức y tế và nhà phát triển ứng dụng tích hợp, tuân thủ HIPAA; bài chưa nói giá.",
-          "en": ""
-        }
-      },
-      "access": "unknown",
-      "summary_status": "ok",
-      "prompt_version": "2"
-    },
-    {
-      "id": "e3915f7e4cf0",
-      "url": "https://openai.com/index/the-kings-trust-and-openai",
-      "source": {
-        "id": "openai",
-        "name": "OpenAI"
-      },
-      "published_at": "2026-11-16T00:00:00Z",
-      "fetched_at": "2026-12-07T14:15:09Z",
-      "category": "policy",
-      "tags": [
-        "openai",
-        "partnership",
-        "ai-skills"
-      ],
-      "title": {
-        "vi": "The King's Trust và OpenAI hợp tác 1 triệu bảng Anh",
-        "en": ""
-      },
-      "summary": {
-        "what_new": {
-          "vi": "The King's Trust và OpenAI hợp tác 1 triệu bảng Anh để giúp tới 25.000 bạn trẻ tại Anh học kỹ năng AI cho công việc.",
-          "en": ""
-        },
-        "what_changed": {
-          "vi": "Giúp thu hẹp khoảng cách thiếu kinh nghiệm AI, ưu tiên người ngoài độ tuổi đi học hay làm việc để chuẩn bị cho thị trường lao động.",
-          "en": ""
-        },
-        "who_can_use": {
-          "vi": "Dành cho các bạn trẻ tại Anh không đi học hoặc làm việc, giúp họ có chứng chỉ AI; bài chưa nói giá.",
-          "en": ""
-        }
-      },
-      "access": "unknown",
-      "summary_status": "ok",
-      "prompt_version": "2"
-    },
-    {
-      "id": "3899b6e8ee3c",
-      "url": "https://openai.com/business/customer-stories/holiday-extras-dots",
-      "source": {
-        "id": "openai",
-        "name": "OpenAI"
-      },
-      "published_at": "2026-11-16T00:00:00Z",
-      "fetched_at": "2026-12-07T14:15:09Z",
-      "category": "product",
-      "tags": [
-        "openai",
-        "chatgpt",
-        "enterprise"
-      ],
-      "title": {
-        "vi": "Ứng dụng AI \"dots\" giúp nhân viên Holiday Extras làm việc tự động",
-        "en": ""
-      },
-      "summary": {
-        "what_new": {
-          "vi": "Bài viết kể về cách nhân viên tại Holiday Extras dùng AI tự làm báo cáo, cảnh báo lỗi và trò chuyện bằng giọng nói.",
-          "en": ""
-        },
-        "what_changed": {
-          "vi": "Giúp nhân viên làm việc hiệu quả hơn khi AI tự động tóm tắt dữ liệu, chuẩn bị báo cáo trước giờ làm và hỗ trợ thiết kế.",
-          "en": ""
-        },
-        "who_can_use": {
-          "vi": "Công cụ này dành cho nhân viên của công ty Holiday Extras sử dụng trong môi trường doanh nghiệp; bài chưa nói giá.",
-          "en": ""
-        }
-      },
-      "access": "unknown",
-      "summary_status": "ok",
-      "prompt_version": "2"
-    },
-    {
-      "id": "853b24ff0d6e",
-      "url": "https://huggingface.co/blog/openrouter",
-      "source": {
-        "id": "huggingface",
-        "name": "Hugging Face"
-      },
-      "published_at": "2026-11-16T00:00:00Z",
-      "fetched_at": "2026-12-07T14:15:09Z",
-      "category": "product",
-      "tags": [
-        "hugging-face",
-        "openrouter",
-        "open-weight-models"
-      ],
-      "title": {
-        "vi": "Hugging Face hợp tác với OpenRouter để chạy mô hình AI nguồn mở dễ dàng hơn",
-        "en": ""
-      },
-      "summary": {
-        "what_new": {
-          "vi": "Hugging Face chuyển hệ thống Inference Providers sang bộ định tuyến OpenRouter để tự động chọn nhà cung cấp AI tốt nhất dựa trên giá cả, tốc độ và độ tin cậy.",
-          "en": ""
-        },
-        "what_changed": {
-          "vi": "Hệ thống mới tự động chuyển hướng khi nhà cung cấp gặp lỗi và thử lại, giúp giảm lỗi dung lượng 46% và cải thiện tốc độ so với việc chọn cố định một nhà cung cấp trước đây.",
-          "en": ""
-        },
-        "who_can_use": {
-          "vi": "Người dùng và sinh viên có thể dùng qua tài khoản Hugging Face với mã thông báo (token) sẵn có. Các gói PRO và Team có nhận được một số khoản tín dụng hàng tháng, bài chưa nói giá.",
-          "en": ""
-        }
-      },
-      "access": "partial",
-      "summary_status": "ok",
-      "prompt_version": "2"
-    },
-    {
-      "id": "87d7014c15ee",
-      "url": "https://openai.com/index/step-toward-defining-the-standard-model",
-      "source": {
-        "id": "openai",
-        "name": "OpenAI"
-      },
-      "published_at": "2026-11-15T22:00:01Z",
-      "fetched_at": "2026-12-07T14:15:09Z",
-      "category": "research",
-      "tags": [
-        "gpt-6-astra",
-        "standard-model",
-        "physics"
-      ],
-      "title": {
-        "vi": "Nghiên cứu mới về Mô hình Chuẩn nhờ GPT‑6 Astra",
-        "en": ""
-      },
-      "summary": {
-        "what_new": {
-          "vi": "Nhà vật lý Nathaniel Craig hợp tác với GPT‑6 Astra đề xuất định nghĩa mới cho Mô hình Chuẩn trên một lưới không-thời gian.",
-          "en": ""
-        },
-        "what_changed": {
-          "vi": "Astra giúp biến chiến lược thành công thức và dẫn dắt việc phát triển chứng minh chi tiết để giải quyết bài toán khó của vật lý.",
-          "en": ""
-        },
-        "who_can_use": {
-          "vi": "Dành cho giới nghiên cứu vật lý; bài chưa nói giá, chưa rõ cách dùng đại trà và bài chưa nói rõ.",
-          "en": ""
-        }
-      },
-      "access": "none",
       "summary_status": "ok",
       "prompt_version": "2"
     }
