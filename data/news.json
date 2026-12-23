@@ -1,7 +1,155 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-22T03:42:20Z",
+  "generated_at": "2026-12-23T03:07:52Z",
   "items": [
+    {
+      "id": "aeb6ccc70b9b",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-12-22T19:00:00Z",
+      "fetched_at": "2026-12-23T03:07:52Z",
+      "category": "product",
+      "tags": [
+        "chatgpt",
+        "finance",
+        "gpt-6-3-astra"
+      ],
+      "title": {
+        "vi": "Cập nhật ChatGPT cho Tài chính với mô hình GPT-6.3 Astra",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "OpenAI cập nhật ChatGPT cho Tài chính với mô hình GPT-6.3 Astra, bộ lọc công cụ tìm kiếm và dữ liệu mới từ LSEG cùng Grata Intelligence.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Giúp phân tích tài chính sâu hơn, tìm kiếm thông tin ẩn trong tài liệu phức tạp và kết nối mượt mà giữa ChatGPT, email và các ứng dụng Office.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Dành cho chuyên gia và tổ chức tài chính thông qua hợp tác với OpenAI, bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "f3e7113f70ed",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "source": {
+        "id": "deepmind",
+        "name": "Google DeepMind"
+      },
+      "published_at": "2026-12-22T14:02:46Z",
+      "fetched_at": "2026-12-23T03:07:52Z",
+      "category": "product",
+      "tags": [
+        "ai-agents",
+        "security",
+        "google-deepmind"
+      ],
+      "title": {
+        "vi": "Google ra mắt trợ lý giám sát bảo mật cho AI agent",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Google DeepMind ra mắt tác nhân giám sát bảo mật tích hợp để kiểm tra hành động của AI agent trước khi chúng thực hiện.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Hệ thống kết hợp quy tắc mã nguồn và AI có chọn lọc để chặn mã độc tốt hơn và ít bị lừa hơn so với chỉ dùng AI đơn thuần.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Dành cho cá nhân dùng chế độ Auto của Google Antigravity và tính năng chạy mã trong ứng dụng Gemini; bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "partial",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "c0efd3bb69fc",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-12-22T12:00:00Z",
+      "fetched_at": "2026-12-23T03:07:52Z",
+      "category": "policy",
+      "tags": [
+        "safety-cases",
+        "openai",
+        "ai-safety"
+      ],
+      "title": {
+        "vi": "OpenAI cập nhật cách dùng hồ sơ an toàn cho nghiên cứu AI",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "OpenAI bắt buộc phải có \"hồ sơ an toàn\" (báo cáo rủi ro và biện pháp bảo vệ) được duyệt trước khi chạy bất kỳ việc nghiên cứu AI nào có suy luận.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Giúp OpenAI kiểm soát căn chỉnh, bảo mật và giám sát hành vi của AI tốt hơn, dù có thể làm chậm tiến độ nghiên cứu.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Dành cho nội bộ nhà nghiên cứu của OpenAI; bài chưa nói giá hay cách dùng công khai cho người ngoài.",
+          "en": ""
+        }
+      },
+      "access": "none",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "28d968d7b7b0",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-12-22T00:00:00Z",
+      "fetched_at": "2026-12-23T03:07:52Z",
+      "category": "product",
+      "tags": [
+        "openai",
+        "canada",
+        "expansion"
+      ],
+      "title": {
+        "vi": "OpenAI mở văn phòng mới tại Toronto, Canada",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "OpenAI công bố mở một văn phòng mới tại thành phố Toronto, Canada để mở rộng hoạt động.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Giúp tăng cường hợp tác tại địa phương, tạo nhiều việc làm mới và mở ra cơ hội cho nhân tài Canada phát triển trí tuệ nhân tạo.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Dành cho nhân tài công nghệ muốn ứng tuyển việc làm; bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
     {
       "id": "a1a890e0b687",
       "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
@@ -7251,154 +7399,6 @@
         }
       },
       "access": "partial",
-      "summary_status": "ok",
-      "prompt_version": "2"
-    },
-    {
-      "id": "590cb0b9c5dd",
-      "url": "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai",
-      "source": {
-        "id": "openai",
-        "name": "OpenAI"
-      },
-      "published_at": "2026-11-17T00:00:00Z",
-      "fetched_at": "2026-12-07T14:11:00Z",
-      "category": "product",
-      "tags": [
-        "nato",
-        "cybersecurity",
-        "daybreak"
-      ],
-      "title": {
-        "vi": "OpenAI hợp tác với NATO và châu Âu tăng cường an ninh mạng bằng AI",
-        "en": ""
-      },
-      "summary": {
-        "what_new": {
-          "vi": "OpenAI cung cấp công cụ AI Daybreak cho NATO, cơ quan ENISA của EU và các cơ quan an ninh quốc gia như Pháp, Đức, Ba Lan và Ukraine để bảo vệ hệ thống mạng.",
-          "en": ""
-        },
-        "what_changed": {
-          "vi": "Giúp các đội ngũ an ninh mạng kiểm tra phần mềm, điều tra hoạt động khả nghi, tìm lỗi hổng và tạo bản vá lỗi nhanh hơn trước.",
-          "en": ""
-        },
-        "who_can_use": {
-          "vi": "Dành cho các cơ quan chính phủ, NATO và các tổ chức an ninh mạng được ủy quyền, bài chưa nói giá.",
-          "en": ""
-        }
-      },
-      "access": "none",
-      "summary_status": "ok",
-      "prompt_version": "2"
-    },
-    {
-      "id": "0604bc2b50fc",
-      "url": "https://openai.com/index/astra-law-6-2",
-      "source": {
-        "id": "openai",
-        "name": "OpenAI"
-      },
-      "published_at": "2026-11-17T00:00:00Z",
-      "fetched_at": "2026-12-07T14:11:00Z",
-      "category": "model_release",
-      "tags": [
-        "astra-for-law",
-        "legal-intelligence",
-        "openai"
-      ],
-      "title": {
-        "vi": "OpenAI ra mắt bản cập nhật Astra for Law chuyên sâu cho ngành luật",
-        "en": ""
-      },
-      "summary": {
-        "what_new": {
-          "vi": "OpenAI phát hành bản cập nhật Astra for Law (cấu hình của mô hình GPT-6.2 Astra) với khả năng tìm kiếm và lập luận pháp lý nâng cao.",
-          "en": ""
-        },
-        "what_changed": {
-          "vi": "Mô hình mới đạt điểm cao nhất trong các bài kiểm tra pháp lý, giảm mạnh lỗi bịa đặt thông tin và tốn ít dung lượng đầu ra hơn trước.",
-          "en": ""
-        },
-        "who_can_use": {
-          "vi": "Mọi khách hàng dùng gói ChatGPT Enterprise có thể xin quyền truy cập qua chương trình Trusted Access Program, bài chưa nói giá.",
-          "en": ""
-        }
-      },
-      "access": "partial",
-      "summary_status": "ok",
-      "prompt_version": "2"
-    },
-    {
-      "id": "58da9c66b145",
-      "url": "https://openai.com/index/introducing-openai-for-chile",
-      "source": {
-        "id": "openai",
-        "name": "OpenAI"
-      },
-      "published_at": "2026-11-17T00:00:00Z",
-      "fetched_at": "2026-12-07T14:11:00Z",
-      "category": "policy",
-      "tags": [
-        "openai",
-        "chile",
-        "partnership"
-      ],
-      "title": {
-        "vi": "OpenAI hợp tác với Chile thúc đẩy AI trong chính phủ",
-        "en": ""
-      },
-      "summary": {
-        "what_new": {
-          "vi": "OpenAI ra mắt chương trình hợp tác với chính phủ Chile nhằm đưa AI vào hành chính công, đào tạo nhân sự và hỗ trợ startup.",
-          "en": ""
-        },
-        "what_changed": {
-          "vi": "Chương trình giúp các công chức rèn luyện kỹ năng dùng AI an toàn, đồng thời hỗ trợ nhà sáng lập phát triển ứng dụng mới.",
-          "en": ""
-        },
-        "who_can_use": {
-          "vi": "Dành cho cơ quan nhà nước và startup tại Chile; bài chưa nói giá và chưa công bố cách truy cập cụ thể.",
-          "en": ""
-        }
-      },
-      "access": "unknown",
-      "summary_status": "ok",
-      "prompt_version": "2"
-    },
-    {
-      "id": "f26f2a4dfd6b",
-      "url": "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
-      "source": {
-        "id": "openai",
-        "name": "OpenAI"
-      },
-      "published_at": "2026-11-16T17:00:00Z",
-      "fetched_at": "2026-12-07T14:11:00Z",
-      "category": "product",
-      "tags": [
-        "chatgpt",
-        "researchers",
-        "grants"
-      ],
-      "title": {
-        "vi": "OpenAI mở rộng chương trình tặng ChatGPT miễn phí cho các nhà nghiên cứu",
-        "en": ""
-      },
-      "summary": {
-        "what_new": {
-          "vi": "OpenAI mở đợt cấp 50.000 suất tài trợ mới cho chương trình ChatGPT dành cho nhà nghiên cứu, nâng tổng mục tiêu lên 200.000 người trên toàn cầu.",
-          "en": ""
-        },
-        "what_changed": {
-          "vi": "Thay vì dùng hình thức bốc thăm như đợt thử nghiệm mùa hè, đợt này sẽ xét duyệt theo thứ tự nộp đơn trước cho các hồ sơ đạt điều kiện.",
-          "en": ""
-        },
-        "who_can_use": {
-          "vi": "Dành cho các nhà nghiên cứu đủ điều kiện đăng ký từ ngày 23/11 để nhận quyền dùng miễn phí gói ChatGPT Plus cùng hai cộng sự.",
-          "en": ""
-        }
-      },
-      "access": "free",
       "summary_status": "ok",
       "prompt_version": "2"
     }
