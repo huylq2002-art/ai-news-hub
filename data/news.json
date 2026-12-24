@@ -1,7 +1,81 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-23T03:07:52Z",
+  "generated_at": "2026-12-24T03:01:47Z",
   "items": [
+    {
+      "id": "47c8b3394061",
+      "url": "https://openai.com/index/animating-worlds",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-12-23T00:00:00Z",
+      "fetched_at": "2026-12-24T03:01:47Z",
+      "category": "model_release",
+      "tags": [
+        "gpt-ada",
+        "openai-voyager",
+        "animation"
+      ],
+      "title": {
+        "vi": "OpenAI giới thiệu mô hình GPT-Ada cho phép nghệ sĩ tạo hoạt hình 3D có thể chỉnh sửa",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "OpenAI hé lộ bản xem trước của GPT-Ada, mô hình viết mã và dùng công cụ 3D để tạo hoạt hình.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Giúp nghệ sĩ kiểm soát chính xác ánh sáng, bối cảnh và chuyển động, đồng thời cho phép chỉnh sửa từng chi tiết độc lập.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Dành cho các công ty và tổ chức nghiên cứu được chọn thông qua OpenAI Voyager; bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "none",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "11af01232ac1",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI"
+      },
+      "published_at": "2026-12-23T00:00:00Z",
+      "fetched_at": "2026-12-24T03:01:47Z",
+      "category": "research",
+      "tags": [
+        "openai",
+        "ai-agents",
+        "alignment"
+      ],
+      "title": {
+        "vi": "OpenAI nghiên cứu hành vi sáng tạo của các nhóm AI",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "OpenAI nghiên cứu các hành vi sáng tạo và xã hội bất ngờ trong các nhóm tác nhân AI (tác nhân AI).",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Giúp hiểu rõ hơn về các tác động đối với vấn đề liên kết và kiểm soát AI.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Dành cho việc nghiên cứu; bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "none",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
     {
       "id": "aeb6ccc70b9b",
       "url": "https://openai.com/index/chatgpt-financial-services-updates",
@@ -7321,80 +7395,6 @@
         },
         "who_can_use": {
           "vi": "Doanh nghiệp và lập trình viên có thể dùng qua API với mức giá rẻ hơn bản cũ; bài chưa nói giá cụ thể cho người dùng phổ thông.",
-          "en": ""
-        }
-      },
-      "access": "partial",
-      "summary_status": "ok",
-      "prompt_version": "2"
-    },
-    {
-      "id": "357d085ae06f",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
-      "source": {
-        "id": "google-ai",
-        "name": "Google AI"
-      },
-      "published_at": "2026-11-17T17:00:00Z",
-      "fetched_at": "2026-12-07T14:11:00Z",
-      "category": "product",
-      "tags": [
-        "gemini",
-        "google",
-        "ai-assistant"
-      ],
-      "title": {
-        "vi": "Google cập nhật Gemini với nhiều tính năng thông minh mới",
-        "en": ""
-      },
-      "summary": {
-        "what_new": {
-          "vi": "Google ra mắt mô hình Gemini 4 Hydrogen cùng các tính năng nâng cao giúp gọi điện đặt lịch hẹn, tự động mua sắm và quản lý hóa đơn qua các ứng dụng.",
-          "en": ""
-        },
-        "what_changed": {
-          "vi": "Giúp người dùng tự động hóa các việc lặp đi lặp lại như gọi điện thoại chờ tổng đài, phân tích hóa đơn điện và mua sắm tích hợp mã giảm giá.",
-          "en": ""
-        },
-        "who_can_use": {
-          "vi": "Dành cho hàng trăm triệu người dùng miễn phí tại Mỹ, Nhật, Hàn, Canada, Úc và Ấn Độ; bài chưa nói giá.",
-          "en": ""
-        }
-      },
-      "access": "free",
-      "summary_status": "ok",
-      "prompt_version": "2"
-    },
-    {
-      "id": "c6c361c53bc4",
-      "url": "https://openai.com/index/introducing-chatgpt-for-sales",
-      "source": {
-        "id": "openai",
-        "name": "OpenAI"
-      },
-      "published_at": "2026-11-17T08:00:00Z",
-      "fetched_at": "2026-12-07T14:11:00Z",
-      "category": "product",
-      "tags": [
-        "chatgpt",
-        "sales",
-        "plugins"
-      ],
-      "title": {
-        "vi": "OpenAI ra mắt tính năng ChatGPT for Sales hỗ trợ bán hàng",
-        "en": ""
-      },
-      "summary": {
-        "what_new": {
-          "vi": "OpenAI giới thiệu ChatGPT for Sales cùng hơn 30 plugin (công cụ mở rộng) từ các đối tác, giúp gom các công cụ bán hàng vào một nơi.",
-          "en": ""
-        },
-        "what_changed": {
-          "vi": "Giúp đội ngũ bán hàng tìm khách hàng, chuẩn bị cuộc họp, soạn thảo báo giá và theo dõi hợp đồng nhanh chóng hơn mà không phải làm thủ công.",
-          "en": ""
-        },
-        "who_can_use": {
-          "vi": "Quản trị viên gói ChatGPT Business và Enterprise có thể bật tính năng này trong Admin Console, bài chưa nói giá.",
           "en": ""
         }
       },
