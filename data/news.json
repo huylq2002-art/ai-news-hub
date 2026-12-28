@@ -1,7 +1,44 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-27T02:17:39Z",
+  "generated_at": "2026-12-28T02:41:58Z",
   "items": [
+    {
+      "id": "7ae5d5093d75",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "source": {
+        "id": "deepmind",
+        "name": "Google DeepMind"
+      },
+      "published_at": "2026-12-27T14:50:31Z",
+      "fetched_at": "2026-12-28T02:41:58Z",
+      "category": "policy",
+      "tags": [
+        "gemini",
+        "cryptography",
+        "security"
+      ],
+      "title": {
+        "vi": "Google cập nhật chính sách bảo mật chống bẻ khóa mã hóa cho Gemini",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Google cập nhật Chính sách Sử dụng Bị cấm và bổ sung bộ lọc bảo mật trên các mô hình Gemini mới nhất như Carbon và Neon.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Việc này giúp ngăn chặn người dùng lợi dụng AI để phá vỡ các hệ thống mã hóa phổ biến hoặc làm suy yếu tính bảo mật mạng.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Sinh viên, nhà nghiên cứu và lập trình viên vẫn dùng Gemini học tập, viết mã hậu lượng tử và bảo mật phần mềm bình thường; bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
     {
       "id": "47c8b3394061",
       "url": "https://openai.com/index/animating-worlds",
@@ -7362,43 +7399,6 @@
         }
       },
       "access": "unknown",
-      "summary_status": "ok",
-      "prompt_version": "2"
-    },
-    {
-      "id": "549a77347d5e",
-      "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
-      "source": {
-        "id": "openai",
-        "name": "OpenAI"
-      },
-      "published_at": "2026-11-17T17:45:00Z",
-      "fetched_at": "2026-12-07T14:11:00Z",
-      "category": "model_release",
-      "tags": [
-        "openai",
-        "gpt-6-2",
-        "ai-models"
-      ],
-      "title": {
-        "vi": "OpenAI ra mắt hai mô hình AI mới: GPT-6.2 Astra và GPT-6.2 Sol",
-        "en": ""
-      },
-      "summary": {
-        "what_new": {
-          "vi": "OpenAI công bố GPT-6.2 Astra cho công việc chuyên môn khó và GPT-6.2 Sol cho công việc hàng ngày, với chi phí rẻ hơn và ít tốn dữ liệu đầu ra hơn.",
-          "en": ""
-        },
-        "what_changed": {
-          "vi": "Các mô hình mới làm việc thông minh hơn, viết tài liệu và code chuẩn xác hơn, đồng thời giúp tiết kiệm giới hạn sử dụng và chi phí chạy so với trước.",
-          "en": ""
-        },
-        "who_can_use": {
-          "vi": "Doanh nghiệp và lập trình viên có thể dùng qua API với mức giá rẻ hơn bản cũ; bài chưa nói giá cụ thể cho người dùng phổ thông.",
-          "en": ""
-        }
-      },
-      "access": "partial",
       "summary_status": "ok",
       "prompt_version": "2"
     }
