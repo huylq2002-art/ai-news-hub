@@ -1,7 +1,44 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-28T02:41:58Z",
+  "generated_at": "2026-12-29T04:34:29Z",
   "items": [
+    {
+      "id": "4489be778a72",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "source": {
+        "id": "google-ai",
+        "name": "Google AI"
+      },
+      "published_at": "2026-12-28T16:00:00Z",
+      "fetched_at": "2026-12-29T04:34:29Z",
+      "category": "product",
+      "tags": [
+        "google-search",
+        "ai-mode",
+        "new-years-resolutions"
+      ],
+      "title": {
+        "vi": "6 cách dùng Google Search để thực hiện mục tiêu năm mới 2027",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Google giới thiệu 6 tính năng mới trên Search và Google Translate để giúp người dùng lập kế hoạch, tài chính, luyện tập và du lịch.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Giúp người dùng biến ý định thành hành động thiết thực thông qua AI Mode, Google Wallet và Google Translate để tự động hóa việc lập kế hoạch.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Dành cho người dùng phổ thông và sinh viên sử dụng trên ứng dụng Google hoặc Google Translate; bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "free",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
     {
       "id": "7ae5d5093d75",
       "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
@@ -7362,43 +7399,6 @@
         }
       },
       "access": "free",
-      "summary_status": "ok",
-      "prompt_version": "2"
-    },
-    {
-      "id": "909b75797cd1",
-      "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
-      "source": {
-        "id": "anthropic",
-        "name": "Anthropic"
-      },
-      "published_at": "2026-11-18T00:00:00Z",
-      "fetched_at": "2026-12-07T14:11:00Z",
-      "category": "other",
-      "tags": [
-        "anthropic",
-        "ipo",
-        "stock"
-      ],
-      "title": {
-        "vi": "Anthropic định giá cổ phiếu phổ thông trong đợt phát hành IPO",
-        "en": ""
-      },
-      "summary": {
-        "what_new": {
-          "vi": "Anthropic định giá đợt phát hành cổ phiếu lần đầu ra công chúng (IPO) ở mức 83,00 USD mỗi cổ phiếu phổ thông loại A.",
-          "en": ""
-        },
-        "what_changed": {
-          "vi": "Sự kiện này đánh dấu việc cổ phiếu Anthropic chuẩn bị bắt đầu giao dịch trên thị trường Nasdaq Global Select Market với mã ký hiệu là \"ANT\".",
-          "en": ""
-        },
-        "who_can_use": {
-          "vi": "Bài chưa nói giá; nhà đầu tư quan tâm có thể mua cổ phiếu qua các công ty chứng khoán bảo lãnh như Goldman Sachs hoặc Morgan Stanley.",
-          "en": ""
-        }
-      },
-      "access": "unknown",
       "summary_status": "ok",
       "prompt_version": "2"
     }
