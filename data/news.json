@@ -1,7 +1,81 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-29T04:34:29Z",
+  "generated_at": "2026-12-30T03:16:27Z",
   "items": [
+    {
+      "id": "17a126bdef40",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "source": {
+        "id": "google-ai",
+        "name": "Google AI"
+      },
+      "published_at": "2026-12-29T15:00:00Z",
+      "fetched_at": "2026-12-30T03:16:27Z",
+      "category": "product",
+      "tags": [
+        "google",
+        "gemini",
+        "2026-announcements"
+      ],
+      "title": {
+        "vi": "Tổng hợp 60 thông báo và sản phẩm lớn của Google trong năm 2026",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Google công bố tổng kết 60 thông báo lớn trong năm 2026, gồm nhiều dòng mô hình Gemini mới như Gemini 3.5, 3.8, Titanium và Helium, cùng phần cứng và tính năng AI.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Bài chưa nói giá, bài chưa nói rõ. Các cập nhật này giúp mang lại nhiều công cụ AI tạo sinh, tính năng dịch giọng nói thời gian thực, mô hình mở mới và phần cứng tiên tiến.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Dành cho người dùng phổ thông, nhà phát triển và doanh nghiệp trải nghiệm qua các ứng dụng, dịch vụ và thiết bị của Google; bài chưa nói giá.",
+          "en": ""
+        }
+      },
+      "access": "unknown",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
+    {
+      "id": "8f5e311dbe36",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "source": {
+        "id": "google-ai",
+        "name": "Google AI"
+      },
+      "published_at": "2026-12-29T15:00:00Z",
+      "fetched_at": "2026-12-30T03:16:27Z",
+      "category": "model_release",
+      "tags": [
+        "gemini-helium",
+        "ai-models",
+        "google"
+      ],
+      "title": {
+        "vi": "Google công bố loạt mô hình AI mới vào tháng 12/2026",
+        "en": ""
+      },
+      "summary": {
+        "what_new": {
+          "vi": "Google ra mắt nhiều mô hình AI mới như Gemini Helium, Gemini Titanium, Nano Banana 3 và Lyria 4 cùng các công cụ âm thanh, video.",
+          "en": ""
+        },
+        "what_changed": {
+          "vi": "Giúp giảm chi phí và độ trễ, tìm lỗ hổng bảo mật tốt hơn, chỉnh sửa ảnh chính xác theo từng vật thể và hỗ trợ tạo nhạc chuyên nghiệp.",
+          "en": ""
+        },
+        "who_can_use": {
+          "vi": "Người dùng phổ thông và sinh viên có thể dùng miễn phí Gemini Live trên Android và iOS. Bài chưa nói giá cho các bản doanh nghiệp.",
+          "en": ""
+        }
+      },
+      "access": "partial",
+      "summary_status": "ok",
+      "prompt_version": "2"
+    },
     {
       "id": "4489be778a72",
       "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
@@ -7325,80 +7399,6 @@
         }
       },
       "access": "none",
-      "summary_status": "ok",
-      "prompt_version": "2"
-    },
-    {
-      "id": "af1852b4c46d",
-      "url": "https://huggingface.co/blog/moe-expert-streaming",
-      "source": {
-        "id": "huggingface",
-        "name": "Hugging Face"
-      },
-      "published_at": "2026-11-18T00:00:00Z",
-      "fetched_at": "2026-12-07T14:11:00Z",
-      "category": "research",
-      "tags": [
-        "transformers",
-        "moe",
-        "inference"
-      ],
-      "title": {
-        "vi": "Chạy mô hình MoE lớn trên máy tính thông thường bằng Transformers",
-        "en": ""
-      },
-      "summary": {
-        "what_new": {
-          "vi": "Bài viết thử nghiệm chạy phát trực tuyến các chuyên gia (experts) của mô hình MoE trực tiếp từ ổ cứng SSD bằng thư viện Transformers.",
-          "en": ""
-        },
-        "what_changed": {
-          "vi": "Phương pháp này giúp chạy các mô hình trí tuệ nhân tạo lớn vốn không vừa với bộ nhớ máy tính xách tay hoặc GPU thông thường.",
-          "en": ""
-        },
-        "who_can_use": {
-          "vi": "Dành cho lập trình viên và sinh viên muốn thử nghiệm, mã nguồn được chia sẻ tại Hugging Face Space (tarekziade/moe-expert-streaming), bài chưa nói giá.",
-          "en": ""
-        }
-      },
-      "access": "free",
-      "summary_status": "ok",
-      "prompt_version": "2"
-    },
-    {
-      "id": "679cee5ea146",
-      "url": "https://huggingface.co/blog/rumble-2-flash",
-      "source": {
-        "id": "huggingface",
-        "name": "Hugging Face"
-      },
-      "published_at": "2026-11-18T00:00:00Z",
-      "fetched_at": "2026-12-07T14:11:00Z",
-      "category": "open_source",
-      "tags": [
-        "speech-recognition",
-        "open-source",
-        "audio-model"
-      ],
-      "title": {
-        "vi": "Rumble-2-Flash: Mô hình nhận diện giọng nói 0.5B mã nguồn mở",
-        "en": ""
-      },
-      "summary": {
-        "what_new": {
-          "vi": "Rotor8 đã ra mắt Rumble-2-Flash, mô hình nhận diện giọng nói 0.5B hỗ trợ hơn 40 ngôn ngữ với giấy phép Apache 2.0.",
-          "en": ""
-        },
-        "what_changed": {
-          "vi": "Mô hình nhỏ gọn này chạy cực nhanh, xử lý một giờ âm thanh trong nửa giây và đạt độ chính xác tương đương các mô hình lớn hơn nhiều.",
-          "en": ""
-        },
-        "who_can_use": {
-          "vi": "Sinh viên và lập trình viên có thể tải trọng số miễn phí trên Hugging Face tại Reson8/Rumble-2-Flash hoặc dùng qua API.",
-          "en": ""
-        }
-      },
-      "access": "free",
       "summary_status": "ok",
       "prompt_version": "2"
     }
